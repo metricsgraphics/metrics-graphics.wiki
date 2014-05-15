@@ -1,0 +1,3 @@
+Metrics Graphics is a system for building simple yet extensible charts for many occasions. It was born out of frustration with copying and pasting our own d3 code over and over again for many different projects, and having small improvements in one not reflected in others. So we decided to do a bit of legwork so we can have a single codebase for our vis needs.
+
+Its built with d3 and bootstrap, primarily.
