@@ -7,7 +7,7 @@ We made this repository public due to demand from within Mozilla. We hope that t
 
 ## resources
 
-1. quickstart guide
+1. [quickstart guide](https://github.com/mozilla/metrics-graphics/wiki/Quickstart-Guide)
 2. chart types
 3. bootstrap layouts
 4. best practices
