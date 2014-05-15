@@ -5,13 +5,13 @@ It was born out of a frustration - we have independently copied and pasted much 
 
 We made this repository public due to demand from within Mozilla. We hope that the code will be useful to all, but frankly it is useful enough for us, and that's all we need.
 
-## resources
+## Resources
 
-1. [Demo](https://metrics.mozilla.com/metrics-graphics/)
-2. [installation / dependencies](https://github.com/mozilla/metrics-graphics/wiki/installation)
-3. [quickstart guide](https://github.com/mozilla/metrics-graphics/wiki/Quickstart-Guide)
-4. [chart types](https://github.com/mozilla/metrics-graphics/wiki/Chart-Types)
-5. [layouts](https://github.com/mozilla/metrics-graphics/wiki/Layouts)
-6. [best practices](https://github.com/mozilla/metrics-graphics/wiki/Best-Practices)
-7. [how the library works](https://github.com/mozilla/metrics-graphics/wiki/How-The-Library-Works)
-8. [how to contribute](https://github.com/mozilla/metrics-graphics/wiki/How-to-Contribute)
+1. [Demos](https://metrics.mozilla.com/metrics-graphics/)
+2. [Installation and dependencies](https://github.com/mozilla/metrics-graphics/wiki/installation)
+3. [Quick-start guide](https://github.com/mozilla/metrics-graphics/wiki/Quickstart-Guide)
+4. [Chart types](https://github.com/mozilla/metrics-graphics/wiki/Chart-Types)
+5. [Layouts](https://github.com/mozilla/metrics-graphics/wiki/Layouts)
+6. [Best practices](https://github.com/mozilla/metrics-graphics/wiki/Best-Practices)
+7. [How the library works](https://github.com/mozilla/metrics-graphics/wiki/How-The-Library-Works)
+8. [How to contribute](https://github.com/mozilla/metrics-graphics/wiki/How-to-Contribute)
