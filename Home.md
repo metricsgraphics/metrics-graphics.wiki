@@ -10,5 +10,5 @@ We made this repository public due to demand from within Mozilla. We hope that t
 1. [quickstart guide](https://github.com/mozilla/metrics-graphics/wiki/Quickstart-Guide)
 2. [chart types](https://github.com/mozilla/metrics-graphics/wiki/Chart-Types)
 3. [layouts](https://github.com/mozilla/metrics-graphics/wiki/Layouts)
-4. best practices
+4. [best practices](https://github.com/mozilla/metrics-graphics/wiki/Best-Practices)
 5. how to contribute
