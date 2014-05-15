@@ -7,9 +7,10 @@ We made this repository public due to demand from within Mozilla. We hope that t
 
 ## resources
 
-1. [quickstart guide](https://github.com/mozilla/metrics-graphics/wiki/Quickstart-Guide)
-2. [chart types](https://github.com/mozilla/metrics-graphics/wiki/Chart-Types)
-3. [layouts](https://github.com/mozilla/metrics-graphics/wiki/Layouts)
-4. [best practices](https://github.com/mozilla/metrics-graphics/wiki/Best-Practices)
-5. [how the library works](https://github.com/mozilla/metrics-graphics/wiki/How-The-Library-Works)
-6. [how to contribute](https://github.com/mozilla/metrics-graphics/wiki/How-to-Contribute)
+1. [installation / dependencies](https://github.com/mozilla/metrics-graphics/wiki/installation)
+2. [quickstart guide](https://github.com/mozilla/metrics-graphics/wiki/Quickstart-Guide)
+3. [chart types](https://github.com/mozilla/metrics-graphics/wiki/Chart-Types)
+4. [layouts](https://github.com/mozilla/metrics-graphics/wiki/Layouts)
+5. [best practices](https://github.com/mozilla/metrics-graphics/wiki/Best-Practices)
+6. [how the library works](https://github.com/mozilla/metrics-graphics/wiki/How-The-Library-Works)
+7. [how to contribute](https://github.com/mozilla/metrics-graphics/wiki/How-to-Contribute)
