@@ -1,1 +1,12 @@
-Welcome to the metrics-graphics wiki!
+## metrics-graphics
+metrics-graphics is a codebase and layout optimized for displaying charts and vizualizations. It was born out of a frustration - we have independently copied and pasted much of our viz / chart functions across disparate projects, with small important changes done over and over again.
+
+We made this repository public due to demand from within Mozilla. We hope that the code will be useful to all, but frankly it is useful enough for us, and that's all we need.
+
+## resources
+
+1. quickstart guide
+2. chart types
+3. bootstrap layouts
+4. best practices
+5. how to contribute
