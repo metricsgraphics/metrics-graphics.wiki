@@ -7,7 +7,7 @@ We made this repository public due to demand from within Mozilla. We hope that t
 
 ## Resources
 
-1. [Demos](https://metrics.mozilla.com/metrics-graphics/)
+1. [Examples](https://metrics.mozilla.com/metrics-graphics/)
 2. [Installation and dependencies](https://github.com/mozilla/metrics-graphics/wiki/installation)
 3. [Quick-start guide](https://github.com/mozilla/metrics-graphics/wiki/Quickstart-Guide)
 4. [Chart types](https://github.com/mozilla/metrics-graphics/wiki/Chart-Types)
