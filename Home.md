@@ -5,6 +5,8 @@ It was born out of a frustration - we have independently copied and pasted much 
 
 We made this repository public due to demand from within Mozilla. We hope that the code will be useful to all, but frankly it is useful enough for us, and that's all we need.
 
+http://mozilla.github.io/metrics-graphics
+
 ## Resources
 
 1. [Examples](http://mozilla.github.io/metrics-graphics/)
