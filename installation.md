@@ -5,6 +5,8 @@ In many situations you will already have some pre-existing page or app. In this 
 - metrics-graphics.css
 - bootstrap.css
 
+bootstrap.css is useful and important for the popovers that we use in titles. We also use bootstrap for our layout needs. You probably should as well. It's handy as hell, and ensuring your pages work on mobile devices is good practice.
+
 and the js files:
 
 - metrics-graphics.js
