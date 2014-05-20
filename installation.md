@@ -3,7 +3,7 @@ The easiest way to install this library is to simply clone the repository and us
 In many situations you will already have some pre-existing page or app. This is fine. Just make sure that you have:
 
 - [Bootstrap V3](http://getbootstrap.com/)
-- the most recent version of jQuery
+- [the most recent version of jQuery](http://jquery.com/download/)
 - [d3.js, V3](https://github.com/mbostock/d3/releases/tag/v3.4.8)
 
 To make matters easier you can use the supplied css files in our repository:
