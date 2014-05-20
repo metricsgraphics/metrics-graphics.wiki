@@ -1,6 +1,12 @@
-The easiest way to install this library is to simply clone the repository and use it as the basis for your graphing needs.
+The easiest way to install this library is to simply clone the repository and use it as the basis for your graphing needs. the index.html file contains references to all the appropriate files and scripts.
 
-In many situations you will already have some pre-existing page or app. In this case, you will need to make sure to use the css files:
+In many situations you will already have some pre-existing page or app. This is fine. Just make sure that you have:
+
+- Bootstrap 3
+- the most recent version of jQuery
+- d3.js, V3
+
+To make matters easier you can use the supplied css files in our repository:
 
 - metrics-graphics.css
 - bootstrap.css
@@ -14,6 +20,6 @@ and the js files:
 - d3.min.js
 - bootstrap.min.js
 
-Which are found in the repository. The latest versions of these files in general should work - you don't have to necessarily use the versions we have here.
+Which are found in the repository.
 
 If these are properly declared, then you should have metrics-graphics set up for use on your pages.
