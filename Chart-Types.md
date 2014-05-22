@@ -27,7 +27,7 @@ We have found this to be the easiest way to just carry around all the relevant d
 
 # common arguments
 
-**target** *required, no default* This is the DOM element who will be the parent to the title and svg. 
+**target** *required* This is the DOM element who will be the parent to the title and svg. 
 
 **top**, **bottom**, **right**, **left** These are the margins around the chart area, which are still in the svg. We keep these margins for axes, rollovers, and the like.
 
