@@ -41,55 +41,29 @@ var data = [
 
 **x_accessor**, **y_accessor** The attributes used to access the data in each object in the data array. In the data example above, the x_accessor would be 'date', and the y_accessor would be 'y'.
 
+**x_label**, **y_label** optional. The names of the axes, if you want to provide them.
 
+**area** true or false - whether or not to include an area plot below the line.
 
-animate_on_load -  default is false.
-        top: 40,                      // the size of the top margin
-        bottom: 30,                   // the size of the bottom margin
-        right: 10,                    // size of the right margin
-        left: 50,                     // size of the left margin
-        buffer: 8,                    // the buffer between the actual chart area and the margins
-        width: 350,                   // the width of the entire graphic
-        height: 220,                  // the height of the entire graphic
-        small_height_threshold: 120,  // the height threshold for when smaller text appears
-        small_width_threshold: 160,   // the width  threshold for when smaller text appears
-        small_text: false,            // coerces small text regardless of graphic size
-        xax_count: 6,                 // number of x axis ticks
-        xax_tick: 5,                  // x axis tick length
-        yax_count: 5,                 // number of y axis ticks
-        yax_tick: 5,                  // y axis tick length
-        x_extended_ticks: false,      // extends x axis ticks across chart - useful for tall charts
-        y_extended_ticks: false,      // extends y axis ticks across chart - useful for long charts
-        max_x: null,
-        max_y: null,
-        min_x: null,
-        min_y: null,
-        x_accessor: 'date',
-        xax_units: '',
-        x_label: '',
-        y_accessor: 'value',
-        y_label: '',
-        yax_units: '',
-        rollover_callback: null,
-        show_rollover_text: true,
-        xax_format: function(d) {
-            //assume date by default, user can pass in custom function
-            var df = d3.time.format('%b %d');
-            return df(d);
-        },
+**rollover_callback** a function that has the data and its index as arguments, like this:
 
-        area: true,
-        chart_type: 'line',   
-        data: [],
-        decimals: 2,                  // the number of decimals in any rollover
-        format: 'count',
-        inflator: 10/9,               // for setting y axis max
-        linked: false,                // links together all other graphs with linked:true, so rollovers in one trigger rollovers in the others
-        list: false,
-        markers: null,                // sets the marker lines
-        scalefns: {},
-        scales: {},
-        show_years: true,
+```javascript
+function(d) {
+   // update the title with the data.
+   $('h1#some_title').html(d['value']);
+},
+```
+
+**show_rollover_text** true / false, defaults to true. If false will not show rollover text.
+
+**decimals** the number of decimals to carry in the rollover text.
+
+**format** defaults to non-percentage, but can pass in "Percentage" to ensure sensible formatting.
+
+**linked** All date-style line charts that are linked together will cause rollovers to trigger when one has a mouseover.
+
+**show_years** boolean - display years on time-based line charts.
+
 
 # <a href='#scatterplots'>Scatterplots</a>
 
