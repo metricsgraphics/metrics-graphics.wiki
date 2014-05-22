@@ -1,1 +1,4 @@
-(coming soon)
+* line charts
+* scatterplots
+* quantile charts
+
