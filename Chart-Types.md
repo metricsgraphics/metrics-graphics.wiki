@@ -6,19 +6,21 @@ Here is an explanation of each of the chart types we support.
 
 # how this works
 
-As show in other examples, most of our functions require you to pass in a javascript object, which contains a number of arguments. These typically look something like this:
+As shown in other examples in our documentation, most of our functions require you to pass in a javascript object, which contains a number of arguments. These typically look something like this:
 
 ```
 var args = {
             title: "Line Chart",
             description: "This is a simple line chart. You can remove the area portion by adding area: false to the arguments list.",
+            chart_type: "line",
             data: data,
             width: 400,
             height: 200,
-            target: '#this_div',
+            target: '#some_div',
             x_accessor: 'date',
             y_accessor: 'value'
 }
+moz_chart(args);
 ```
 
 We have found this to be the easiest way to just carry around all the relevant data through the visualization pipeline.
@@ -35,12 +37,9 @@ We have found this to be the easiest way to just carry around all the relevant d
 
 **small_height_threshold**, **small_width_threshold** This is the minimum width and height where, if the thresholds are crossed, will change the text size on the axes.
 
+**max_x**,**max_y**,**min_x**, **min_y** set the max and mins for the axes.
 
-# <a href='#line'>Line Charts</a>
-
-Line charts are the most common and extensive types of charts we make, so we invested a bit of time in covering all the use cases we encounter.
-
-Here is a list of all the various parameters
+**x_accessor**, **y_accessor** The attributes used to access the data in each object in the data array. In the data example above, the x_accessor would be 'date', and the y_accessor would be 'y'.
 
 
 **small_text** forces small text as if the width and height threshold have been crossed.
@@ -60,11 +59,11 @@ var data = [
 ]
 ```
 
+# <a href='#line'>Line Charts</a>
 
+Line charts are the most common and extensive types of charts we make, so we invested a bit of time in covering all the use cases we encounter.
 
-**max_x**,**max_y**,**min_x**, **min_y** set the max and mins for the axes.
-
-**x_accessor**, **y_accessor** The attributes used to access the data in each object in the data array. In the data example above, the x_accessor would be 'date', and the y_accessor would be 'y'.
+Here are some of the arguments unique to line charts:
 
 **x_label**, **y_label** optional. The names of the axes, if you want to provide them.
 
