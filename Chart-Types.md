@@ -93,8 +93,10 @@ function(d) {
 
 Scatterplots are useful, though not necessarily as common for us as the line chart.
 
+The documentation for these is coming soon as we make more progress on this chart type.
+
 # <a href='#quantiles'>Quantile Plots</a>
 
 Quantile plots arise fairly commonly for us. We are often in the position of figuring out how distributions change over time.
 
-The documentation for these is coming soon.
+The documentation for these is coming soon as we make more progress on this chart type.
