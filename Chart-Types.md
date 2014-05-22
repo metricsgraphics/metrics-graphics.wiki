@@ -27,11 +27,11 @@ We have found this to be the easiest way to just carry around all the relevant d
 
 # common arguments
 
-**target** This is the DOM element who will be the parent to the title and svg. *required, no default*
+**target** *required, no default* This is the DOM element who will be the parent to the title and svg. 
 
 **top**, **bottom**, **right**, **left** These are the margins around the chart area, which are still in the svg. We keep these margins for axes, rollovers, and the like.
 
-**width**, **height** This is the total width and height of the svg. The main plot area is defined from top, bottom, left, and right.
+**width**, **height** *encouraged* This is the total width and height of the svg. The main plot area is defined from top, bottom, left, and right.
 
 **buffer** the amount of space between the margin and the plot area. Usually a small amount.
 
@@ -39,7 +39,7 @@ We have found this to be the easiest way to just carry around all the relevant d
 
 **max_x**,**max_y**,**min_x**, **min_y** set the max and mins for the axes.
 
-**x_accessor**, **y_accessor** The attributes used to access the data in each object in the data array. In the data example above, the x_accessor would be 'date', and the y_accessor would be 'y'.
+**x_accessor**, **y_accessor** *required* The attributes used to access the data in each object in the data array. In the data example above, the x_accessor would be 'date', and the y_accessor would be 'y'.
 
 
 **small_text** forces small text as if the width and height threshold have been crossed.
@@ -50,7 +50,7 @@ We have found this to be the easiest way to just carry around all the relevant d
 
 **x_extended_ticks**, **y_extended_ticks** if set to true, then the ticks cross the entire plot area.
 
-**data** Required. Should be an array of objects. The data is the most obviously necessary component to the chart. The format should be like this:
+**data** *required* Should be an array of objects. The data is the most obviously necessary component to the chart. The format should be like this:
 
 ```javascript
 var data = [
