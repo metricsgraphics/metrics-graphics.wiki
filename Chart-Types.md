@@ -4,6 +4,25 @@ Here is an explanation of each of the chart types we support.
 * [scatterplots](#scatterplots)
 * [quantile charts](#quantiles)
 
+# how this works
+
+As show in other examples, most of our functions require you to pass in a javascript object, which contains a number of arguments. These typically look something like this:
+
+```
+var args = {
+            title: "Line Chart",
+            description: "This is a simple line chart. You can remove the area portion by adding area: false to the arguments list.",
+            data: data,
+            width: 400,
+            height: 200,
+            target: '#this_div',
+            x_accessor: 'date',
+            y_accessor: 'value'
+}
+```
+
+We have found this to be the easiest way to just carry around all the relevant data through the visualization pipeline.
+
 # common arguments
 
 **target** This is the DOM element who will be the parent to the title and svg. *required, no default*
