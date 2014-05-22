@@ -2,11 +2,7 @@
 * [scatterplots](#scatterplots)
 * [quantile charts](#quantiles)
 
-# <a href='#line'>Line Charts</a>
-
-Line charts are the most common and extensive types of charts we make, so we invested a bit of time in covering all the use cases we encounter.
-
-Here is a list of all the various parameters
+# common arguments
 
 **target** This is the DOM element who will be the parent to the title and svg. *required, no default*
 
@@ -17,6 +13,14 @@ Here is a list of all the various parameters
 **buffer** the amount of space between the margin and the plot area. Usually a small amount.
 
 **small_height_threshold**, **small_width_threshold** This is the minimum width and height where, if the thresholds are crossed, will change the text size on the axes.
+
+
+# <a href='#line'>Line Charts</a>
+
+Line charts are the most common and extensive types of charts we make, so we invested a bit of time in covering all the use cases we encounter.
+
+Here is a list of all the various parameters
+
 
 **small_text** forces small text as if the width and height threshold have been crossed.
 
