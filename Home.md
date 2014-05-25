@@ -1,4 +1,4 @@
-<a href="mozilla.github.io/metrics-graphics/"><img src="http://mozilla.github.io/metrics-graphics/images/logo.svg" hspace="0" vspace="0"></a>
+<a href="mozilla.github.io/metrics-graphics/"><img src="http://mozilla.github.io/metrics-graphics/images/logo.svg" hspace="0" vspace="0" width="400" height="79"></a>
 
 metrics-graphics is a codebase and layout optimized for displaying charts and vizualizations started at Mozilla. It provides a simple way to produce common types of charts, graphs, and other visualizations in a principled, consistent way.
 
