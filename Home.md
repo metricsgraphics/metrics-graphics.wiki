@@ -1,6 +1,6 @@
 <a href="mozilla.github.io/metrics-graphics/"><img src="http://mozilla.github.io/metrics-graphics/images/logo.svg" hspace="0" vspace="0" width="400" height="63"></a>
 
-metrics-graphics.js is a library optimized for visualizing and laying out time-series data. It provides a simple way to produce common types of charts, graphs and other visualizations in a principled, consistent way.
+_metrics-graphics.js_ is a library optimized for visualizing and laying out time-series data. It provides a simple way to produce common types of charts, graphs and other visualizations in a principled, consistent way.
 
 It was born out of a frustration--we have independently copied and pasted much of our visualization and chart functions across disparate projects, with small important changes done over and over again. To save us time and energy, we now simply pull from this repository.
 
