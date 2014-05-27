@@ -2,14 +2,113 @@
 
 ## Axes
 
-<a name="animate_on_load" href="List-of-Options#wiki-animate_on_load">#</a> **animate_on_load**
+<a name="inflator" href="Axes#wiki-inflator">#</a> **inflator**
 
-Determines whether or not the line chart, or set of line charts in a multi-line chart, are animated on first load. If set to true, each line is animated from a flat line that is drawn at a line's median value to the line's final shape.
+TBA.
 
-Possible values: {**false**, true}
+Possible values: {**10/9**, number}
 
-<a name="top" href="List-of-Options#wiki-top">#</a> **top**
 
-Sets the size of the chart's top margin, in pixels.
+<a name="max_x" href="Axes#wiki-max_x">#</a> **max_x**
 
-Possible values: {**40**, integer}
+The maximum x-value. By default, the value is inferred from the dataset. 
+
+Possible values: {**null**, number}
+
+
+<a name="max_y" href="Axes#wiki-max_y">#</a> **max_y**
+
+The maximum y-value. By default, the value is inferred from the dataset. 
+
+Possible values: {**null**, number}
+
+
+<a name="min_x" href="Axes#wiki-min_x">#</a> **min_x**
+
+The minimum x-value. By default, the value is inferred from the dataset. 
+
+Possible values: {**null**, number}
+
+
+<a name="min_y" href="Axes#wiki-min_y">#</a> **min_y**
+
+The minimum y-value. By default, the value is inferred from the dataset, though if the minimum y-value greater than 0, it is set to 0.
+
+Possible values: {**null**, number}
+
+
+<a name="show_years" href="Axes#wiki-show_years">#</a> **show_years**
+
+Determines whether to show the year on the x-axis below the first month of the year's label.
+
+Possible values: {**true**, boolean}
+
+
+<a name="small_text" href="Axes#wiki-small_text">#</a> **small_text**
+
+Coerces small text regardless of graphic size.
+
+Possible values: {**false**, boolean}
+
+
+<a name="xax_count" href="Axes#wiki-xax_count">#</a> **xax_count**
+
+The number of x-axis ticks. The actual number of ticks will be as close to the specified number as possible. 
+
+Possible values: {**6**, number}
+
+
+<a name="xax_format" href="Axes#wiki-xax_format">#</a> **xax_format**
+
+A function that formats the x-axis' labels. By default, the x-axis is assumed to be a time-series and the labels are formatted by showing the full month name followed by the day.
+
+```javascript
+function(d) {
+    var df = d3.time.format('%b %d');
+    return df(d);
+}
+```
+
+For the full list of directives for formatting time, refer to [this list](https://github.com/mbostock/d3/wiki/Time-Formatting). A custom function may be passed in.
+
+
+<a name="x_label" href="Axes#wiki-x_label">#</a> **x_label**
+
+The label to show below the x-axis.
+
+Possible values: {**null**, string}
+
+
+<a name="xax_tick" href="Axes#wiki-xax_tick">#</a> **xax_tick**
+
+The x-axis' tick length in pixels.
+
+Possible values: {**5**, number}
+
+
+<a name="xax_units" href="Axes#wiki-xax_units">#</a> **xax_units**
+
+The currency symbol to be shown alongside the x axis' labels. TBA (before/after)
+
+Possible values: {**null**, string}
+
+
+<a name="yax_count" href="Axes#wiki-yax_count">#</a> **yax_count**
+
+The number of y-axis ticks. The actual number of ticks will be as close to the specified number as possible. 
+
+Possible values: {**5**, number}
+
+
+<a name="yax_tick" href="Axes#wiki-yax_tick">#</a> **yax_tick**
+
+The y-axis' tick length in pixels.
+
+Possible values: {**5**, number}
+
+
+<a name="y_label" href="Axes#wiki-y_label">#</a> **y_label**
+
+The label to show beside the y-axis.
+
+Possible values: {**null**, string}
