@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ [List of Options](List-of-Options#axes) ▸ **Axes**
 
-## Axes
+## Axes Options
 
 <a name="inflator" href="Axes#wiki-inflator">#</a> **inflator**
 
