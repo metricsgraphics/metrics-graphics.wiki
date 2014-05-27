@@ -79,4 +79,53 @@ moz_chart({
 })
 ```
 
+
+<a name="rollover_callback" href="Chart#wiki-rollover_callback">#</a> **rollover_callback**
+
+An optional function to call whenever a rollover is triggered. The function might perform custom formatting on the rollover text, for instance:
+
+```javascript
+moz_chart({
+    ...
+    rollover_callback: function(d, i) {
+        //custom format the rollover text, show days
+        var prefix = d3.formatPrefix(d.value);
+        $('div#custom-rollover svg .active_datapoint')
+            .html('Day ' + (i+1) + ' &nbsp; '
+                + prefix.scale(d.value).toFixed(2) + prefix.symbol);
+    }
+})
+```
+
+
+<a name="show_confidence_band" href="Chart#wiki-show_confidence_band">#</a> **show_confidence_band**
+
+When enabled, each line in a line chart shows an optional confidence band around it. The option takes an array of two elements that specify the names of the the lower and upper elements in the data file, for instance:
+
+```javascript
+moz_chart({
+    ...
+    show_confidence_band: ['lower', 'upper']
+})
+```
+
+
+<a name="show_rollover_text" href="Chart#wiki-show_rollover_text">#</a> **show_rollover_text**
+
+Determines whether or not to show any text when a data point is rolled over.
+
+Possible values: {**true**, false}
+
+
+<a name="target" href="Chart#wiki-target">#</a> **target**
+
+The ID of the DOM element in which the chart will be added, for instance _#the-chart_.
+
+Possible values: {**null**, string}
+
+
+<a name="transition_on_update" href="Chart#wiki-transition_on_update">#</a> **transition_on_update**
+
+When enabled, the set of lines in a chart are animated from their old positions to the new ones, whenever their data is updated due to user-action.
+
 Possible values: {**false**, true}
