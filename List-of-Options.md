@@ -15,7 +15,7 @@ moz_chart({
 })
 ``` 
 
-## List of options
+## List of Options
 
 For each option, the default value is shown in bold.
 
