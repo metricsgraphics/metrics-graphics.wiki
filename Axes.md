@@ -41,14 +41,14 @@ Possible values: {**null**, number}
 
 Determines whether to show the year on the x-axis below the first month of the year's label.
 
-Possible values: {**true**, boolean}
+Possible values: {**true**, false}
 
 
 <a name="small_text" href="Axes#wiki-small_text">#</a> **small_text**
 
 Coerces small text regardless of graphic size.
 
-Possible values: {**false**, boolean}
+Possible values: {**false**, true}
 
 
 <a name="xax_count" href="Axes#wiki-xax_count">#</a> **xax_count**
