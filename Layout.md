@@ -1,15 +1,65 @@
-> [Wiki](Home) ▸ [List of Options](List-of-Options#layout) ▸ **Layout**
+> [Wiki](Home) ▸ [List of Options](List-of-Options#layout) ▸ **Layout Options**
 
-## Layout
+## Layout Options
 
-<a name="animate_on_load" href="List-of-Options#wiki-animate_on_load">#</a> **animate_on_load**
+<a name="buffer" href="Chart#wiki-buffer">#</a> **buffer**
 
-Determines whether or not the line chart, or set of line charts in a multi-line chart, are animated on first load. If set to true, each line is animated from a flat line that is drawn at a line's median value to the line's final shape.
+The buffer size in pixels between the actual chart area and the margins.
 
-Possible values: {**false**, true}
+Possible values: {**8**, number}
 
-<a name="top" href="List-of-Options#wiki-top">#</a> **top**
 
-Sets the size of the chart's top margin, in pixels.
+<a name="bottom" href="Chart#wiki-bottom">#</a> **bottom**
 
-Possible values: {**40**, integer}
+The size of the bottom margin in pixels.
+
+Possible values: {**30**, number}
+
+
+<a name="height" href="Chart#wiki-height">#</a> **height**
+
+The height of the entire graphic in pixels.
+
+Possible values: {**220**, number}
+
+
+<a name="left" href="Chart#wiki-left">#</a> **left**
+
+The size of the left margin in pixels.
+
+Possible values: {**50**, number}
+
+
+<a name="right" href="Chart#wiki-right">#</a> **right**
+
+The size of the right margin in pixels.
+
+Possible values: {**10**, number}
+
+
+<a name="small_height_threshold" href="Chart#wiki-small_height_threshold">#</a> **small_height_threshold**
+
+The height threshold in pixels for when the axis labels for a chart ought to be reduced in size.
+
+Possible values: {**120**, number}
+
+
+<a name="small_width_threshold" href="Chart#wiki-small_width_threshold">#</a> **small_width_threshold**
+
+The width threshold in pixels for when the axis labels for a chart ought to be reduced in size.
+
+Possible values: {**160**, number}
+
+
+<a name="top" href="Chart#wiki-top">#</a> **top**
+
+The size of the top margin in pixels.
+
+Possible values: {**40**, number}
+
+
+<a name="width" href="Chart#wiki-width">#</a> **width**
+
+The width of the entire graphic in pixels.
+
+Possible values: {**350**, number}
