@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ [List of Options](List-of-Options#chart) ▸ **Chart**
 
-## Chart
+## Chart Options
 
 <a name="animate_on_load" href="Chart#wiki-animate_on_load">#</a> **animate_on_load**
 
