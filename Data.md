@@ -2,14 +2,26 @@
 
 ## Data
 
-<a name="animate_on_load" href="List-of-Options#wiki-animate_on_load">#</a> **animate_on_load**
+<a name="data" href="Chart#wiki-data">#</a> **data**
 
-Determines whether or not the line chart, or set of line charts in a multi-line chart, are animated on first load. If set to true, each line is animated from a flat line that is drawn at a line's median value to the line's final shape.
+The data as an array of objects, for instance
 
-Possible values: {**false**, true}
+```javascript
+["value": 10, "date": "2014-05-10",
+"value": 20, "date": "2014-15-11"]
+```
 
-<a name="top" href="List-of-Options#wiki-top">#</a> **top**
 
-Sets the size of the chart's top margin, in pixels.
+<a name="x_accessor" href="Chart#wiki-x_accessor">#</a> **x_accessor**
 
-Possible values: {**40**, integer}
+The name of the element in the data that should be considered the x-accessor.
+
+Possible values: {**data**, string}
+
+
+
+<a name="y_accessor" href="Chart#wiki-y_accessor">#</a> **y_accessor**
+
+The name of the element in the data that should be considered the y-accessor.
+
+Possible values: {**value**, string}
