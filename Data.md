@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ [List of Options](List-of-Options#data) ▸ **Data**
 
-## Data
+## Data Options
 
 <a name="data" href="Chart#wiki-data">#</a> **data**
 
