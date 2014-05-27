@@ -20,50 +20,50 @@ moz_chart({
 For each option, the default value is shown in bold.
 
 ### Axes
-* <a href="List-of-Options#wiki-inflator">inflator</a>
-* <a href="List-of-Options#wiki-max_x">max_x</a>
-* <a href="List-of-Options#wiki-max_y">max_y</a>
-* <a href="List-of-Options#wiki-min_x">min_x</a>
-* <a href="List-of-Options#wiki-min_y">min_y</a>
-* <a href="List-of-Options#wiki-show_years">show_years</a>
-* <a href="List-of-Options#wiki-small_text">small_text</a>
-* <a href="List-of-Options#wiki-xax_count">xax_count</a>
-* <a href="List-of-Options#wiki-xax_format">xax_format</a>
-* <a href="List-of-Options#wiki-x_label">x_label</a>
-* <a href="List-of-Options#wiki-xax_tick">xax_tick</a>
-* <a href="List-of-Options#wiki-xax_units">xax_units</a>
-* <a href="List-of-Options#wiki-yax_count">yax_count</a>
-* <a href="List-of-Options#wiki-yax_tick">yax_tick</a>
-* <a href="List-of-Options#wiki-y_label">y_label</a>
+* <a href="Axes#wiki-inflator">inflator</a>
+* <a href="Axes#wiki-max_x">max_x</a>
+* <a href="Axes#wiki-max_y">max_y</a>
+* <a href="Axes#wiki-min_x">min_x</a>
+* <a href="Axes#wiki-min_y">min_y</a>
+* <a href="Axes#wiki-show_years">show_years</a>
+* <a href="Axes#wiki-small_text">small_text</a>
+* <a href="Axes#wiki-xax_count">xax_count</a>
+* <a href="Axes#wiki-xax_format">xax_format</a>
+* <a href="Axes#wiki-x_label">x_label</a>
+* <a href="Axes#wiki-xax_tick">xax_tick</a>
+* <a href="Axes#wiki-xax_units">xax_units</a>
+* <a href="Axes#wiki-yax_count">yax_count</a>
+* <a href="Axes#wiki-yax_tick">yax_tick</a>
+* <a href="Axes#wiki-y_label">y_label</a>
 
 ### Chart
-* <a href="List-of-Options#wiki-animate_on_load">animate_on_load</a>
-* <a href="List-of-Options#wiki-area">area</a>
-* <a href="List-of-Options#wiki-baselines">baselines</a>
-* <a href="List-of-Options#wiki-chart_type">chart_type</a>
-* <a href="List-of-Options#wiki-decimals">decimals</a>
-* <a href="List-of-Options#wiki-format">format</a>
-* <a href="List-of-Options#wiki-linked">linked</a>
-* <a href="List-of-Options#wiki-list">list</a>
-* <a href="List-of-Options#wiki-markers">markers</a>
-* <a href="List-of-Options#wiki-rollover_callback">rollover_callback</a>
-* <a href="List-of-Options#wiki-show_confidence_band">show_confidence_band</a>
-* <a href="List-of-Options#wiki-show_rollover_text">show_rollover_text</a>
-* <a href="List-of-Options#wiki-target">target</a>
-* <a href="List-of-Options#wiki-transition_on_update">transition_on_update</a>
+* <a href="Chart#wiki-animate_on_load">animate_on_load</a>
+* <a href="Chart#wiki-area">area</a>
+* <a href="Chart#wiki-baselines">baselines</a>
+* <a href="Chart#wiki-chart_type">chart_type</a>
+* <a href="Chart#wiki-decimals">decimals</a>
+* <a href="Chart#wiki-format">format</a>
+* <a href="Chart#wiki-linked">linked</a>
+* <a href="Chart#wiki-list">list</a>
+* <a href="Chart#wiki-markers">markers</a>
+* <a href="Chart#wiki-rollover_callback">rollover_callback</a>
+* <a href="Chart#wiki-show_confidence_band">show_confidence_band</a>
+* <a href="Chart#wiki-show_rollover_text">show_rollover_text</a>
+* <a href="Chart#wiki-target">target</a>
+* <a href="Chart#wiki-transition_on_update">transition_on_update</a>
 
 ### Data
-* <a href="List-of-Options#wiki-data">data</a>
-* <a href="List-of-Options#wiki-x_accessor">x_accessor</a>
-* <a href="List-of-Options#wiki-y_accessor">y_accessor</a>
+* <a href="Data#wiki-data">data</a>
+* <a href="Data#wiki-x_accessor">x_accessor</a>
+* <a href="Data#wiki-y_accessor">y_accessor</a>
 
 ### Layout
-* <a href="List-of-Options#wiki-buffer">buffer</a>
-* <a href="List-of-Options#wiki-bottom">bottom</a>
-* <a href="List-of-Options#wiki-height">height</a>
-* <a href="List-of-Options#wiki-left">left</a>
-* <a href="List-of-Options#wiki-right">right</a>
-* <a href="List-of-Options#wiki-small_height_threshold">small_height_threshold</a>
-* <a href="List-of-Options#wiki-small_width_threshold">small_width_threshold</a>
-* <a href="List-of-Options#wiki-top">top</a>
-* <a href="List-of-Options#wiki-width">width</a>
+* <a href="Layout#wiki-buffer">buffer</a>
+* <a href="Layout#wiki-bottom">bottom</a>
+* <a href="Layout#wiki-height">height</a>
+* <a href="Layout#wiki-left">left</a>
+* <a href="Layout#wiki-right">right</a>
+* <a href="Layout#wiki-small_height_threshold">small_height_threshold</a>
+* <a href="Layout#wiki-small_width_threshold">small_width_threshold</a>
+* <a href="Layout#wiki-top">top</a>
+* <a href="Layout#wiki-width">width</a>
