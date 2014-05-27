@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ **List of Options**
+> [Wiki](Home) ▸ **List of options**
 
 In _metrics-graphics.js_, a chart is built using a stateless function called moz_chart, which is initialized with a set of default options. Any options that are passed into the function replace the default ones. Here is an example of a simple chart, being built by defining a small set of options.
 
