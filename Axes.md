@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [List of Options](List-of-Options) ▸ **Axes**
+> [Wiki](Home) ▸ [List of Options](List-of-Options#axes) ▸ **Axes**
 
 ## Axes
 
