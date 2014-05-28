@@ -23,6 +23,6 @@ Patience, grasshopper...
 ## Resources
 * [Examples](http://mozilla.github.io/metrics-graphics/)
 * [List of options](https://github.com/mozilla/metrics-graphics/wiki/List-of-Options)
-* [Chart types](https://github.com/mozilla/metrics-graphics/wiki/Chart-Types)
-* [Layouts](https://github.com/mozilla/metrics-graphics/wiki/Layouts)
-* [Best practices](https://github.com/mozilla/metrics-graphics/wiki/Best-Practices)
+* [Chart types](https://github.com/mozilla/metrics-graphics/wiki/Chart-Types)  (TBA)
+* [Layouts](https://github.com/mozilla/metrics-graphics/wiki/Layouts)  (TBA)
+* [Best practices](https://github.com/mozilla/metrics-graphics/wiki/Best-Practices) (TBA)
