@@ -4,7 +4,7 @@
 
 <a name="inflator" href="Axes#wiki-inflator">#</a> **inflator**
 
-TBA.
+@hamilton TBA.
 
 Possible values: {**10/9**, number}
 
