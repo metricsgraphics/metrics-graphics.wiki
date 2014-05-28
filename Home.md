@@ -16,6 +16,7 @@ The library depends on D3 to facilitate charting, Bootstrap to facilitate layout
 
 ## How the library works
 Patience, grasshopper...
+(Add a bit about how to generate fake data using our included script?)
 
 ## How to contribute
 Patience, grasshopper...
