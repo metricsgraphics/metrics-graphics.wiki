@@ -15,10 +15,10 @@ http://mozilla.github.io/metrics-graphics
 The library depends on D3 to facilitate charting, Bootstrap to facilitate layout and jQuery, which we're currently using to facilitate DOM manipulations, but may well do away with in the future.
 
 ## Resources
-1. [Examples](http://mozilla.github.io/metrics-graphics/)
-2. [List of options](https://github.com/mozilla/metrics-graphics/wiki/List-of-Options)
-3. [Chart types](https://github.com/mozilla/metrics-graphics/wiki/Chart-Types)
-4. [Layouts](https://github.com/mozilla/metrics-graphics/wiki/Layouts)
-5. [Best practices](https://github.com/mozilla/metrics-graphics/wiki/Best-Practices)
-6. [How the library works](https://github.com/mozilla/metrics-graphics/wiki/How-The-Library-Works)
-7. [How to contribute](https://github.com/mozilla/metrics-graphics/wiki/How-to-Contribute)
+* [Examples](http://mozilla.github.io/metrics-graphics/)
+* [List of options](https://github.com/mozilla/metrics-graphics/wiki/List-of-Options)
+* [Chart types](https://github.com/mozilla/metrics-graphics/wiki/Chart-Types)
+* [Layouts](https://github.com/mozilla/metrics-graphics/wiki/Layouts)
+* [Best practices](https://github.com/mozilla/metrics-graphics/wiki/Best-Practices)
+* [How the library works](https://github.com/mozilla/metrics-graphics/wiki/How-The-Library-Works)
+* [How to contribute](https://github.com/mozilla/metrics-graphics/wiki/How-to-Contribute)
