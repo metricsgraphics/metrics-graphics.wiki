@@ -14,12 +14,8 @@ http://metricsgraphicsjs.org
 ## Dependencies
 The library depends on D3 to facilitate charting, Bootstrap to facilitate layout and jQuery, which we're currently using to facilitate DOM manipulations, but may well do away with in the future.
 
-## How the library works
-Patience, grasshopper...
-(Add a bit about how to generate fake data using our included script?)
-
 ## How to contribute
-Patience, grasshopper...
+We're grateful for anyone wishing to contribute to the library. Feel free to fork the project and submit your changes as Pull Requests. If both of us r+ the Pull Request, we'll merge it into master. Thanks
 
 ## Resources
 * [Examples](http://metricsgraphicsjs.org)
