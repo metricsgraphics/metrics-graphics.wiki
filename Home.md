@@ -22,7 +22,7 @@ Patience, grasshopper...
 Patience, grasshopper...
 
 ## Resources
-* [Examples](http://mozilla.github.io/metrics-graphics/)
+* [Examples](http://metricsgraphicsjs.org)
 * [List of options](https://github.com/mozilla/metrics-graphics/wiki/List-of-Options)
 * [Chart types](https://github.com/mozilla/metrics-graphics/wiki/Chart-Types)  (TBA)
 * [Layouts](https://github.com/mozilla/metrics-graphics/wiki/Layouts)  (TBA)
