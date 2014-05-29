@@ -4,7 +4,7 @@ _MetricsGraphics.js_ is a library optimized for visualizing and laying out time-
 
 It was born out of a frustration—we have independently copied and pasted much of our visualization and chart functions across disparate projects, with small important changes done over and over again. To save us time and energy, we now simply pull from this repository. We made this repository public due to demand from within Mozilla. We hope that the code will be useful to all, but frankly it is useful enough for us, and that's all we need.
 
-http://mozilla.github.io/metrics-graphics
+http://metricsgraphicsjs.org
 
 ## Quick-start guide
 1. Download the latest release from [here](https://github.com/mozilla/metrics-graphics/releases).
