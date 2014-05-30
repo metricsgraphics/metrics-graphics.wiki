@@ -21,5 +21,3 @@ We're grateful for anyone wishing to contribute to the library. Feel free to for
 * [Examples](http://metricsgraphicsjs.org)
 * [List of options](https://github.com/mozilla/metrics-graphics/wiki/List-of-Options)
 * [Chart types](https://github.com/mozilla/metrics-graphics/wiki/Chart-Types)  (TBA)
-* [Layouts](https://github.com/mozilla/metrics-graphics/wiki/Layouts)  (TBA)
-* [Best practices](https://github.com/mozilla/metrics-graphics/wiki/Best-Practices) (TBA)
