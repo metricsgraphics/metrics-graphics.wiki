@@ -79,7 +79,7 @@ moz_chart({
 ```
 
 
-<a name="list" href="Chart#wiki-point_size">#</a> **point_size**
+<a name="point_size" href="Chart#wiki-point_size">#</a> **point_size**
 
 The radius of the dot that appears when the mouse hovers on a data point.
 
