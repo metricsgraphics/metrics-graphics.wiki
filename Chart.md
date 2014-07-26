@@ -49,7 +49,6 @@ Determines whether the data is counts or percentages.
 Possible values: {**count**, percentage}
 
 
-
 <a name="linked" href="Chart#wiki-linked">#</a> **linked**
 
 Links together all other graphs whose _linked_ option is set to true. When one chart in that set is rolled over, the corresponding values in the other charts are also rolled over.
@@ -78,6 +77,13 @@ moz_chart({
     markers: release_markers
 })
 ```
+
+
+<a name="list" href="Chart#wiki-point_size">#</a> **point_size**
+
+The radius of the dot that appears when the mouse hovers on a data point.
+
+Possible values: {**2.5**, number}
 
 
 <a name="rollover_callback" href="Chart#wiki-rollover_callback">#</a> **rollover_callback**
