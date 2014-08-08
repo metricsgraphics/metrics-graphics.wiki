@@ -41,6 +41,7 @@ For each option, the default value is shown in bold.
 * <a href="Chart#wiki-area">area</a>
 * <a href="Chart#wiki-baselines">baselines</a>
 * <a href="Chart#wiki-chart_type">chart_type</a>
+* <a href="Chart#wiki-custom-line-color-map">custom_line_color_map</a>
 * <a href="Chart#wiki-decimals">decimals</a>
 * <a href="Chart#wiki-format">format</a>
 * <a href="Chart#wiki-linked">linked</a>
