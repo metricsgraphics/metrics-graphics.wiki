@@ -39,8 +39,6 @@ Possible values: {**line**, histogram, point, missing-data}
 
 Allows an arbitrary mapping of lines to colors, which can be useful when updating a particular chart's container with new data, where the new data removes one or more line series and you need to maintain the existing mapping of lines to colors. For instance, setting this option to [2,3] will map line 1 to color 2 and line 2 to color 3, rather than applying the default behavior, which is to map line 1 to color 1 and line 2 to color 2.
 
-Possible values: {**[]**, integer array}
-
 
 <a name="decimals" href="Chart#wiki-decimals">#</a> **decimals**
 
