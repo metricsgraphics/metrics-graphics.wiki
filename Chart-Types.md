@@ -1,6 +1,7 @@
 Here is an explanation of each of the chart types we support.
 
 * [line charts](#line)
+* [histograms](#histogram)
 * [scatterplots](#scatterplots)
 * [quantile charts](#quantiles)
 
