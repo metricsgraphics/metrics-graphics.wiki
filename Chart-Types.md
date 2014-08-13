@@ -8,6 +8,7 @@ We currently support three three chart types, with a fourth that we'll be adding
 
 **4. Quantile plots**: Quantile plots arise fairly commonly for us. We are often in the position of figuring out how distributions change over time.
 
+
 We have a clean way of separating out code that is common to constructing charts from code that is idiosyncratic. This makes our framework extensible, allowing us to easily add new chart types. Each chart type in metrics-graphics.js has four functions:
 
 * **init**: Precomputes data if necessary and builds the chart's axes. It also takes care of cleanly updating an existing chart if it is repopulated with data 
@@ -20,3 +21,5 @@ Building a chart type is hence as easy as this
 ````javascript
 charts.point(args).markers().mainPlot().rollover();
 ````
+
+Our code is well-documented, so take a look at js/metrics-graphics.js for more.
