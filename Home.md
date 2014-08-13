@@ -20,4 +20,4 @@ We're grateful for anyone wishing to contribute to the library. Feel free to for
 ## Resources
 * [Examples](http://metricsgraphicsjs.org)
 * [List of options](https://github.com/mozilla/metrics-graphics/wiki/List-of-Options)
-* [Chart types](https://github.com/mozilla/metrics-graphics/wiki/Chart-Types)  (TBA)
+* [Chart types](https://github.com/mozilla/metrics-graphics/wiki/Chart-Types)
