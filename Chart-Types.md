@@ -4,7 +4,7 @@ We currently support or have plans to support four chart types.
 
 **2. Histograms**: We use histograms a fair bit in a small number of high-impact projects, and so the upcoming v0.3 will see the introduction of histograms as a new chart type.
 
-**3. Scatterplots**: Scatterplots are useful, though not necessarily as common for us as the line chart. We have a basic scatterplot chart type, which we will be extending and releasing in v0.4.
+**3. Scatter plots**: Scatter plots are useful, though not necessarily as common for us as the line chart. We have a basic scatter plot chart type, which we will be fully supporting in v0.4.
 
 **4. Quantile plots**: We tend to use quantile plots a lot and often find ourselves in the position of figuring out how distributions change over time. Quantile plots are planned for v0.4.
 
@@ -13,15 +13,15 @@ We have a clean way of separating out code that is common to constructing all ch
 
 * **init**: Precomputes data if necessary, builds a chart's axes and takes care of cleanly updating an existing chart's target container if it is repopulated with data.
 * **mainPlot**: Constructs the SVG container and plots the data, i.e. lines for line charts, bars for histograms and so on.
-* **markers**: Adds any annotations and baselines that may have been specified
-* **rollover**: Specifies the rollover functionality for elements by in turn calling _rolloverOn_ and _rolloverOff_
+* **markers**: Adds any annotations and baselines that may have been specified.
+* **rollover**: Specifies the rollover functionality for elements by in turn calling _rolloverOn_ and _rolloverOff_.
 
-Building a chart type is hence as easy as this:
+Building a chart is hence as easy as this:
 
 ````javascript
 charts.point(args).markers().mainPlot().rollover();
 ````
 
-Our code is well-documented, so take a look at js/metrics-graphics.js for more. It is important to note that we don't maintain state, which means that in order to update data, one would simply call moz_chart() with new data on an existing DOM element.
+Our code is well-documented, so take a look at js/metrics-graphics.js for more. It is important to note that we don't maintain state, which means that in order to update data, one would simply call moz_chart() with new data on an existing chart's container.
 
 To see examples of all of these charts, [take a look at the examples page](http://metricsgraphicsjs.org/). We update that pretty frequently, since it also serves as a great way for us to spot regressions.
