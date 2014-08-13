@@ -4,7 +4,7 @@ We currently support or have plans to support four chart types.
 
 **2. Histograms**: We use histograms a fair bit in a small number of high-impact projects, and so the upcoming v0.3 will see the introduction of histograms as a new chart type.
 
-**3. Scatter plots**: Scatter plots are useful, though not necessarily as common for us as the line chart. We have a basic scatter plot chart type, which we will be fully supporting in v0.4.
+**3. Scatter plots**: Scatter plots are useful, though not necessarily as common for us as line charts. We currently have a basic scatter plot chart type. We will fully support scatter plots in v0.4.
 
 **4. Quantile plots**: We tend to use quantile plots a lot and often find ourselves in the position of figuring out how distributions change over time. Quantile plots are planned for v0.4.
 
