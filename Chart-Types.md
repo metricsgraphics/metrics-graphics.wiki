@@ -23,3 +23,5 @@ charts.point(args).markers().mainPlot().rollover();
 ````
 
 Our code is well-documented, so take a look at js/metrics-graphics.js for more. It is important to note that we don't maintain state, which means that in order to update data, one would simply call moz_chart() with new data on an existing DOM element.
+
+To see examples of all of these charts, [take a look at the examples page](http://metricsgraphicsjs.org/). We update that pretty frequently, since it also serves as a great way for us to spot regressions.
