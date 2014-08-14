@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [List of Options](List-of-Options#chart) ▸ **Chart**
+> [Home](https://github.com/mozilla/metrics-graphics#quick-start-guide) ▸ [List of Options](List-of-Options#chart) ▸ **Chart**
 
 ## Chart Options
 
