@@ -4,21 +4,21 @@
 
 <a name="bar_margin" href="Chart#wiki-bar_margin">#</a> **bar_margin**
 
-Lorem Ipsum
+The margin between bars.
 
 Possible values: {**1**, number}
 
 
 <a name="binned" href="Chart#wiki-binned">#</a> **binned**
 
-Lorem Ipsum
+Specifies whether the histogram data is already binned. If not, we use [d3.histogram.layout()](https://github.com/mbostock/d3/wiki/Histogram-Layout#histogram), which uses Sturges' formula.
 
 Possible values: {**false**, true}
 
 
 <a name="bins" href="Chart#wiki-bins">#</a> **bins**
 
-Lorem Ipsum
+The number of bins to use.
 
 Possible values: {**null**, number}
 
