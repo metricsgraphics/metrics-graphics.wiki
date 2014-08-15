@@ -74,6 +74,3 @@ For each option, the default value is shown in bold.
 * <a href="Histogram#wiki-bar_margin">bar_margin</a>
 * <a href="Histogram#wiki-binned">binned</a>
 * <a href="Histogram#wiki-bins">bins</a>
-* <a href="Histogram#wiki-processed_dx_accessor">processed_dx_accessor</a>
-* <a href="Histogram#wiki-processed_x_accessor">processed_x_accessor</a>
-* <a href="Histogram#wiki-processed_y_accessor">processed_y_accessor</a>
