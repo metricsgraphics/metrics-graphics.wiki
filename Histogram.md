@@ -21,25 +21,3 @@ Possible values: {**false**, true}
 The number of bins to use.
 
 Possible values: {**null**, number}
-
-
-<a name="processed_dx_accessor" href="Chart#wiki-processed_dx_accessor">#</a> **processed_dx_accessor**
-
-Lorem Ipsum
-
-Possible values: {**dx**, string}
-
-
-
-<a name="processed_x_accessor" href="Chart#wiki-processed_x_accessor">#</a> **processed_x_accessor**
-
-Lorem Ipsum
-
-Possible values: {**x**, string}
-
-
-<a name="processed_y_accessor" href="Chart#wiki-processed_y_accessor">#</a> **processed_y_accessor**
-
-Lorem Ipsum
-
-Possible values: {**y**, string}
