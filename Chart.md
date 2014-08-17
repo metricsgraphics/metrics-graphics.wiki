@@ -53,6 +53,11 @@ Determines whether the data is counts or percentages.
 
 Possible values: {**count**, percentage}
 
+<a name="interpolate" href="Chart#wiki-interpolate">#</a> **interpolate**
+
+Interpolation method to use when rendering lines. See <a href="https://github.com/mbostock/d3/wiki/SVG-Shapes#line_interpolate">here</a>.
+
+Possible values: {**cardinal**, linear, linear-closed, step, step-before, step-after, basis, basis-open, basis-closed, bundle, cardinal-open, cardinal-closed, monotone}
 
 <a name="linked" href="Chart#wiki-linked">#</a> **linked**
 
