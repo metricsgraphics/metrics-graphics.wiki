@@ -112,3 +112,10 @@ Possible values: {**5**, number}
 The label to show beside the y-axis.
 
 Possible values: {**null**, string}
+
+
+<a name="y_scale_type" href="Axes#wiki-y_scale_type">#</a> **y_scale_type**
+
+The y-scale format.
+
+Possible values: {**linear**, log}
