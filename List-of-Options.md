@@ -35,6 +35,7 @@ For each option, the default value is shown in bold.
 * <a href="Axes#wiki-yax_count">yax_count</a>
 * <a href="Axes#wiki-yax_tick">yax_tick</a>
 * <a href="Axes#wiki-y_label">y_label</a>
+* <a href="Axes#wiki-y_scale_type">y_scale_type</a>
 
 ### Chart
 * <a href="Chart#wiki-animate_on_load">animate_on_load</a>
