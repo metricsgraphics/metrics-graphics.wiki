@@ -116,6 +116,6 @@ Possible values: {**null**, string}
 
 <a name="y_scale_type" href="Axes#wiki-y_scale_type">#</a> **y_scale_type**
 
-The y-scale format.
+The y-axis scale type.
 
 Possible values: {**linear**, log}
