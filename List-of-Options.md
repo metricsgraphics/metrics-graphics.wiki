@@ -74,6 +74,10 @@ For each option, the default value is shown in bold.
 * <a href="Layout#wiki-top">top</a>
 * <a href="Layout#wiki-width">width</a>
 
+### Bar
+* <a href="Bar#wiki-padding_percentage">padding_percentage</a>
+* <a href="Bar#wiki-outer_padding_percentage">outer_padding_percentage</a>
+
 ### Histogram
 * <a href="Histogram#wiki-bar_margin">bar_margin</a>
 * <a href="Histogram#wiki-binned">binned</a>
@@ -82,7 +86,3 @@ For each option, the default value is shown in bold.
 ### Scatterplot
 * <a href="Scatterplot#wiki-lowess">lowess</a>
 * <a href="Scatterplot#wiki-ls">ls</a>
-
-### Bar
-* <a href="Bar#wiki-padding_percentage">padding_percentage</a>
-* <a href="Bar#wiki-outer_padding_percentage">outer_padding_percentage</a>
