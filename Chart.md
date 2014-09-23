@@ -95,6 +95,11 @@ moz_chart({
 })
 ```
 
+<a name="max_data_size" href="Chart#wiki-max_data_size">#</a> **max_data_size**
+
+Explicitly specify the the max number of line series in the chart, for use with [custom_line_color_map](Chart#wiki-custom_line_color_map).
+
+Possible values: {**null**, _number_}
 
 <a name="point_size" href="Chart#wiki-point_size">#</a> **point_size**
 
