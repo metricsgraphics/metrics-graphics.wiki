@@ -5,13 +5,13 @@ In _metrics-graphics.js_, a chart is built using a stateless function called moz
 ```
 moz_chart({
     title: "Downloads",
-    description: "This chart shows Firefox GA downloads for the past six months."
-    data: downloads_data, \\ an array of objects, such as [{value:100,date:...},...]
+    description: "This chart shows a time-series of downloads"
+    data: downloads_data, \\ an array of objects
     width: 600,
     height: 250,
-    target: '#downloads', \\ the html element in which the chart is populated
-    x_accessor: 'date',  \\ the key that accesses the x value
-    y_accessor: 'value', \\ the key that accesses the y value
+    target: '#downloads',
+    x_accessor: 'date',
+    y_accessor: 'value',
 })
 ``` 
 
