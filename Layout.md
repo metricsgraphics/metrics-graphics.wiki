@@ -6,35 +6,35 @@
 
 The buffer size in pixels between the actual chart area and the margins.
 
-Possible values: {**8**, number}
+Possible values: {**8**, _number_}
 
 
 <a name="bottom" href="Chart#wiki-bottom">#</a> **bottom**
 
 The size of the bottom margin in pixels.
 
-Possible values: {**30**, number}
+Possible values: {**30**, _number_}
 
 
 <a name="height" href="Chart#wiki-height">#</a> **height**
 
 The height of the entire graphic in pixels.
 
-Possible values: {**220**, number}
+Possible values: {**220**, _number_}
 
 
 <a name="left" href="Chart#wiki-left">#</a> **left**
 
 The size of the left margin in pixels.
 
-Possible values: {**50**, number}
+Possible values: {**50**, _number_}
 
 
 <a name="right" href="Chart#wiki-right">#</a> **right**
 
 The size of the right margin in pixels.
 
-Possible values: {**10**, number}
+Possible values: {**10**, _number_}
 
 
 <a name="small_height_threshold" href="Chart#wiki-small_height_threshold">#</a> **small_height_threshold**
@@ -48,18 +48,18 @@ Possible values: {**120**, number}
 
 The width threshold in pixels for when the axis labels for a chart ought to be reduced in size.
 
-Possible values: {**160**, number}
+Possible values: {**160**, _number_}
 
 
 <a name="top" href="Chart#wiki-top">#</a> **top**
 
 The size of the top margin in pixels.
 
-Possible values: {**40**, number}
+Possible values: {**40**, _number_}
 
 
 <a name="width" href="Chart#wiki-width">#</a> **width**
 
 The width of the entire graphic in pixels.
 
-Possible values: {**350**, number}
+Possible values: {**350**, _number_}
