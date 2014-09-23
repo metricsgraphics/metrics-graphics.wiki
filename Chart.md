@@ -47,6 +47,13 @@ The number of decimals to show in a rollover.
 Possible values: {**2**, integer}
 
 
+<a name="error" href="Chart#wiki-error">#</a> **error**
+
+If set, the chart will show an error icon and log the error to the console.
+
+Possible values: {_string_}
+
+
 <a name="format" href="Chart#wiki-format">#</a> **format**
 
 Determines whether the data is counts or percentages.
@@ -93,7 +100,7 @@ moz_chart({
 
 The radius of the dot that appears when the mouse hovers on a data point.
 
-Possible values: {**2.5**, number}
+Possible values: {**2.5**, _number_}
 
 
 <a name="rollover_callback" href="Chart#wiki-rollover_callback">#</a> **rollover_callback**
@@ -137,7 +144,7 @@ Possible values: {**true**, false}
 
 The ID of the DOM element in which the chart will be added, for instance _#the-chart_.
 
-Possible values: {**null**, string}
+Possible values: {**#viz**, _string_}
 
 
 <a name="transition_on_update" href="Chart#wiki-transition_on_update">#</a> **transition_on_update**
