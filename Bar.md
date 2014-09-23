@@ -13,4 +13,4 @@ Possible values: {**0.1**, _number_}
 
 TBA
 
-Possible values: {**false**, true}
+Possible values: {**0.1**, _number_}
