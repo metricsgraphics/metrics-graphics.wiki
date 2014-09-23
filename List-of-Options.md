@@ -44,11 +44,13 @@ For each option, the default value is shown in bold.
 * <a href="Chart#wiki-chart_type">chart_type</a>
 * <a href="Chart#wiki-custom_line_color_map">custom_line_color_map</a>
 * <a href="Chart#wiki-decimals">decimals</a>
+* <a href="Chart#wiki-error">error</a>
 * <a href="Chart#wiki-format">format</a>
 * <a href="Chart#wiki-interpolate">interpolate</a>
 * <a href="Chart#wiki-linked">linked</a>
 * <a href="Chart#wiki-list">list</a>
 * <a href="Chart#wiki-markers">markers</a>
+* <a href="Chart#wiki-max_data_size">max_data_size (TBA)</a>
 * <a href="Chart#wiki-point_size">point_size</a>
 * <a href="Chart#wiki-rollover_callback">rollover_callback</a>
 * <a href="Chart#wiki-show_confidence_band">show_confidence_band</a>
@@ -76,3 +78,11 @@ For each option, the default value is shown in bold.
 * <a href="Histogram#wiki-bar_margin">bar_margin</a>
 * <a href="Histogram#wiki-binned">binned</a>
 * <a href="Histogram#wiki-bins">bins</a>
+
+### Scatterplot
+* <a href="Scatter#wiki-lowess">lowess (TBA)</a>
+* <a href="Scatter#wiki-ls">ls (TBA)</a>
+
+### Bar
+* <a href="Bar#wiki-padding_percentage">padding_percentage</a>
+* <a href="Bar#wiki-outer_padding_percentage">outer_padding_percentage</a>
