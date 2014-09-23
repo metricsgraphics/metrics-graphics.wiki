@@ -6,35 +6,35 @@
 
 @hamilton TBA.
 
-Possible values: {**10/9**, number}
+Possible values: {**10/9**, _number_}
 
 
 <a name="max_x" href="Axes#wiki-max_x">#</a> **max_x**
 
 The maximum x-value. By default, the value is inferred from the dataset. 
 
-Possible values: {**null**, number}
+Possible values: {**null**, _number_}
 
 
 <a name="max_y" href="Axes#wiki-max_y">#</a> **max_y**
 
 The maximum y-value. By default, the value is inferred from the dataset. 
 
-Possible values: {**null**, number}
+Possible values: {**null**, _number_}
 
 
 <a name="min_x" href="Axes#wiki-min_x">#</a> **min_x**
 
 The minimum x-value. By default, the value is inferred from the dataset. 
 
-Possible values: {**null**, number}
+Possible values: {**null**, _number_}
 
 
 <a name="min_y" href="Axes#wiki-min_y">#</a> **min_y**
 
 The minimum y-value. By default, the value is inferred from the dataset, though if the minimum y-value greater than 0, it is set to 0.
 
-Possible values: {**null**, number}
+Possible values: {**null**, _number_}
 
 
 <a name="show_years" href="Axes#wiki-show_years">#</a> **show_years**
@@ -55,7 +55,7 @@ Possible values: {**false**, true}
 
 The number of x-axis ticks. The actual number of ticks will be as close to the specified number as possible. 
 
-Possible values: {**6**, number}
+Possible values: {**6**, _number_}
 
 
 <a name="xax_format" href="Axes#wiki-xax_format">#</a> **xax_format**
@@ -76,42 +76,42 @@ For the full list of directives for formatting time, refer to [this list](https:
 
 The label to show below the x-axis.
 
-Possible values: {**null**, string}
+Possible values: {**null**, _string_}
 
 
 <a name="xax_tick" href="Axes#wiki-xax_tick">#</a> **xax_tick**
 
 The x-axis' tick length in pixels.
 
-Possible values: {**5**, number}
+Possible values: {**5**, _number_}
 
 
 <a name="xax_units" href="Axes#wiki-xax_units">#</a> **xax_units**
 
 The currency symbol to be shown alongside the x axis' labels. TBA (before/after)
 
-Possible values: {**null**, string}
+Possible values: {**null**, _string_}
 
 
 <a name="yax_count" href="Axes#wiki-yax_count">#</a> **yax_count**
 
 The number of y-axis ticks. The actual number of ticks will be as close to the specified number as possible. 
 
-Possible values: {**5**, number}
+Possible values: {**5**, _number_}
 
 
 <a name="yax_tick" href="Axes#wiki-yax_tick">#</a> **yax_tick**
 
 The y-axis' tick length in pixels.
 
-Possible values: {**5**, number}
+Possible values: {**5**, _number_}
 
 
 <a name="y_label" href="Axes#wiki-y_label">#</a> **y_label**
 
 The label to show beside the y-axis.
 
-Possible values: {**null**, string}
+Possible values: {**null**, _string_}
 
 
 <a name="y_scale_type" href="Axes#wiki-y_scale_type">#</a> **y_scale_type**
