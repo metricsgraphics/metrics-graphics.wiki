@@ -80,8 +80,8 @@ For each option, the default value is shown in bold.
 * <a href="Histogram#wiki-bins">bins</a>
 
 ### Scatterplot
-* <a href="Scatter#wiki-lowess">lowess (TBA)</a>
-* <a href="Scatter#wiki-ls">ls (TBA)</a>
+* <a href="Scatterplot#wiki-lowess">lowess</a>
+* <a href="Scatterplot#wiki-ls">ls</a>
 
 ### Bar
 * <a href="Bar#wiki-padding_percentage">padding_percentage</a>
