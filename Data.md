@@ -16,7 +16,7 @@ The data as an array of objects, for instance
 
 The name of the element in the data that should be considered the x-accessor.
 
-Possible values: {**data**, string}
+Possible values: {**data**, _string_}
 
 
 
@@ -24,4 +24,4 @@ Possible values: {**data**, string}
 
 The name of the element in the data that should be considered the y-accessor.
 
-Possible values: {**value**, string}
+Possible values: {**value**, _string_}
