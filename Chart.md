@@ -73,6 +73,24 @@ Links together all other graphs whose _linked_ option is set to true. When one c
 Possible values: {**false**, true}
 
 
+<a name="list" href="Chart#wiki-legend">#</a> **legend**
+
+An array of labels representing the legend to use for the passed-in data. The data is rendered from last to first, as will the legend.
+
+<a name="list" href="Chart#wiki-legend_target">#</a> **legend_target**
+
+When set, the specified container will be populated with the generated legend. For example
+
+```
+moz_chart({
+    legend: ['Line 3','Line 2','Line 1'],
+    legend_target: '.legend',
+});
+```
+
+Possible values: {**''**, string}
+
+
 <a name="list" href="Chart#wiki-list">#</a> **list**
 
 When set to true, the first element in each object in the data file is set as the x-accessor and the second one is set as the y-accessor.
