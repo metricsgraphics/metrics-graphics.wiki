@@ -88,9 +88,6 @@ moz_chart({
 });
 ```
 
-Possible values: {**''**, string}
-
-
 <a name="list" href="Chart#wiki-list">#</a> **list**
 
 When set to true, the first element in each object in the data file is set as the x-accessor and the second one is set as the y-accessor.
