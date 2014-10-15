@@ -3,7 +3,12 @@ The library offers an easy way to produce a button layout that can be used to ma
 Each call to _button_ takes up to three parameters: An identifier, a nicified name and a sort function, if applicable. In this case, we call the function _update_ whenever a button is clicked, which updates our charts. We also add a manual button called _Time Scale_ that isn't populated with our data array, but rather from a separate data object called time_scale. 
 
 ```javascript
-var data = [{'os': 'Windows', 'geo': 'US'}, {'os': 'Mac', 'geo': 'CA'}, {'os': 'Linux', 'geo': 'RU'}]
+var data = [
+    {'os': 'Windows', 'geo': 'US'},
+    {'os': 'Mac', 'geo': 'CA'},
+    {'os': 'Linux', 'geo': 'RU'}
+];
+
 var time_scale = ['weekly', 'monthly'];
 
 var global.buttons = new button_layout('.links-and-buttons')
