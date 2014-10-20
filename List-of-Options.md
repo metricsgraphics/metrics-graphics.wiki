@@ -62,6 +62,7 @@ For each option, the default value is shown in bold.
 
 ### Data
 * <a href="Data#wiki-data">data</a>
+* <a href="Data#wiki-missing_y_iz_zero">missing_y_iz_zero</a>
 * <a href="Data#wiki-x_accessor">x_accessor</a>
 * <a href="Data#wiki-y_accessor">y_accessor</a>
 
