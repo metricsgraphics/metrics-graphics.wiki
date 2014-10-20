@@ -11,7 +11,7 @@ The data as an array of objects, for instance
 "value": 20, "date": "2014-15-11"]
 ```
 
-<a name="missing_y_is_zero" href="Chart#wiki-missing_y_is_zero">#</a> **missing_y_is_zero**
+<a name="missing_is_zero" href="Chart#wiki-missing_is_zero">#</a> **missing_is_zero**
 
 If true and if the data object is a time series, missing data points will be treated as zeros.
 
