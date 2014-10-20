@@ -56,7 +56,7 @@ Possible values: {_string_}
 
 <a name="format" href="Chart#wiki-format">#</a> **format**
 
-Determines whether the data is counts or percentages.
+Sets the format of the data object, which is to say, counts or percentages.
 
 Possible values: {**count**, percentage}
 
