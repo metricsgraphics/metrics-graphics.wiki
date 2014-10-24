@@ -20,7 +20,7 @@ moz_chart({
 For each option, the default value is shown in bold.
 
 ### Axes
-* <a href="Axes#wiki-inflator">inflator (TBA)</a>
+* <a href="Axes#wiki-inflator">inflator</a>
 * <a href="Axes#wiki-max_x">max_x</a>
 * <a href="Axes#wiki-max_y">max_y</a>
 * <a href="Axes#wiki-min_x">min_x</a>
