@@ -87,5 +87,10 @@ For each option, the default value is shown in bold.
 * <a href="Histogram#wiki-bins">bins</a>
 
 ### Scatterplot
+* <a href="Scatterplot#wiki-color_accessor">color_accessor</a>
+* <a href="Scatterplot#wiki-color_range">color_range</a>
+* <a href="Scatterplot#wiki-point_size">point_size</a>
+* <a href="Scatterplot#wiki-size_accessor">size_accessor</a>
+* <a href="Scatterplot#wiki-size_range">size_range</a>
 * <a href="Scatterplot#wiki-lowess">lowess</a>
 * <a href="Scatterplot#wiki-ls">ls</a>
