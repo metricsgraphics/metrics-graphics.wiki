@@ -79,7 +79,7 @@ The label to show below the x-axis.
 Possible values: {**null**, _string_}
 
 
-<a name="xax_tick" href="Axes#wiki-xax_tick">#</a> **xax_tick**
+<a name="xax_tick_length" href="Axes#wiki-xax_tick_length">#</a> **xax_tick_length**
 
 The x-axis' tick length in pixels.
 
@@ -100,7 +100,7 @@ The number of y-axis ticks. The actual number of ticks will be as close to the s
 Possible values: {**5**, _number_}
 
 
-<a name="yax_tick" href="Axes#wiki-yax_tick">#</a> **yax_tick**
+<a name="yax_tick_length" href="Axes#wiki-yax_tick_length">#</a> **yax_tick_length**
 
 The y-axis' tick length in pixels.
 
