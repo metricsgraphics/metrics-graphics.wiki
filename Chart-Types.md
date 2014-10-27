@@ -1,16 +1,16 @@
 We currently support or have plans to support six chart types.
 
-**1. Line charts**: These are the most common types of charts that we make. As a result, we've invested a fair bit of time covering all of the use-cases that we typically encounter.
+**1. Line charts**
 
 **2. Histograms**
 
 **3. Scatter plots**
 
-**4. Bar charts** (Planned)
+**4. Bar charts** (in progress)
 
-**5. Quantile plots** (Planned)
+**5. Quantile plots** (planned)
 
-**6. Data tables** (Planned)
+**6. Data tables** (planned)
 
 We have a clean way of separating out code that is common to constructing all chart types from code that is idiosyncratic. This makes our framework extensible, allowing us to easily add new chart types. Each chart type in metrics-graphics.js has four functions:
 
