@@ -30,10 +30,10 @@ For each option, the default value is shown in bold.
 * <a href="Axes#wiki-xax_count">xax_count</a>
 * <a href="Axes#wiki-xax_format">xax_format</a>
 * <a href="Axes#wiki-x_label">x_label</a>
-* <a href="Axes#wiki-xax_tick">xax_tick</a>
+* <a href="Axes#wiki-xax_tick_length">xax_tick_length</a>
 * <a href="Axes#wiki-xax_units">xax_units</a>
 * <a href="Axes#wiki-yax_count">yax_count</a>
-* <a href="Axes#wiki-yax_tick">yax_tick</a>
+* <a href="Axes#wiki-yax_tick_length">yax_tick_length</a>
 * <a href="Axes#wiki-y_label">y_label</a>
 * <a href="Axes#wiki-y_scale_type">y_scale_type</a>
 
