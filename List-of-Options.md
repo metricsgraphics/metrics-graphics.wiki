@@ -17,7 +17,7 @@ moz_chart({
 
 ## List of Options
 
-### Axes
+### [Axes](https://github.com/mozilla/metrics-graphics/wiki/Axes)
 * <a href="Axes#wiki-inflator">inflator (TODO)</a>
 * <a href="Axes#wiki-max_x">max_x</a>
 * <a href="Axes#wiki-max_y">max_y</a>
@@ -35,7 +35,7 @@ moz_chart({
 * <a href="Axes#wiki-y_label">y_label</a>
 * <a href="Axes#wiki-y_scale_type">y_scale_type</a>
 
-### Chart
+### [Chart](https://github.com/mozilla/metrics-graphics/wiki/Chart)
 * <a href="Chart#wiki-animate_on_load">animate_on_load</a>
 * <a href="Chart#wiki-area">area</a>
 * <a href="Chart#wiki-baselines">baselines</a>
@@ -58,13 +58,13 @@ moz_chart({
 * <a href="Chart#wiki-target">target</a>
 * <a href="Chart#wiki-transition_on_update">transition_on_update</a>
 
-### Data
+### [Data](https://github.com/mozilla/metrics-graphics/wiki/Data)
 * <a href="Data#wiki-data">data</a>
 * <a href="Data#wiki-missing_is_zero">missing_is_zero</a>
 * <a href="Data#wiki-x_accessor">x_accessor</a>
 * <a href="Data#wiki-y_accessor">y_accessor</a>
 
-### Layout
+### [Layout](https://github.com/mozilla/metrics-graphics/wiki/Layout)
 * <a href="Layout#wiki-buffer">buffer</a>
 * <a href="Layout#wiki-bottom">bottom</a>
 * <a href="Layout#wiki-height">height</a>
@@ -75,16 +75,16 @@ moz_chart({
 * <a href="Layout#wiki-top">top</a>
 * <a href="Layout#wiki-width">width</a>
 
-### Bar
+### [Bar](https://github.com/mozilla/metrics-graphics/wiki/Bar)
 * <a href="Bar#wiki-padding_percentage">padding_percentage</a>
 * <a href="Bar#wiki-outer_padding_percentage">outer_padding_percentage</a>
 
-### Histogram
+### [Histogram](https://github.com/mozilla/metrics-graphics/wiki/Histogram)
 * <a href="Histogram#wiki-bar_margin">bar_margin</a>
 * <a href="Histogram#wiki-binned">binned</a>
 * <a href="Histogram#wiki-bins">bins</a>
 
-### Scatterplot
+### [Scatterplot](https://github.com/mozilla/metrics-graphics/wiki/Scatterplot)
 * <a href="Scatterplot#wiki-color_accessor">color_accessor (TBA)</a>
 * <a href="Scatterplot#wiki-color_range">color_range (TBA)</a>
 * <a href="Scatterplot#wiki-point_size">point_size (TBA)</a>
