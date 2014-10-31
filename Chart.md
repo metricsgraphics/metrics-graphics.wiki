@@ -22,7 +22,7 @@ Specifies whether to add any baselines to the chart. Baselines are horizontal li
 
 ```javascript
 var adi_baselines = [{value:160000000, label:'a baseline'}];
-moz_chart({
+data_graphic({
     ...
     baselines: adi_baselines
 })
@@ -82,7 +82,7 @@ An array of labels representing the legend to use for the passed-in data. The da
 When set, the specified container will be populated with the generated legend. For example
 
 ```
-moz_chart({
+data_graphic({
     legend: ['Line 3','Line 2','Line 1'],
     legend_target: '.legend',
 });
@@ -104,7 +104,7 @@ var release_markers = [
     {'date': new Date('2014-02-01'), 'label': '1st Milestone'},
     {'date': new Date('2014-03-15'), 'label': '2nd Milestone'}
 ];
-moz_chart({
+data_graphic({
     ...
     markers: release_markers
 })
@@ -128,7 +128,7 @@ Possible values: {**2.5**, _number_}
 An optional function to call whenever a rollover is triggered. The function might perform custom formatting on the rollover text, for instance:
 
 ```javascript
-moz_chart({
+data_graphic({
     ...
     rollover_callback: function(d, i) {
         //custom format the rollover text, show days
@@ -146,7 +146,7 @@ moz_chart({
 When enabled, each line in a line chart shows an optional confidence band around it. The option takes an array of two elements that specify the names of the the lower and upper elements in the data file, for instance:
 
 ```javascript
-moz_chart({
+data_graphic({
     ...
     show_confidence_band: ['lower', 'upper']
 })
