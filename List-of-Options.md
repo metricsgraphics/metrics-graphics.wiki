@@ -17,8 +17,6 @@ moz_chart({
 
 ## List of Options
 
-For each option, the default value is shown in bold.
-
 ### Axes
 * <a href="Axes#wiki-inflator">inflator (TODO)</a>
 * <a href="Axes#wiki-max_x">max_x</a>
