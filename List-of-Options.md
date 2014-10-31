@@ -75,15 +75,6 @@ moz_chart({
 * <a href="Layout#wiki-top">top</a>
 * <a href="Layout#wiki-width">width</a>
 
-### [Bar](https://github.com/mozilla/metrics-graphics/wiki/Bar)
-* <a href="Bar#wiki-padding_percentage">padding_percentage</a>
-* <a href="Bar#wiki-outer_padding_percentage">outer_padding_percentage</a>
-
-### [Histogram](https://github.com/mozilla/metrics-graphics/wiki/Histogram)
-* <a href="Histogram#wiki-bar_margin">bar_margin</a>
-* <a href="Histogram#wiki-binned">binned</a>
-* <a href="Histogram#wiki-bins">bins</a>
-
 ### [Scatterplot](https://github.com/mozilla/metrics-graphics/wiki/Scatterplot)
 * <a href="Scatterplot#wiki-color_accessor">color_accessor (TBA)</a>
 * <a href="Scatterplot#wiki-color_range">color_range (TBA)</a>
@@ -92,3 +83,13 @@ moz_chart({
 * <a href="Scatterplot#wiki-size_range">size_range (TBA)</a>
 * <a href="Scatterplot#wiki-lowess">lowess (TBA)</a>
 * <a href="Scatterplot#wiki-ls">ls (TBA)</a>
+
+
+### [Histogram](https://github.com/mozilla/metrics-graphics/wiki/Histogram)
+* <a href="Histogram#wiki-bar_margin">bar_margin</a>
+* <a href="Histogram#wiki-binned">binned</a>
+* <a href="Histogram#wiki-bins">bins</a>
+
+### [Bar](https://github.com/mozilla/metrics-graphics/wiki/Bar)
+* <a href="Bar#wiki-padding_percentage">padding_percentage</a>
+* <a href="Bar#wiki-outer_padding_percentage">outer_padding_percentage</a>
