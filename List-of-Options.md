@@ -1,6 +1,6 @@
 > [Home](https://github.com/mozilla/metrics-graphics#quick-start-guide) ▸ **List of Options**
 
-In metricsgraphics.js, a chart is built using a function called data_graphic, which is initialized with a set of default options. Any options that are passed into the function replace the default ones. Here is an example of a simple chart, being built by defining a small set of options.
+In ``js/metricsgraphics.js``, a chart is built using a function called data_graphic, which is initialized with a set of default options. Any options that are passed into the function replace the default ones. Here is an example of a simple chart, being built by defining a small set of options.
 
 ```
 data_graphic({
