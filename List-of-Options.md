@@ -91,11 +91,11 @@ data_graphic({
 * <a href="Histogram#wiki-bins">bins</a> - the number of bins to use
 
 ### [Bar (work-in-progress)](https://github.com/mozilla/metrics-graphics/wiki/Bar)
-* <a href="Bar#wiki-bar_height">bar_height</a>
-* <a href="Bar#wiki-baseline_accessor">baseline_accessor</a>
-* <a href="Bar#wiki-binned">binned</a>
-* <a href="Bar#wiki-dodge_accessor">dodge_accessor</a>
+* <a href="Bar#wiki-bar_height">bar_height</a> - bar height in pixels
+* <a href="Bar#wiki-baseline_accessor">baseline_accessor</a> - the data element to map the baseline component to
+* <a href="Bar#wiki-binned">binned</a> - determines whether the data is already binned
+* <a href="Bar#wiki-dodge_accessor">dodge_accessor</a> - the data element to map the dodge component to
 * <a href="Bar#wiki-outer_padding_percentage">outer_padding_percentage</a>
 * <a href="Bar#wiki-padding_percentage">padding_percentage</a>
-* <a href="Bar#wiki-predictor_accessor">predictor_accessor</a>
+* <a href="Bar#wiki-predictor_accessor">predictor_accessor</a> - the data element to map the predictor component to
 * <a href="Bar#wiki-predictor_proportion">predictor_proportion</a>
