@@ -28,7 +28,7 @@ Possible values: {**null**, _string_}
 
 <a name="size_range" href="Chart#wiki-size_range">#</a> **size_range**
 
-Specifies the range of point sizes, when point sizes are mapped to data, e.g. [1,5].
+Specifies the range of point sizes, when point sizes are mapped to data.
 
 Possible values: {**[1,5]**, _array_}
 
