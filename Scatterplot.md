@@ -24,16 +24,19 @@ Possible values: {**2.5**, _number_}
 
 The data element to map points' sizes to.
 
+Possible values: {**null**, _string_}
+
 <a name="size_range" href="Chart#wiki-size_range">#</a> **size_range**
 
 Specifies the range of point sizes, when point sizes are mapped to data, e.g. [1,5].
+
+Possible values: {**[1,5]**, _array_}
 
 <a name="lowess" href="Chart#wiki-scatter_lowess">#</a> **lowess**
 
 Specifies whether to show a lowess line of best fit ([to be added in v1.1](https://github.com/mozilla/metrics-graphics/issues/160)).
 
 Possible values: {**false**, true}
-
 
 <a name="ls" href="Chart#wiki-ls">#</a> **ls**
 
