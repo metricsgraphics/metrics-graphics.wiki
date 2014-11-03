@@ -62,22 +62,16 @@ Possible values: {**count**, percentage}
 
 <a name="interpolate" href="Chart#wiki-interpolate">#</a> **interpolate**
 
-Interpolation method to use when rendering lines. See <a href="https://github.com/mbostock/d3/wiki/SVG-Shapes#line_interpolate">here</a>.
+The interpolation function to use when rendering lines. See <a href="https://github.com/mbostock/d3/wiki/SVG-Shapes#line_interpolate">here</a>.
 
 Possible values: {**cardinal**, linear, linear-closed, step, step-before, step-after, basis, basis-open, basis-closed, bundle, cardinal-open, cardinal-closed, monotone}
 
-<a name="linked" href="Chart#wiki-linked">#</a> **linked**
 
-Links together all other graphs whose _linked_ option is set to true. When one chart in that set is rolled over, the corresponding values in the other charts are also rolled over.
-
-Possible values: {**false**, true}
-
-
-<a name="list" href="Chart#wiki-legend">#</a> **legend**
+<a name="legend" href="Chart#wiki-legend">#</a> **legend**
 
 An array of labels representing the legend to use for the passed-in data. The data is rendered from last to first, as will the legend.
 
-<a name="list" href="Chart#wiki-legend_target">#</a> **legend_target**
+<a name="legend_target" href="Chart#wiki-legend_target">#</a> **legend_target**
 
 When set, the specified container will be populated with the generated legend. For example
 
@@ -87,6 +81,12 @@ data_graphic({
     legend_target: '.legend',
 });
 ```
+
+<a name="linked" href="Chart#wiki-linked">#</a> **linked**
+
+Links together all other graphs whose _linked_ option is set to true. When one chart in that set is rolled over, the corresponding values in the other charts are also rolled over.
+
+Possible values: {**false**, true}
 
 <a name="list" href="Chart#wiki-list">#</a> **list**
 
