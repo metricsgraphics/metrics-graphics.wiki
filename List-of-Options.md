@@ -90,12 +90,12 @@ data_graphic({
 * <a href="Histogram#wiki-binned">binned</a> - specifies whether the histogram data is already binned
 * <a href="Histogram#wiki-bins">bins</a> - the number of bins to use
 
-### [Bar](https://github.com/mozilla/metrics-graphics/wiki/Bar)
-* <a href="Bar#wiki-bar_height">bar_height (TBA)</a>
-* <a href="Bar#wiki-baseline_accessor">baseline_accessor (TBA)</a>
-* <a href="Bar#wiki-binned">binned (TBA)</a>
-* <a href="Bar#wiki-dodge_accessor">dodge_accessor (TBA)</a>
-* <a href="Bar#wiki-outer_padding_percentage">outer_padding_percentage (TBA)</a>
-* <a href="Bar#wiki-padding_percentage">padding_percentage (TBA)</a>
-* <a href="Bar#wiki-predictor_accessor">predictor_accessor (TBA)</a>
-* <a href="Bar#wiki-predictor_proportion">predictor_proportion (TBA)</a>
+### [Bar](https://github.com/mozilla/metrics-graphics/wiki/Bar) (work-in-progress)
+* <a href="Bar#wiki-bar_height">bar_height</a>
+* <a href="Bar#wiki-baseline_accessor">baseline_accessor</a>
+* <a href="Bar#wiki-binned">binned</a>
+* <a href="Bar#wiki-dodge_accessor">dodge_accessor</a>
+* <a href="Bar#wiki-outer_padding_percentage">outer_padding_percentage</a>
+* <a href="Bar#wiki-padding_percentage">padding_percentage</a>
+* <a href="Bar#wiki-predictor_accessor">predictor_accessor</a>
+* <a href="Bar#wiki-predictor_proportion">predictor_proportion</a>
