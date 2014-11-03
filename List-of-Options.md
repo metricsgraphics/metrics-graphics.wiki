@@ -59,10 +59,10 @@ data_graphic({
 * <a href="Chart#wiki-transition_on_update">transition_on_update</a> - gracefully transition the plot when its data changes
 
 ### [Data](https://github.com/mozilla/metrics-graphics/wiki/Data)
-* <a href="Data#wiki-data">data</a>
-* <a href="Data#wiki-missing_is_zero">missing_is_zero</a>
-* <a href="Data#wiki-x_accessor">x_accessor</a>
-* <a href="Data#wiki-y_accessor">y_accessor</a>
+* <a href="Data#wiki-data">data</a> - the data object
+* <a href="Data#wiki-missing_is_zero">missing_is_zero</a> - should missing observations be set to zeros
+* <a href="Data#wiki-x_accessor">x_accessor</a> - the data element that's the x-accessor
+* <a href="Data#wiki-y_accessor">y_accessor</a> - the data element that's the y-accessor
 
 ### [Layout](https://github.com/mozilla/metrics-graphics/wiki/Layout)
 * <a href="Layout#wiki-buffer">buffer</a>
