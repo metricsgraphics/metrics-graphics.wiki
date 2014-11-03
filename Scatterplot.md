@@ -30,13 +30,13 @@ Specifies the range of point sizes, when point sizes are mapped to data, e.g. [1
 
 <a name="lowess" href="Chart#wiki-scatter_lowess">#</a> **lowess**
 
-TBA
+Specifies whether to show a lowess line of best fit ([to be added in v1.1](https://github.com/mozilla/metrics-graphics/issues/160)).
 
 Possible values: {**false**, true}
 
 
 <a name="ls" href="Chart#wiki-ls">#</a> **ls**
 
-TBA
+Specifies whether to show a least-squares line of best fit.
 
 Possible values: {**false**, true}
