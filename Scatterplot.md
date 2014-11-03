@@ -4,11 +4,15 @@
 
 <a name="color_accessor" href="Chart#wiki-color_accessor">#</a> **color_accessor**
 
-TBA
+The data element to use to map points to colors. See [main.js](https://github.com/mozilla/metrics-graphics/blob/master/js/main.js) for an example.
+
+Possible values: {**null**, _string_}
 
 <a name="color_range" href="Chart#wiki-color_range">#</a> **color_range**
 
-TBA
+The range of colors, used to color different groups of points.
+
+Possible values: {**['blue', 'red']**, _array_}
 
 <a name="point_size" href="Chart#wiki-point_size">#</a> **point_size**
 
