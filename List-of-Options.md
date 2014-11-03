@@ -23,7 +23,7 @@ data_graphic({
 * <a href="Axes#wiki-max_y">max_y</a> - the maximum y-value
 * <a href="Axes#wiki-min_x">min_x</a> - the minimum x-value
 * <a href="Axes#wiki-min_y">min_y</a> - the minimum y-value
-* <a href="Axes#wiki-show_years">show_years</a> - determines whether to show the year on the x-axis below the first month of the year's label
+* <a href="Axes#wiki-show_years">show_years</a> - determines whether to show years along the x-axis
 * <a href="Axes#wiki-small_text">small_text</a> - coerces small text regardless of graphic size
 * <a href="Axes#wiki-xax_count">xax_count</a> - the number of x-axis ticks
 * <a href="Axes#wiki-xax_format">xax_format</a> - a function that formats the x-axis' labels
