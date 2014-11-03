@@ -36,27 +36,27 @@ data_graphic({
 * <a href="Axes#wiki-y_scale_type">y_scale_type</a> - the y-axis scale type
 
 ### [Chart](https://github.com/mozilla/metrics-graphics/wiki/Chart)
-* <a href="Chart#wiki-animate_on_load">animate_on_load</a>
-* <a href="Chart#wiki-area">area</a>
-* <a href="Chart#wiki-baselines">baselines</a>
-* <a href="Chart#wiki-chart_type">chart_type</a>
-* <a href="Chart#wiki-custom_line_color_map">custom_line_color_map</a>
-* <a href="Chart#wiki-decimals">decimals</a>
-* <a href="Chart#wiki-error">error</a>
-* <a href="Chart#wiki-format">format</a>
-* <a href="Chart#wiki-interpolate">interpolate</a>
-* <a href="Chart#wiki-legend">legend</a>
-* <a href="Chart#wiki-legend_target">legend_target</a>
-* <a href="Chart#wiki-linked">linked</a>
-* <a href="Chart#wiki-list">list</a>
-* <a href="Chart#wiki-markers">markers</a>
-* <a href="Chart#wiki-max_data_size">max_data_size (TBA)</a>
-* <a href="Chart#wiki-point_size">point_size</a>
-* <a href="Chart#wiki-rollover_callback">rollover_callback</a>
-* <a href="Chart#wiki-show_confidence_band">show_confidence_band</a>
-* <a href="Chart#wiki-show_rollover_text">show_rollover_text</a>
-* <a href="Chart#wiki-target">target</a>
-* <a href="Chart#wiki-transition_on_update">transition_on_update</a>
+* <a href="Chart#wiki-animate_on_load">animate_on_load</a> - determines whether the plot is transitioned on first-load
+* <a href="Chart#wiki-area">area</a> - determines whether to fill the area below the line
+* <a href="Chart#wiki-baselines">baselines</a> - horizontal lines that indicate, say, goals.
+* <a href="Chart#wiki-chart_type">chart_type</a> - {line, histogram, point, missing-data}
+* <a href="Chart#wiki-custom_line_color_map">custom_line_color_map</a> - maps an arbitrary set of lines to colors
+* <a href="Chart#wiki-decimals">decimals</a> - the number of decimals to show in a rollover
+* <a href="Chart#wiki-error">error</a> - does the chart have an error that we want to communicate to users
+* <a href="Chart#wiki-format">format</a> - the format of the data object (count or percentage)
+* <a href="Chart#wiki-interpolate">interpolate</a> - the interpolation function to use for rendering lines
+* <a href="Chart#wiki-legend">legend</a> - an array of literals used to label lines
+* <a href="Chart#wiki-legend_target">legend_target</a> - the DOM element to populate the legend with
+* <a href="Chart#wiki-linked">linked</a> - used to link multiple charts together
+* <a href="Chart#wiki-list">list</a> - automatically maps the data to x and y accessors
+* <a href="Chart#wiki-markers">markers</a> - vertical lines that indicate, say, milestones
+* <a href="Chart#wiki-max_data_size">max_data_size</a> - for use with _custom_line_color_map_
+* <a href="Chart#wiki-point_size">point_size</a> - the radius of the dot that appears over an active data point
+* <a href="Chart#wiki-rollover_callback">rollover_callback</a> - custom rollover function
+* <a href="Chart#wiki-show_confidence_band">show_confidence_band</a> - are we showing a confidence band
+* <a href="Chart#wiki-show_rollover_text">show_rollover_text</a> - should we show text for a data point on rollover
+* <a href="Chart#wiki-target">target</a> - the DOM element to populate chart with
+* <a href="Chart#wiki-transition_on_update">transition_on_update</a> - should the plot gracefully transition when its data is updated
 
 ### [Data](https://github.com/mozilla/metrics-graphics/wiki/Data)
 * <a href="Data#wiki-data">data</a>
