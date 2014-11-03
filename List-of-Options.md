@@ -65,15 +65,15 @@ data_graphic({
 * <a href="Data#wiki-y_accessor">y_accessor</a> - the data element that's the y-accessor
 
 ### [Layout](https://github.com/mozilla/metrics-graphics/wiki/Layout)
-* <a href="Layout#wiki-buffer">buffer</a>
-* <a href="Layout#wiki-bottom">bottom</a>
-* <a href="Layout#wiki-height">height</a>
-* <a href="Layout#wiki-left">left</a>
-* <a href="Layout#wiki-right">right</a>
-* <a href="Layout#wiki-small_height_threshold">small_height_threshold</a>
-* <a href="Layout#wiki-small_width_threshold">small_width_threshold</a>
-* <a href="Layout#wiki-top">top</a>
-* <a href="Layout#wiki-width">width</a>
+* <a href="Layout#wiki-buffer">buffer</a> - the padding around the chart
+* <a href="Layout#wiki-bottom">bottom</a> - the size of the bottom margin
+* <a href="Layout#wiki-height">height</a> - the chart's height
+* <a href="Layout#wiki-left">left</a> - the size of the left margin
+* <a href="Layout#wiki-right">right</a> - the size of the right margin
+* <a href="Layout#wiki-small_height_threshold">small_height_threshold</a> - maximum height for a _small_ chart
+* <a href="Layout#wiki-small_width_threshold">small_width_threshold</a> - maximum width for a _small_ chart
+* <a href="Layout#wiki-top">top</a> - the size of the top margin
+* <a href="Layout#wiki-width">width</a> - the chart's width
 
 ### [Scatterplot](https://github.com/mozilla/metrics-graphics/wiki/Scatterplot)
 * <a href="Scatterplot#wiki-color_accessor">color_accessor (TBA)</a>
