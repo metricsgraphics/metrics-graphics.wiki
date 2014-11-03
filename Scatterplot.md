@@ -22,7 +22,7 @@ TBA
 
 <a name="size_range" href="Chart#wiki-size_range">#</a> **size_range**
 
-TBA
+Specifies the range of point sizes, when point sizes are mapped to data, e.g. [1,5].
 
 <a name="lowess" href="Chart#wiki-scatter_lowess">#</a> **lowess**
 
