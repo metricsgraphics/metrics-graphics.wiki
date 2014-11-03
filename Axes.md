@@ -88,7 +88,7 @@ Possible values: {**5**, _number_}
 
 <a name="xax_units" href="Axes#wiki-xax_units">#</a> **xax_units**
 
-The currency symbol to be shown alongside the x axis' labels. TBA (before/after)
+A prefix symbol to be shown alongside the x axis' labels. Useful for currencies, for instance.
 
 Possible values: {**null**, _string_}
 
