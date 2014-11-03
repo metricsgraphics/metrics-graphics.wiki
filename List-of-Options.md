@@ -78,7 +78,7 @@ data_graphic({
 ### [Scatterplot](https://github.com/mozilla/metrics-graphics/wiki/Scatterplot)
 * <a href="Scatterplot#wiki-color_accessor">color_accessor (TBA)</a>
 * <a href="Scatterplot#wiki-color_range">color_range (TBA)</a>
-* <a href="Scatterplot#wiki-point_size">point_size (TBA)</a>
+* <a href="Scatterplot#wiki-point_size">point_size</a> - the radius of the dots in the scatterplot
 * <a href="Scatterplot#wiki-size_accessor">size_accessor (TBA)</a>
 * <a href="Scatterplot#wiki-size_range">size_range (TBA)</a>
 * <a href="Scatterplot#wiki-lowess">lowess (TBA)</a>
