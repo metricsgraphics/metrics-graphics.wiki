@@ -46,7 +46,7 @@ data_graphic({
 * <a href="Chart#wiki-format">format</a> - the format of the data object (count or percentage)
 * <a href="Chart#wiki-interpolate">interpolate</a> - the interpolation function to use for rendering lines
 * <a href="Chart#wiki-legend">legend</a> - an array of literals used to label lines
-* <a href="Chart#wiki-legend_target">legend_target</a> - the DOM element to populate the legend with
+* <a href="Chart#wiki-legend_target">legend_target</a> - the DOM element to insert the legend in
 * <a href="Chart#wiki-linked">linked</a> - used to link multiple charts together
 * <a href="Chart#wiki-list">list</a> - automatically maps the data to x and y accessors
 * <a href="Chart#wiki-markers">markers</a> - vertical lines that indicate, say, milestones
@@ -55,8 +55,8 @@ data_graphic({
 * <a href="Chart#wiki-rollover_callback">rollover_callback</a> - custom rollover function
 * <a href="Chart#wiki-show_confidence_band">show_confidence_band</a> - are we showing a confidence band
 * <a href="Chart#wiki-show_rollover_text">show_rollover_text</a> - should we show text for a data point on rollover
-* <a href="Chart#wiki-target">target</a> - the DOM element to populate chart with
-* <a href="Chart#wiki-transition_on_update">transition_on_update</a> - should the plot gracefully transition when its data changes
+* <a href="Chart#wiki-target">target</a> - the DOM element to insert the chart in
+* <a href="Chart#wiki-transition_on_update">transition_on_update</a> - gracefully transition the plot when its data changes
 
 ### [Data](https://github.com/mozilla/metrics-graphics/wiki/Data)
 * <a href="Data#wiki-data">data</a>
