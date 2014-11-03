@@ -162,7 +162,7 @@ Possible values: {**true**, false}
 
 <a name="target" href="Chart#wiki-target">#</a> **target**
 
-The ID of the DOM element in which the chart will be added, for instance _#the-chart_.
+The ID or class name of the DOM element in which the chart will be added, for instance _#the-chart_.
 
 Possible values: {**#viz**, _string_}
 
