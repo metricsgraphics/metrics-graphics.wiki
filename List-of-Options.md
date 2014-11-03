@@ -53,7 +53,7 @@ data_graphic({
 * <a href="Chart#wiki-max_data_size">max_data_size</a> - for use with _custom_line_color_map_
 * <a href="Chart#wiki-point_size">point_size</a> - the radius of the dot that appears over an active data point
 * <a href="Chart#wiki-rollover_callback">rollover_callback</a> - custom rollover function
-* <a href="Chart#wiki-show_confidence_band">show_confidence_band</a> - the data elements to use to build a confidence band
+* <a href="Chart#wiki-show_confidence_band">show_confidence_band</a> - determines whether to show a confidence band
 * <a href="Chart#wiki-show_rollover_text">show_rollover_text</a> - should we show text for a data point on rollover
 * <a href="Chart#wiki-target">target</a> - the DOM element to insert the chart in
 * <a href="Chart#wiki-transition_on_update">transition_on_update</a> - gracefully transition the plot when its data changes
