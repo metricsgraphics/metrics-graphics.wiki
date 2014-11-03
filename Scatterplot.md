@@ -4,7 +4,7 @@
 
 <a name="color_accessor" href="Chart#wiki-color_accessor">#</a> **color_accessor**
 
-The data element to use to map points to colors. See [main.js](https://github.com/mozilla/metrics-graphics/blob/master/js/main.js) for an example.
+The data element to map points' colors to. See [main.js](https://github.com/mozilla/metrics-graphics/blob/master/js/main.js) for an example.
 
 Possible values: {**null**, _string_}
 
@@ -22,7 +22,7 @@ Possible values: {**2.5**, _number_}
 
 <a name="size_accessor" href="Chart#wiki-size_accessor">#</a> **size_accessor**
 
-TBA
+The data element to map points' sizes to.
 
 <a name="size_range" href="Chart#wiki-size_range">#</a> **size_range**
 
