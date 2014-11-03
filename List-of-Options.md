@@ -91,5 +91,11 @@ data_graphic({
 * <a href="Histogram#wiki-bins">bins</a> - the number of bins to use
 
 ### [Bar](https://github.com/mozilla/metrics-graphics/wiki/Bar)
-* <a href="Bar#wiki-padding_percentage">padding_percentage (TBA)</a>
+* <a href="Bar#wiki-bar_height">bar_height (TBA)</a>
+* <a href="Bar#wiki-baseline_accessor">baseline_accessor (TBA)</a>
+* <a href="Bar#wiki-binned">binned (TBA)</a>
+* <a href="Bar#wiki-dodge_accessor">dodge_accessor (TBA)</a>
 * <a href="Bar#wiki-outer_padding_percentage">outer_padding_percentage (TBA)</a>
+* <a href="Bar#wiki-padding_percentage">padding_percentage (TBA)</a>
+* <a href="Bar#wiki-predictor_accessor">predictor_accessor (TBA)</a>
+* <a href="Bar#wiki-predictor_proportion">predictor_proportion (TBA)</a>
