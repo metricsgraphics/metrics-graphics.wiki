@@ -4,19 +4,13 @@
 
 <a name="bar_height" href="Chart#wiki-bar_height">#</a> **bar_height**
 
-TBA
+The height of the bar in pixels.
 
 Possible values: {**20**, _number_}
 
 <a name="baseline_accessor" href="Chart#wiki-baseline_accessor">#</a> **baseline_accessor**
 
-TBA
-
-Possible values: {**null**, _string_}
-
-<a name="baseline_accessor" href="Chart#wiki-baseline_accessor">#</a> **baseline_accessor**
-
-TBA
+The data element to map the baseline component to.
 
 Possible values: {**null**, _string_}
 
@@ -32,8 +26,26 @@ The data element to map the dodge component to.
 
 Possible values: {**null**, _string_}
 
+<a name="outer_padding_percentage" href="Chart#wiki-outer_padding_percentage">#</a> **outer_padding_percentage**
+
+TBA
+
+Possible values: {**0.1**, _number_}
+
 <a name="padding_percentage" href="Chart#wiki-padding_percentage">#</a> **padding_percentage**
 
 TBA
 
 Possible values: {**0.1**, _number_}
+
+<a name="predictor_accessor" href="Chart#wiki-predictor_accessor">#</a> **predictor_accessor**
+
+TBA
+
+Possible values: {**null**, _string_}
+
+<a name="predictor_proportion" href="Chart#wiki-predictor_proportion">#</a> **predictor_proportion**
+
+TBA
+
+Possible values: {**5**, _number_}
