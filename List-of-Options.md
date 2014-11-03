@@ -81,8 +81,8 @@ data_graphic({
 * <a href="Scatterplot#wiki-point_size">point_size</a> - the radius of the dots in the scatterplot
 * <a href="Scatterplot#wiki-size_accessor">size_accessor</a> - should point sizes be mapped to data
 * <a href="Scatterplot#wiki-size_range">size_range</a> - the range of point sizes
-* <a href="Scatterplot#wiki-lowess">lowess (TBA)</a>
-* <a href="Scatterplot#wiki-ls">ls (TBA)</a>
+* <a href="Scatterplot#wiki-lowess">lowess</a> - specifies whether to show a LOWESS line of best-fit
+* <a href="Scatterplot#wiki-ls">ls</a> - specifies whether to show a least-squares line of best-fit
 
 
 ### [Histogram](https://github.com/mozilla/metrics-graphics/wiki/Histogram)
