@@ -4,7 +4,7 @@
 
 <a name="inflator" href="Axes#wiki-inflator">#</a> **inflator**
 
-A multiplier that adds a gap between the markers' text, at the top, and the plot.
+A multiplier for inflating max_x and max_y.
 
 Possible values: {**10/9**, _number_}
 
