@@ -18,22 +18,22 @@ data_graphic({
 ## List of Options
 
 ### [Axes](https://github.com/mozilla/metrics-graphics/wiki/Axes)
-* <a href="Axes#wiki-inflator">inflator</a>
-* <a href="Axes#wiki-max_x">max_x</a>
-* <a href="Axes#wiki-max_y">max_y</a>
-* <a href="Axes#wiki-min_x">min_x</a>
-* <a href="Axes#wiki-min_y">min_y</a>
-* <a href="Axes#wiki-show_years">show_years</a>
-* <a href="Axes#wiki-small_text">small_text</a>
-* <a href="Axes#wiki-xax_count">xax_count</a>
-* <a href="Axes#wiki-xax_format">xax_format</a>
-* <a href="Axes#wiki-x_label">x_label</a>
-* <a href="Axes#wiki-xax_tick_length">xax_tick_length</a>
-* <a href="Axes#wiki-xax_units">xax_units</a>
-* <a href="Axes#wiki-yax_count">yax_count</a>
-* <a href="Axes#wiki-yax_tick_length">yax_tick_length</a>
-* <a href="Axes#wiki-y_label">y_label</a>
-* <a href="Axes#wiki-y_scale_type">y_scale_type</a>
+* <a href="Axes#wiki-inflator">inflator</a> - a multiplier for inflating max_x and max_y
+* <a href="Axes#wiki-max_x">max_x</a> - the maximum x-value
+* <a href="Axes#wiki-max_y">max_y</a> - the maximum y-value
+* <a href="Axes#wiki-min_x">min_x</a> - the minimum x-value
+* <a href="Axes#wiki-min_y">min_y</a> - the minimum y-value
+* <a href="Axes#wiki-show_years">show_years</a> - determines whether to show the year on the x-axis below the first month of the year's label
+* <a href="Axes#wiki-small_text">small_text</a> - coerces small text regardless of graphic size
+* <a href="Axes#wiki-xax_count">xax_count</a> - the number of x-axis ticks
+* <a href="Axes#wiki-xax_format">xax_format</a> - a function that formats the x-axis' labels
+* <a href="Axes#wiki-x_label">x_label</a> - the label to show below the x-axis
+* <a href="Axes#wiki-xax_tick_length">xax_tick_length</a> - the x-axis' tick length in pixels
+* <a href="Axes#wiki-xax_units">xax_units</a> - a prefix symbol to be shown alongside the x axis' labels
+* <a href="Axes#wiki-yax_count">yax_count</a> - the number of y-axis ticks
+* <a href="Axes#wiki-yax_tick_length">yax_tick_length</a> - the y-axis' tick length in pixels
+* <a href="Axes#wiki-y_label">y_label</a> - the label to show beside the y-axis
+* <a href="Axes#wiki-y_scale_type">y_scale_type</a> - the y-axis scale type
 
 ### [Chart](https://github.com/mozilla/metrics-graphics/wiki/Chart)
 * <a href="Chart#wiki-animate_on_load">animate_on_load</a>
