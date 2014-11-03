@@ -40,7 +40,7 @@ Possible values: {**0.1**, _number_}
 
 <a name="predictor_accessor" href="Chart#wiki-predictor_accessor">#</a> **predictor_accessor**
 
-TBA
+The data element to map the predictor component to.
 
 Possible values: {**null**, _string_}
 
