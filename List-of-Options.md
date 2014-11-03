@@ -90,7 +90,7 @@ data_graphic({
 * <a href="Histogram#wiki-binned">binned</a> - specifies whether the histogram data is already binned
 * <a href="Histogram#wiki-bins">bins</a> - the number of bins to use
 
-### [Bar](https://github.com/mozilla/metrics-graphics/wiki/Bar) (work-in-progress)
+### [Bar (work-in-progress)](https://github.com/mozilla/metrics-graphics/wiki/Bar)
 * <a href="Bar#wiki-bar_height">bar_height</a>
 * <a href="Bar#wiki-baseline_accessor">baseline_accessor</a>
 * <a href="Bar#wiki-binned">binned</a>
