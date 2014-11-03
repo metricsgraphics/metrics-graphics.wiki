@@ -56,7 +56,7 @@ data_graphic({
 * <a href="Chart#wiki-show_confidence_band">show_confidence_band</a> - are we showing a confidence band
 * <a href="Chart#wiki-show_rollover_text">show_rollover_text</a> - should we show text for a data point on rollover
 * <a href="Chart#wiki-target">target</a> - the DOM element to populate chart with
-* <a href="Chart#wiki-transition_on_update">transition_on_update</a> - should the plot gracefully transition when its data is updated
+* <a href="Chart#wiki-transition_on_update">transition_on_update</a> - should the plot gracefully transition when its data changes
 
 ### [Data](https://github.com/mozilla/metrics-graphics/wiki/Data)
 * <a href="Data#wiki-data">data</a>
