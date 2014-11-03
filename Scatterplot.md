@@ -2,14 +2,36 @@
 
 ## Scatterplot Options
 
-<a name="scatter_lowess" href="Chart#wiki-scatter_lowess">#</a> **lowess**
+<a name="color_accessor" href="Chart#wiki-color_accessor">#</a> **color_accessor**
+
+TBA
+
+<a name="color_range" href="Chart#wiki-color_range">#</a> **color_range**
+
+TBA
+
+<a name="point_size" href="Chart#wiki-point_size">#</a> **point_size**
+
+The radius of the dots in the scatterplot. 
+
+Possible values: {**2.5**, _number_}
+
+<a name="size_accessor" href="Chart#wiki-size_accessor">#</a> **size_accessor**
+
+TBA
+
+<a name="size_range" href="Chart#wiki-size_range">#</a> **size_range**
+
+TBA
+
+<a name="lowess" href="Chart#wiki-scatter_lowess">#</a> **lowess**
 
 TBA
 
 Possible values: {**false**, true}
 
 
-<a name="scatter_ls" href="Chart#wiki-ls">#</a> **ls**
+<a name="ls" href="Chart#wiki-ls">#</a> **ls**
 
 TBA
 
