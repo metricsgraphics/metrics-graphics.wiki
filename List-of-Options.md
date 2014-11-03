@@ -18,7 +18,7 @@ data_graphic({
 ## List of Options
 
 ### [Axes](https://github.com/mozilla/metrics-graphics/wiki/Axes)
-* <a href="Axes#wiki-inflator">inflator (TODO)</a>
+* <a href="Axes#wiki-inflator">inflator</a>
 * <a href="Axes#wiki-max_x">max_x</a>
 * <a href="Axes#wiki-max_y">max_y</a>
 * <a href="Axes#wiki-min_x">min_x</a>
