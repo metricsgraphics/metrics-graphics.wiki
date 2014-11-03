@@ -86,9 +86,9 @@ data_graphic({
 
 
 ### [Histogram](https://github.com/mozilla/metrics-graphics/wiki/Histogram)
-* <a href="Histogram#wiki-bar_margin">bar_margin</a>
-* <a href="Histogram#wiki-binned">binned</a>
-* <a href="Histogram#wiki-bins">bins</a>
+* <a href="Histogram#wiki-bar_margin">bar_margin</a> - the margin between bars
+* <a href="Histogram#wiki-binned">binned</a> - specifies whether the histogram data is already binned
+* <a href="Histogram#wiki-bins">bins</a> - the number of bins to use
 
 ### [Bar](https://github.com/mozilla/metrics-graphics/wiki/Bar)
 * <a href="Bar#wiki-padding_percentage">padding_percentage</a>
