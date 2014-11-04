@@ -78,7 +78,7 @@ When set, the specified container will be populated with the generated legend. F
 ```
 data_graphic({
     legend: ['Line 3','Line 2','Line 1'],
-    legend_target: '.legend',
+    legend_target: '.legend'
 });
 ```
 
