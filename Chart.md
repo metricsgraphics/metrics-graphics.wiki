@@ -44,7 +44,7 @@ Allows an arbitrary mapping of lines to colors, which can be useful when updatin
 
 The number of decimals to show in a rollover.
 
-Possible values: {**2**, integer}
+Possible values: {**2**, _number_}
 
 
 <a name="error" href="Chart#wiki-error">#</a> **error**
