@@ -18,7 +18,7 @@ Possible values: {**null**, _string_}
 
 Determines whether the data is already binned.
 
-Possible values: {**true**, _false_}
+Possible values: {**true**, false}
 
 <a name="dodge_accessor" href="Chart#wiki-dodge_accessor">#</a> **dodge_accessor**
 
