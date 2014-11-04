@@ -1,22 +1,5 @@
 > [Home](https://github.com/mozilla/metrics-graphics#quick-start-guide) ▸ **List of Options**
 
-In ``js/metricsgraphics.js``, a chart is built using a function called data_graphic, which is initialized with a set of default options. Any options that are passed to the function replace the default ones. Here is an example of a simple chart.
-
-```
-data_graphic({
-    title: "Downloads",
-    description: "This chart shows a time-series of downloads"
-    data: downloads_data, \\ an array of objects
-    width: 600,
-    height: 250,
-    target: '#downloads',
-    x_accessor: 'date',
-    y_accessor: 'value',
-})
-``` 
-
-## List of Options
-
 ### [Axes](https://github.com/mozilla/metrics-graphics/wiki/Axes)
 * <a href="Axes#wiki-inflator">inflator</a> - a multiplier for inflating max_x and max_y
 * <a href="Axes#wiki-max_x">max_x</a> - the maximum x-value
