@@ -6,7 +6,7 @@
 
 The margin between bars.
 
-Possible values: {**1**, number}
+Possible values: {**1**, _number_}
 
 
 <a name="binned" href="Chart#wiki-binned">#</a> **binned**
@@ -20,4 +20,4 @@ Possible values: {**false**, true}
 
 The number of bins to use.
 
-Possible values: {**null**, number}
+Possible values: {**null**, _number_}
