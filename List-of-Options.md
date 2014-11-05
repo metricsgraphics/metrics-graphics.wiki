@@ -19,7 +19,7 @@
 * <a href="Axes#wiki-y_scale_type">y_scale_type</a> - the y-axis scale type
 
 ### [Graphic](https://github.com/mozilla/metrics-graphics/wiki/Graphic)
-* <a href="Graphic#wiki-animate_on_load">animate_on_load</a> - determines whether the set of lines is transitioned on first-load
+* <a href="Graphic#wiki-animate_on_load">animate_on_load</a> - determines whether lines are transitioned on first-load
 * <a href="Graphic#wiki-area">area</a> - determines whether to fill the area below the line
 * <a href="Graphic#wiki-baselines">baselines</a> - horizontal lines that indicate, say, goals.
 * <a href="Graphic#wiki-chart_type">chart_type</a> - {line, histogram, point, missing-data}
