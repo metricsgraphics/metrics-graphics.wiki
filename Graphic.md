@@ -1,22 +1,22 @@
-> [Home](https://github.com/mozilla/metrics-graphics#quick-start-guide) ▸ [List of Options](List-of-Options#chart) ▸ **Chart**
+> [Home](https://github.com/mozilla/metrics-graphics#quick-start-guide) ▸ [List of Options](List-of-Options#graphic) ▸ **Graphic**
 
-## Chart Options
+## Graphic Options
 
-<a name="animate_on_load" href="Chart#wiki-animate_on_load">#</a> **animate_on_load**
+<a name="animate_on_load" href="Graphic#wiki-animate_on_load">#</a> **animate_on_load**
 
 Determines whether or not the line chart, or set of line charts in a multi-line chart, are animated on first load. If set to true, each line is animated from a flat line that is drawn at a line's median value to the line's final shape.
 
 Possible values: {**false**, true}
 
 
-<a name="area" href="Chart#wiki-top">#</a> **area**
+<a name="area" href="Graphic#wiki-top">#</a> **area**
 
 Determines whether to fill the area below the line.
 
 Possible values: {**true**, false}
 
 
-<a name="baselines" href="Chart#wiki-baselines">#</a> **baselines**
+<a name="baselines" href="Graphic#wiki-baselines">#</a> **baselines**
 
 Specifies whether to add any baselines to the chart. Baselines are horizontal lines that may specify, say, a goal or target to be reached. The option takes an array of objects, for instance:
 
@@ -28,50 +28,50 @@ data_graphic({
 })
 ```
 
-<a name="chart_type" href="Chart#wiki-chart_type">#</a> **chart_type**
+<a name="chart_type" href="Graphic#wiki-chart_type">#</a> **chart_type**
 
-Specifies the chart type. When a chart of type _missing-data_ will display a message indicating that its data is currently unavailable. The [target](Chart#wiki-target) element for such a chart ought to have a class of _missing_ in order to display the background image.
+Specifies the graphic type. When a graphic of type _missing-data_ will display a message indicating that its data is currently unavailable. The [target](Graphic#wiki-target) element for such a graphic ought to have a class of _missing_ in order to display the background image.
 
 Possible values: {**line**, histogram, point, missing-data}
 
 
-<a name="custom_line_color_map" href="Chart#wiki-custom_line_color_map">#</a> **custom_line_color_map**
+<a name="custom_line_color_map" href="Graphic#wiki-custom_line_color_map">#</a> **custom_line_color_map**
 
-Allows an arbitrary mapping of lines to colors, which can be useful when updating a particular chart's container with new data, where the new data removes one or more line series and you need to maintain the existing mapping of lines to colors. For instance, setting this option to [2,3] will map line 1 to color 2 and line 2 to color 3, rather than applying the default behavior, which is to map line 1 to color 1 and line 2 to color 2.
+Allows an arbitrary mapping of lines to colors, which can be useful when updating a particular graphic's container with new data, where the new data removes one or more line series and you need to maintain the existing mapping of lines to colors. For instance, setting this option to [2,3] will map line 1 to color 2 and line 2 to color 3, rather than applying the default behavior, which is to map line 1 to color 1 and line 2 to color 2.
 
 
-<a name="decimals" href="Chart#wiki-decimals">#</a> **decimals**
+<a name="decimals" href="Graphic#wiki-decimals">#</a> **decimals**
 
 The number of decimals to show in a rollover.
 
 Possible values: {**2**, _number_}
 
 
-<a name="error" href="Chart#wiki-error">#</a> **error**
+<a name="error" href="Graphic#wiki-error">#</a> **error**
 
-If set, the chart will show an error icon and log the error to the console.
+If set, the graphic will show an error icon and log the error to the console.
 
 Possible values: {_string_}
 
 
-<a name="format" href="Chart#wiki-format">#</a> **format**
+<a name="format" href="Graphic#wiki-format">#</a> **format**
 
 Sets the format of the data object, which is to say, counts or percentages.
 
 Possible values: {**count**, percentage}
 
-<a name="interpolate" href="Chart#wiki-interpolate">#</a> **interpolate**
+<a name="interpolate" href="Graphic#wiki-interpolate">#</a> **interpolate**
 
 The interpolation function to use when rendering lines. See <a href="https://github.com/mbostock/d3/wiki/SVG-Shapes#line_interpolate">here</a>.
 
 Possible values: {**cardinal**, linear, linear-closed, step, step-before, step-after, basis, basis-open, basis-closed, bundle, cardinal-open, cardinal-closed, monotone}
 
 
-<a name="legend" href="Chart#wiki-legend">#</a> **legend**
+<a name="legend" href="Graphic#wiki-legend">#</a> **legend**
 
 An array of labels representing the legend to use for the passed-in data. The data is rendered from last to first, as will the legend.
 
-<a name="legend_target" href="Chart#wiki-legend_target">#</a> **legend_target**
+<a name="legend_target" href="Graphic#wiki-legend_target">#</a> **legend_target**
 
 When set, the specified container will be populated with the generated legend. For example
 
@@ -82,20 +82,20 @@ data_graphic({
 });
 ```
 
-<a name="linked" href="Chart#wiki-linked">#</a> **linked**
+<a name="linked" href="Graphic#wiki-linked">#</a> **linked**
 
-Links together all other graphs whose _linked_ option is set to true. When one chart in that set is rolled over, the corresponding values in the other charts are also rolled over.
+Links together all other graphs whose _linked_ option is set to true. When one graphic in that set is rolled over, the corresponding values in the other graphics are also rolled over.
 
 Possible values: {**false**, true}
 
-<a name="list" href="Chart#wiki-list">#</a> **list**
+<a name="list" href="Graphic#wiki-list">#</a> **list**
 
 When set to true, the first element in each object in the data file is set as the x-accessor and the second one is set as the y-accessor.
 
 Possible values: {**false**, true}
 
 
-<a name="markers" href="Chart#wiki-markers">#</a> **markers**
+<a name="markers" href="Graphic#wiki-markers">#</a> **markers**
 
 Sets the marker lines, which are vertical lines that identify, say, events or dates worth annotating.  The option takes an array of objects, for instance:
 
@@ -110,20 +110,20 @@ data_graphic({
 })
 ```
 
-<a name="max_data_size" href="Chart#wiki-max_data_size">#</a> **max_data_size**
+<a name="max_data_size" href="Graphic#wiki-max_data_size">#</a> **max_data_size**
 
-Explicitly specify the max number of line series in the chart, for use with [custom_line_color_map](Chart#wiki-custom_line_color_map).
+Explicitly specify the max number of line series in the graphic, for use with [custom_line_color_map](Graphic#wiki-custom_line_color_map).
 
 Possible values: {**null**, _number_}
 
-<a name="point_size" href="Chart#wiki-point_size">#</a> **point_size**
+<a name="point_size" href="Graphic#wiki-point_size">#</a> **point_size**
 
 The radius of the dot that appears when the mouse hovers on a data point.
 
 Possible values: {**2.5**, _number_}
 
 
-<a name="rollover_callback" href="Chart#wiki-rollover_callback">#</a> **rollover_callback**
+<a name="rollover_callback" href="Graphic#wiki-rollover_callback">#</a> **rollover_callback**
 
 An optional function to call whenever a rollover is triggered. The function might perform custom formatting on the rollover text, for instance:
 
@@ -141,7 +141,7 @@ data_graphic({
 ```
 
 
-<a name="show_confidence_band" href="Chart#wiki-show_confidence_band">#</a> **show_confidence_band**
+<a name="show_confidence_band" href="Graphic#wiki-show_confidence_band">#</a> **show_confidence_band**
 
 When enabled, each line in a line chart shows an optional confidence band around it. The option takes an array of two elements that specify the names of the the lower and upper elements in the data file, for instance:
 
@@ -153,22 +153,22 @@ data_graphic({
 ```
 
 
-<a name="show_rollover_text" href="Chart#wiki-show_rollover_text">#</a> **show_rollover_text**
+<a name="show_rollover_text" href="Graphic#wiki-show_rollover_text">#</a> **show_rollover_text**
 
 Determines whether or not to show any text when a data point is rolled over.
 
 Possible values: {**true**, false}
 
 
-<a name="target" href="Chart#wiki-target">#</a> **target**
+<a name="target" href="Graphic#wiki-target">#</a> **target**
 
-The ID or class name of the DOM element in which the chart will be added, for instance _#the-chart_.
+The ID or class name of the DOM element in which the graphic will be added, for instance _#the-chart_.
 
 Possible values: {**#viz**, _string_}
 
 
-<a name="transition_on_update" href="Chart#wiki-transition_on_update">#</a> **transition_on_update**
+<a name="transition_on_update" href="Graphic#wiki-transition_on_update">#</a> **transition_on_update**
 
-When enabled, the set of lines in a chart are animated from their old positions to the new ones, whenever their data is updated due to user-action.
+When enabled, the set of lines in a graphic are animated from their old positions to the new ones, whenever their data is updated due to user-action.
 
 Possible values: {**false**, true}
