@@ -1,6 +1,6 @@
-The library offers an easy way to produce a button layout that can be used to manipulate your charts. In the following example, we build three buttons for choosing between sets of Operating Systems and geographic locations.
+The library offers an easy way to produce a button layout that can be used to manipulate your graphics. In the following example, we build three buttons for choosing between sets of Operating Systems and geographic locations.
 
-Each call to _button_ takes up to three parameters: An identifier, a nicified name and a sort function, if applicable. In this case, we call the function _update_ whenever a button is clicked, which updates our charts.
+Each call to _button_ takes up to three parameters: An identifier, a nicified name and a sort function, if applicable. In this case, we call the function _update_ whenever a button is clicked, which updates our graphics.
 
 We also add a manual button called _Time Scale_ that isn't populated with our data array, but rather from a separate data object called _time_scale_. 
 
@@ -22,7 +22,7 @@ var global.buttons = new button_layout('.links-and-buttons')
     .display();
 
 function update(which){
-    //update charts based on current selection
+    //update graphics based on current selection
 }
 
 function sort(a,b) {
