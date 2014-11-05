@@ -18,28 +18,28 @@
 * <a href="Axes#wiki-y_label">y_label</a> - the label to show beside the y-axis
 * <a href="Axes#wiki-y_scale_type">y_scale_type</a> - the y-axis scale type
 
-### [Chart](https://github.com/mozilla/metrics-graphics/wiki/Chart)
-* <a href="Chart#wiki-animate_on_load">animate_on_load</a> - determines whether the plot is transitioned on first-load
-* <a href="Chart#wiki-area">area</a> - determines whether to fill the area below the line
-* <a href="Chart#wiki-baselines">baselines</a> - horizontal lines that indicate, say, goals.
-* <a href="Chart#wiki-chart_type">chart_type</a> - {line, histogram, point, missing-data}
-* <a href="Chart#wiki-custom_line_color_map">custom_line_color_map</a> - maps an arbitrary set of lines to colors
-* <a href="Chart#wiki-decimals">decimals</a> - the number of decimals to show in a rollover
-* <a href="Chart#wiki-error">error</a> - does the chart have an error that we want to communicate to users
-* <a href="Chart#wiki-format">format</a> - the format of the data object (count or percentage)
-* <a href="Chart#wiki-interpolate">interpolate</a> - the interpolation function to use for rendering lines
-* <a href="Chart#wiki-legend">legend</a> - an array of literals used to label lines
-* <a href="Chart#wiki-legend_target">legend_target</a> - the DOM element to insert the legend in
-* <a href="Chart#wiki-linked">linked</a> - used to link multiple charts together
-* <a href="Chart#wiki-list">list</a> - automatically maps the data to x and y accessors
-* <a href="Chart#wiki-markers">markers</a> - vertical lines that indicate, say, milestones
-* <a href="Chart#wiki-max_data_size">max_data_size</a> - for use with _custom_line_color_map_
-* <a href="Chart#wiki-point_size">point_size</a> - the radius of the dot that appears over an active data point
-* <a href="Chart#wiki-rollover_callback">rollover_callback</a> - custom rollover function
-* <a href="Chart#wiki-show_confidence_band">show_confidence_band</a> - determines whether to show a confidence band
-* <a href="Chart#wiki-show_rollover_text">show_rollover_text</a> - should we show text for a data point on rollover
-* <a href="Chart#wiki-target">target</a> - the DOM element to insert the chart in
-* <a href="Chart#wiki-transition_on_update">transition_on_update</a> - gracefully transition the plot when its data changes
+### [Graphic](https://github.com/mozilla/metrics-graphics/wiki/Graphic)
+* <a href="Graphic#wiki-animate_on_load">animate_on_load</a> - determines whether the plot is transitioned on first-load
+* <a href="Graphic#wiki-area">area</a> - determines whether to fill the area below the line
+* <a href="Graphic#wiki-baselines">baselines</a> - horizontal lines that indicate, say, goals.
+* <a href="Graphic#wiki-chart_type">chart_type</a> - {line, histogram, point, missing-data}
+* <a href="Graphic#wiki-custom_line_color_map">custom_line_color_map</a> - maps an arbitrary set of lines to colors
+* <a href="Graphic#wiki-decimals">decimals</a> - the number of decimals to show in a rollover
+* <a href="Graphic#wiki-error">error</a> - does the graphic have an error that we want to communicate to users
+* <a href="Graphic#wiki-format">format</a> - the format of the data object (count or percentage)
+* <a href="Graphic#wiki-interpolate">interpolate</a> - the interpolation function to use for rendering lines
+* <a href="Graphic#wiki-legend">legend</a> - an array of literals used to label lines
+* <a href="Graphic#wiki-legend_target">legend_target</a> - the DOM element to insert the legend in
+* <a href="Graphic#wiki-linked">linked</a> - used to link multiple graphics together
+* <a href="Graphic#wiki-list">list</a> - automatically maps the data to x and y accessors
+* <a href="Graphic#wiki-markers">markers</a> - vertical lines that indicate, say, milestones
+* <a href="Graphic#wiki-max_data_size">max_data_size</a> - for use with _custom_line_color_map_
+* <a href="Graphic#wiki-point_size">point_size</a> - the radius of the dot that appears over an active data point
+* <a href="Graphic#wiki-rollover_callback">rollover_callback</a> - custom rollover function
+* <a href="Graphic#wiki-show_confidence_band">show_confidence_band</a> - determines whether to show a confidence band
+* <a href="Graphic#wiki-show_rollover_text">show_rollover_text</a> - should we show text for a data point on rollover
+* <a href="Graphic#wiki-target">target</a> - the DOM element to insert the graphic in
+* <a href="Graphic#wiki-transition_on_update">transition_on_update</a> - gracefully transition the plot when its data changes
 
 ### [Data](https://github.com/mozilla/metrics-graphics/wiki/Data)
 * <a href="Data#wiki-data">data</a> - the data object
@@ -48,15 +48,15 @@
 * <a href="Data#wiki-y_accessor">y_accessor</a> - the data element that's the y-accessor
 
 ### [Layout](https://github.com/mozilla/metrics-graphics/wiki/Layout)
-* <a href="Layout#wiki-buffer">buffer</a> - the padding around the chart
+* <a href="Layout#wiki-buffer">buffer</a> - the padding around the graphic
 * <a href="Layout#wiki-bottom">bottom</a> - the size of the bottom margin
-* <a href="Layout#wiki-height">height</a> - the chart's height
+* <a href="Layout#wiki-height">height</a> - the graphic's height
 * <a href="Layout#wiki-left">left</a> - the size of the left margin
 * <a href="Layout#wiki-right">right</a> - the size of the right margin
-* <a href="Layout#wiki-small_height_threshold">small_height_threshold</a> - maximum height for a _small_ chart
-* <a href="Layout#wiki-small_width_threshold">small_width_threshold</a> - maximum width for a _small_ chart
+* <a href="Layout#wiki-small_height_threshold">small_height_threshold</a> - maximum height for a _small_ graphic
+* <a href="Layout#wiki-small_width_threshold">small_width_threshold</a> - maximum width for a _small_ graphic
 * <a href="Layout#wiki-top">top</a> - the size of the top margin
-* <a href="Layout#wiki-width">width</a> - the chart's width
+* <a href="Layout#wiki-width">width</a> - the graphic's width
 
 ### [Scatterplot](https://github.com/mozilla/metrics-graphics/wiki/Scatterplot)
 * <a href="Scatterplot#wiki-color_accessor">color_accessor</a> - the data element to use to map points to colors
