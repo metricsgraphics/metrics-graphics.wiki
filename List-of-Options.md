@@ -39,7 +39,7 @@
 * <a href="Graphic#wiki-show_confidence_band">show_confidence_band</a> - determines whether to show a confidence band
 * <a href="Graphic#wiki-show_rollover_text">show_rollover_text</a> - should we show text for a data point on rollover
 * <a href="Graphic#wiki-target">target</a> - the DOM element to insert the graphic in
-* <a href="Graphic#wiki-transition_on_update">transition_on_update</a> - gracefully transitions the lines when the data changes
+* <a href="Graphic#wiki-transition_on_update">transition_on_update</a> - gracefully transitions the lines on data change
 
 ### [Data](https://github.com/mozilla/metrics-graphics/wiki/Data)
 * <a href="Data#wiki-data">data</a> - the data object
