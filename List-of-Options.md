@@ -61,6 +61,7 @@
 ### [Scatterplot](https://github.com/mozilla/metrics-graphics/wiki/Scatterplot)
 * <a href="Scatterplot#wiki-color_accessor">color_accessor</a> - the data element to use to map points to colors
 * <a href="Scatterplot#wiki-color_range">color_range</a> - the range used to color different groups of points
+* <a href="Scatterplot#wiki-color_type">color_type</a> - specifies whether the color scale is quantitative or qualitative
 * <a href="Scatterplot#wiki-point_size">point_size</a> - the radius of the dots in the scatterplot
 * <a href="Scatterplot#wiki-size_accessor">size_accessor</a> - should point sizes be mapped to data
 * <a href="Scatterplot#wiki-size_range">size_range</a> - the range of point sizes
