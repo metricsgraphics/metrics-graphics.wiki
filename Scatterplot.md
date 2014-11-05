@@ -14,6 +14,12 @@ The range of colors, used to color different groups of points.
 
 Possible values: {**['blue', 'red']**, _array_}
 
+<a name="color_type" href="Chart#wiki-color_type">#</a> **color_type**
+
+Specifies whether the color scale is quantitative or qualitative. By setting this option to category, you can color the points according to some other discrete value. Take a look at the examples to see how to use this option.
+
+Possible values: {**number**, category}
+
 <a name="point_size" href="Chart#wiki-point_size">#</a> **point_size**
 
 The radius of the dots in the scatterplot. 
