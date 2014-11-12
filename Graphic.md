@@ -172,3 +172,17 @@ Possible values: {**#viz**, _string_}
 When enabled, the set of lines in a graphic are animated from their old positions to the new ones, whenever their data is updated due to user-action.
 
 Possible values: {**false**, true}
+
+
+<a name="x_rug" href="Graphic#wiki-x_rug">#</a> **x_rug**
+
+When enabled, a rug plot will be displayed along the x axis.
+
+Possible values: {**false**, true}
+
+
+<a name="y_rug" href="Graphic#wiki-y_rug">#</a> **y_rug**
+
+When enabled, a rug plot will be displayed along the y axis.
+
+Possible values: {**false**, true}
