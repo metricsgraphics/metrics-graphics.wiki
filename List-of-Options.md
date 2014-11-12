@@ -40,6 +40,8 @@
 * <a href="Graphic#wiki-show_rollover_text">show_rollover_text</a> - should we show text for a data point on rollover
 * <a href="Graphic#wiki-target">target</a> - the DOM element to insert the graphic in
 * <a href="Graphic#wiki-transition_on_update">transition_on_update</a> - gracefully transitions the lines on data change
+* <a href="Graphic#wiki-x_rug">x_rug</a> - show a rug plot along the x axis
+* <a href="Graphic#wiki-y_rug">y_rug</a> - show a rug plot along the y axis
 
 ### [Data](https://github.com/mozilla/metrics-graphics/wiki/Data)
 * <a href="Data#wiki-data">data</a> - the data object
