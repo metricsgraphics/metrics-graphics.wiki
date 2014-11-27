@@ -4,6 +4,10 @@ _MetricsGraphics.js_ is a library optimized for visualizing and laying out time-
 
 It was born out of a frustration—we have independently copied and pasted much of our visualization and graphics functions across disparate projects, with small important changes done over and over again. To save us time and energy, we now simply pull from this repository. We made this repository public due to demand from within Mozilla. We hope that the code will be useful to others as well.
 
+The API is simple. All that's needed to create a graphic is to specify a few default parameters and then, if desired, override one or more of the [optional parameters on offer](https://github.com/mozilla/metrics-graphics/wiki/List-of-Options). We don't maintain state. To update a graphic, one would call data_graphic on the same target element.
+
+The library is data-source agnostic. While it provides a number of convenience functions and options that allow for graphics to better handle things like missing observations, it doesn't care where the data comes from.
+
 http://metricsgraphicsjs.org
 
 ## Quick-start guide
