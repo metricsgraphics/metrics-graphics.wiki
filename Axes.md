@@ -36,6 +36,12 @@ The minimum y-value. By default, the value is inferred from the dataset, though 
 
 Possible values: {**null**, _number_}
 
+<a name="min_y" href="Axes#wiki-min_y_from_data">#</a> **min_y_from_data**
+
+If set, y-axis will start at the data's minimum value rather than at 0.
+
+Possible values: {**false**, true}
+
 
 <a name="show_years" href="Axes#wiki-show_years">#</a> **show_years**
 
