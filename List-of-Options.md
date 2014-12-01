@@ -6,6 +6,7 @@
 * <a href="Axes#wiki-max_y">max_y</a> - the maximum y-value
 * <a href="Axes#wiki-min_x">min_x</a> - the minimum x-value
 * <a href="Axes#wiki-min_y">min_y</a> - the minimum y-value
+* <a href="Axes#wiki-min_y_from_data">min_y_from_data</a> - starts y axis at data's minimum value
 * <a href="Axes#wiki-show_years">show_years</a> - determines whether to show years along the x-axis
 * <a href="Axes#wiki-small_text">small_text</a> - coerces small text regardless of graphic size
 * <a href="Axes#wiki-xax_count">xax_count</a> - the number of x-axis ticks
