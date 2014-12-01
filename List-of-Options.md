@@ -6,14 +6,14 @@
 * <a href="Axes#wiki-max_y">max_y</a> - the maximum y-value
 * <a href="Axes#wiki-min_x">min_x</a> - the minimum x-value
 * <a href="Axes#wiki-min_y">min_y</a> - the minimum y-value
-* <a href="Axes#wiki-min_y_from_data">min_y_from_data</a> - starts y axis at data's minimum value
+* <a href="Axes#wiki-min_y_from_data">min_y_from_data</a> - starts y-axis at data's minimum value
 * <a href="Axes#wiki-show_years">show_years</a> - determines whether to show years along the x-axis
 * <a href="Axes#wiki-small_text">small_text</a> - coerces small text regardless of graphic size
 * <a href="Axes#wiki-xax_count">xax_count</a> - the number of x-axis ticks
 * <a href="Axes#wiki-xax_format">xax_format</a> - a function that formats the x-axis' labels
 * <a href="Axes#wiki-x_label">x_label</a> - the label to show below the x-axis
 * <a href="Axes#wiki-xax_tick_length">xax_tick_length</a> - the x-axis' tick length in pixels
-* <a href="Axes#wiki-xax_units">xax_units</a> - a prefix symbol to be shown alongside the x axis' labels
+* <a href="Axes#wiki-xax_units">xax_units</a> - a prefix symbol to be shown alongside the x-axis' labels
 * <a href="Axes#wiki-yax_count">yax_count</a> - the number of y-axis ticks
 * <a href="Axes#wiki-yax_tick_length">yax_tick_length</a> - the y-axis' tick length in pixels
 * <a href="Axes#wiki-y_label">y_label</a> - the label to show beside the y-axis
@@ -41,8 +41,8 @@
 * <a href="Graphic#wiki-show_rollover_text">show_rollover_text</a> - should we show text for a data point on rollover
 * <a href="Graphic#wiki-target">target</a> - the DOM element to insert the graphic in
 * <a href="Graphic#wiki-transition_on_update">transition_on_update</a> - gracefully transitions the lines on data change
-* <a href="Graphic#wiki-x_rug">x_rug</a> - show a rug plot along the x axis
-* <a href="Graphic#wiki-y_rug">y_rug</a> - show a rug plot along the y axis
+* <a href="Graphic#wiki-x_rug">x_rug</a> - show a rug plot along the x-axis
+* <a href="Graphic#wiki-y_rug">y_rug</a> - show a rug plot along the y-axis
 
 ### [Data](https://github.com/mozilla/metrics-graphics/wiki/Data)
 * <a href="Data#wiki-data">data</a> - the data object
