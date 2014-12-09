@@ -7,8 +7,8 @@
 The data as an array of objects, for instance
 
 ```javascript
-["value": 10, "date": "2014-05-10",
-"value": 20, "date": "2014-15-11"]
+[{'date':new Date('2014-11-01'),'value':12},
+{'date':new Date('2014-11-02'),'value':18}]
 ```
 
 <a name="missing_is_zero" href="Chart#wiki-missing_is_zero">#</a> **missing_is_zero**
