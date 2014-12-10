@@ -2,7 +2,7 @@
 
 ## Data Options
 
-<a name="data" href="Chart#wiki-data">#</a> **data**
+<a name="data" href="Data#wiki-data">#</a> **data**
 
 The data as an array of objects, for instance
 
@@ -11,14 +11,14 @@ The data as an array of objects, for instance
 {'date':new Date('2014-11-02'),'value':18}]
 ```
 
-<a name="missing_is_zero" href="Chart#wiki-missing_is_zero">#</a> **missing_is_zero**
+<a name="missing_is_zero" href="Data#wiki-missing_is_zero">#</a> **missing_is_zero**
 
 If true and if the data object is a time series, missing data points will be treated as zeros.
 
 Possible values: {**false**, true}
 
 
-<a name="x_accessor" href="Chart#wiki-x_accessor">#</a> **x_accessor**
+<a name="x_accessor" href="Data#wiki-x_accessor">#</a> **x_accessor**
 
 The name of the element in the data that should be considered the x-accessor.
 
@@ -26,7 +26,7 @@ Possible values: {**date**, _string_}
 
 
 
-<a name="y_accessor" href="Chart#wiki-y_accessor">#</a> **y_accessor**
+<a name="y_accessor" href="Data#wiki-y_accessor">#</a> **y_accessor**
 
 The name of the element in the data that should be considered the y-accessor.
 
