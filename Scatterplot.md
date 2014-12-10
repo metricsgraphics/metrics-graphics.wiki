@@ -38,7 +38,7 @@ Specifies the range of point sizes, when point sizes are mapped to data.
 
 Possible values: {**[1,5]**, _array_}
 
-<a name="lowess" href="Chart#wiki-scatter_lowess">#</a> **lowess**
+<a name="lowess" href="Scatterplot#wiki-lowess">#</a> **lowess**
 
 Specifies whether to show a lowess line of best fit ([to be added in v1.1](https://github.com/mozilla/metrics-graphics/issues/160)).
 
