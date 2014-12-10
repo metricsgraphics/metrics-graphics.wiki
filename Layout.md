@@ -2,63 +2,63 @@
 
 ## Layout Options
 
-<a name="buffer" href="Chart#wiki-buffer">#</a> **buffer**
+<a name="buffer" href="Layout#wiki-buffer">#</a> **buffer**
 
 The buffer size in pixels between the actual chart area and the margins.
 
 Possible values: {**8**, _number_}
 
 
-<a name="bottom" href="Chart#wiki-bottom">#</a> **bottom**
+<a name="bottom" href="Layout#wiki-bottom">#</a> **bottom**
 
 The size of the bottom margin in pixels.
 
 Possible values: {**30**, _number_}
 
 
-<a name="height" href="Chart#wiki-height">#</a> **height**
+<a name="height" href="Layout#wiki-height">#</a> **height**
 
 The height of the entire graphic in pixels.
 
 Possible values: {**220**, _number_}
 
 
-<a name="left" href="Chart#wiki-left">#</a> **left**
+<a name="left" href="Layout#wiki-left">#</a> **left**
 
 The size of the left margin in pixels.
 
 Possible values: {**50**, _number_}
 
 
-<a name="right" href="Chart#wiki-right">#</a> **right**
+<a name="right" href="Layout#wiki-right">#</a> **right**
 
 The size of the right margin in pixels.
 
 Possible values: {**10**, _number_}
 
 
-<a name="small_height_threshold" href="Chart#wiki-small_height_threshold">#</a> **small_height_threshold**
+<a name="small_height_threshold" href="Layout#wiki-small_height_threshold">#</a> **small_height_threshold**
 
 The height threshold in pixels for when the axis labels for a chart ought to be reduced in size.
 
 Possible values: {**120**, number}
 
 
-<a name="small_width_threshold" href="Chart#wiki-small_width_threshold">#</a> **small_width_threshold**
+<a name="small_width_threshold" href="Layout#wiki-small_width_threshold">#</a> **small_width_threshold**
 
 The width threshold in pixels for when the axis labels for a chart ought to be reduced in size.
 
 Possible values: {**160**, _number_}
 
 
-<a name="top" href="Chart#wiki-top">#</a> **top**
+<a name="top" href="Layout#wiki-top">#</a> **top**
 
 The size of the top margin in pixels.
 
 Possible values: {**40**, _number_}
 
 
-<a name="width" href="Chart#wiki-width">#</a> **width**
+<a name="width" href="Layout#wiki-width">#</a> **width**
 
 The width of the entire graphic in pixels.
 
