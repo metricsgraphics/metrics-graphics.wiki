@@ -8,7 +8,7 @@ We currently support or have plans to support five chart types.
 
 **4. Bar charts** (in progress)
 
-**5. Data tables** (planned)
+**5. Data tables** (in progress)
 
 We have a clean way of separating out code that is common to constructing all chart types from code that is idiosyncratic. This makes our framework extensible, allowing us to easily add new chart types. Each chart type in metricsgraphics.js has four functions:
 
