@@ -171,7 +171,7 @@ Possible values: {**#viz**, _string_}
 
 When enabled, the set of lines in a graphic are animated from their old positions to the new ones, whenever their data is updated due to user-action.
 
-Possible values: {**false**, true}
+Possible values: {**true**, false}
 
 
 <a name="x_rug" href="Graphic#wiki-x_rug">#</a> **x_rug**
