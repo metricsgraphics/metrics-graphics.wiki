@@ -22,7 +22,7 @@ Possible values: {**false**, true}
 
 The name of the element in the data that should be considered the x-accessor.
 
-Possible values: {**data**, _string_}
+Possible values: {**date**, _string_}
 
 
 
