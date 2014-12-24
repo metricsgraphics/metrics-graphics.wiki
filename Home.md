@@ -16,8 +16,8 @@ http://metricsgraphicsjs.org
 3. Some CSS rules have been prefixed and in some cases updated for consistency. ``active_datapoint`` for instance is now ``mg-active-datapoint``
 
 ## Quick-start guide
-1. Download the latest release from [here](https://github.com/mozilla/metrics-graphics/releases).
-2. Follow the examples in [examples/index.htm](https://github.com/mozilla/metrics-graphics/blob/master/examples/index.htm) and [examples/js/main.js](https://github.com/mozilla/metrics-graphics/blob/master/examples/js/main.js) to see how graphics are laid out and built. The examples use json data from [examples/data](https://github.com/mozilla/metrics-graphics/blob/master/examples/data), though you may easily pull data from elsewhere.
+1. Download the [latest release](https://github.com/mozilla/metrics-graphics/releases).
+2. Follow the examples [here](https://github.com/mozilla/metrics-graphics/blob/master/examples/index.htm) and [here](https://github.com/mozilla/metrics-graphics/blob/master/examples/js/main.js) to see how graphics are laid out and built. The examples use json data from [examples/data](https://github.com/mozilla/metrics-graphics/blob/master/examples/data), though you may easily pull data from elsewhere.
 
 ## Dependencies
 The library depends on [D3](http://d3js.org) and [jQuery](http://jquery.com/).
