@@ -116,6 +116,32 @@ Explicitly specify the max number of line series in the graphic, for use with [c
 
 Possible values: {**null**, _number_}
 
+<a name="mouseover" href="Graphic#wiki-mouseover">#</a> **mouseover**
+
+An optional function, called whenever a rollover is triggered. The function might perform custom formatting on the rollover text, for instance:
+
+```javascript
+MG.data_graphic({
+    ...
+    mouseover: function(d, i) {
+        //custom format the rollover text, show days
+        var prefix = d3.formatPrefix(d.value);
+        $('div#custom-rollover svg .active-datapoint')
+            .html('Day ' + (i+1) + ' &nbsp; '
+                + prefix.scale(d.value).toFixed(2) + prefix.symbol);
+    }
+})
+```
+
+<a name="mousemove" href="Graphic#wiki-mousemove">#</a> **mousemove**
+
+An optional function, called whenever a rollover is triggered on mousemove.
+
+<a name="mouseout" href="Graphic#wiki-mouseout">#</a> **mouseout**
+
+An optional function, called whenever a rollover is triggered on mouseout.
+
+
 <a name="point_size" href="Graphic#wiki-point_size">#</a> **point_size**
 
 The radius of the dot that appears when the mouse hovers on a data point.
@@ -125,20 +151,7 @@ Possible values: {**2.5**, _number_}
 
 <a name="rollover_callback" href="Graphic#wiki-rollover_callback">#</a> **rollover_callback**
 
-An optional function to call whenever a rollover is triggered. The function might perform custom formatting on the rollover text, for instance:
-
-```javascript
-data_graphic({
-    ...
-    rollover_callback: function(d, i) {
-        //custom format the rollover text, show days
-        var prefix = d3.formatPrefix(d.value);
-        $('div#custom-rollover svg .active_datapoint')
-            .html('Day ' + (i+1) + ' &nbsp; '
-                + prefix.scale(d.value).toFixed(2) + prefix.symbol);
-    }
-})
-```
+Deprecatad as of v2.0. Please refer to <a href="Graphic#wiki-mouseover">mouseover</a>, <a href="Graphic#wiki-mousemove">mousemove</a> and <a href="Graphic#wiki-mouseout">mouseout</a>.
 
 
 <a name="show_confidence_band" href="Graphic#wiki-show_confidence_band">#</a> **show_confidence_band**
