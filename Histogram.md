@@ -11,7 +11,7 @@ Possible values: {**1**, _number_}
 
 <a name="binned" href="Histogram#wiki-binned">#</a> **binned**
 
-Specifies whether the histogram data is already binned. If not, we use [d3.histogram.layout()](https://github.com/mbostock/d3/wiki/Histogram-Layout#histogram), which defaults to Sturges' formula.
+Specifies whether the histogram data is already binned. If not, we use [d3.histogram.layout](https://github.com/mbostock/d3/wiki/Histogram-Layout#histogram), which defaults to Sturges' formula.
 
 Possible values: {**false**, true}
 
