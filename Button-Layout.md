@@ -13,7 +13,7 @@ var data = [
 
 var time_scale = ['weekly', 'monthly'];
 
-var global.buttons = new button_layout('.links-and-buttons')
+var buttons = MG.button_layout('.links-and-buttons')
     .data(data)
     .manual_button('Time Scale', time_scale)
     .button('os', 'OS', sort)
