@@ -6,9 +6,9 @@ We currently support or have plans to support five chart types.
 
 **3. Scatter plots**
 
-**4. Bar charts** (in progress)
+**4. Bar charts**
 
-**5. Data tables** (in progress)
+**5. Data tables**
 
 We have a clean way of separating out code that is common to constructing all chart types from code that is idiosyncratic. This makes our framework extensible, allowing us to easily add new chart types. Each chart type in metricsgraphics.js has four functions:
 
@@ -23,6 +23,6 @@ Building a graphic is hence as easy as this:
 charts.point(args).markers().mainPlot().rollover();
 ````
 
-Our code is well-documented, so take a look at [js/metricsgraphics.js](https://github.com/mozilla/metrics-graphics/blob/master/js/metricsgraphics.js) for more. It is important to note that we don't maintain state, which means that in order to update data, one would simply call data_graphic with new data on an existing graphic's container.
+Our code is well-documented, so take a look at [js/metricsgraphics.js](https://github.com/mozilla/metrics-graphics/blob/master/dist/metricsgraphics.js) for more. It is important to note that we don't maintain state, which means that in order to update data, one would simply call _MG.data_graphic_ with new data on an existing graphic's container.
 
 To see examples of all of these graphics, [take a look at the examples page](http://metricsgraphicsjs.org/). We update that pretty frequently, since it also serves as a great way for us to spot regressions.
