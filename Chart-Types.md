@@ -23,6 +23,6 @@ Building a graphic is hence as easy as this:
 charts.point(args).markers().mainPlot().rollover();
 ````
 
-Our code is well-documented, so take a look at [js/metricsgraphics.js](https://github.com/mozilla/metrics-graphics/blob/master/dist/metricsgraphics.js) for more. It is important to note that we don't maintain state, which means that in order to update data, one would simply call _MG.data_graphic_ with new data on an existing graphic's container.
+Our code is well-documented, so take a look at [metricsgraphics.js](https://github.com/mozilla/metrics-graphics/blob/master/dist/metricsgraphics.js) for more. It is important to note that we don't maintain state, which means that in order to update data, one would simply call _MG.data_graphic_ with new data on an existing graphic's container.
 
-To see examples of all of these graphics, [take a look at the examples page](http://metricsgraphicsjs.org/). We update that pretty frequently, since it also serves as a great way for us to spot regressions.
+To see examples of all of these graphics, [take a look at the examples page](http://metricsgraphicsjs.org/examples.htm). We update that pretty frequently, since it also serves as a great way for us to spot regressions.
