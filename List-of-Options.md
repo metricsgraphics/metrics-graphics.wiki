@@ -35,8 +35,11 @@
 * <a href="Graphic#wiki-list">list</a> - automatically maps the data to x and y accessors
 * <a href="Graphic#wiki-markers">markers</a> - vertical lines that indicate, say, milestones
 * <a href="Graphic#wiki-max_data_size">max_data_size</a> - for use with _custom_line_color_map_
+* <a href="Graphic#wiki-mouseover">mouseover</a> - custom rollover function
+* <a href="Graphic#wiki-mousemove">mousemove</a> - custom rollover function
+* <a href="Graphic#wiki-mouseout">mouseout</a> - custom rollover function
 * <a href="Graphic#wiki-point_size">point_size</a> - the radius of the dot that appears over an active data point
-* <a href="Graphic#wiki-rollover_callback">rollover_callback</a> - custom rollover function
+* <a href="Graphic#wiki-rollover_callback">rollover_callback (deprecated)</a> - custom rollover function
 * <a href="Graphic#wiki-show_confidence_band">show_confidence_band</a> - determines whether to show a confidence band
 * <a href="Graphic#wiki-show_rollover_text">show_rollover_text</a> - should we show text for a data point on rollover
 * <a href="Graphic#wiki-target">target</a> - the DOM element to insert the graphic in
