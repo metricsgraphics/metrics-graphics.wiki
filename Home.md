@@ -10,6 +10,11 @@ The library is data-source agnostic. While it provides a number of convenience f
 
 http://metricsgraphicsjs.org
 
+## Important changes in v2.0
+1. The library is now namespaced. ``data_graphic`` is now ``MG.data_graphic`` and ``convert_dates`` is now ``MG.convert.date``. A new function called ``MG.convert.number`` is now available.
+2. The ``rollover_callback`` option has been renamed ``mouseover`` and expanded in order to make it more consistent with other libraries. We now have three callback functions available: [mouseover](https://github.com/mozilla/metrics-graphics/wiki/Graphic#mouseover), [mouseout](https://github.com/mozilla/metrics-graphics/wiki/Graphic#mouseout) and [mousemove](https://github.com/mozilla/metrics-graphics/wiki/Graphic#mousemove).
+3. Some CSS rules have been prefixed and in some cases updated for consistency. ``active_datapoint`` for instance is now ``mg-active-datapoint``
+
 ## Quick-start guide
 1. Download the latest release from [here](https://github.com/mozilla/metrics-graphics/releases).
 2. Follow the examples in [examples/index.htm](https://github.com/mozilla/metrics-graphics/blob/master/examples/index.htm) and [examples/js/main.js](https://github.com/mozilla/metrics-graphics/blob/master/examples/js/main.js) to see how graphics are laid out and built. The examples use json data from [examples/data](https://github.com/mozilla/metrics-graphics/blob/master/examples/data), though you may easily pull data from elsewhere.
@@ -40,11 +45,3 @@ To run tests, type:
 * [List of options](https://github.com/mozilla/metrics-graphics/wiki/List-of-Options)
 * [Chart types](https://github.com/mozilla/metrics-graphics/wiki/Chart-Types)
 * [Building a button layout](https://github.com/mozilla/metrics-graphics/wiki/Button-Layout)
-
-## Release process
-1. Copy over any changes made in ``examples/dev.htm`` to ``examples/examples.htm``
-2. Run ``gulp build:js``
-3. Commit newly generated ``js/metricsgraphics.js`` and ``js/metricsgraphics.min.js`` files and ``index.htm`` (if applicable) with a message such as, “v0.5 prepared files for release”
-4. Deploy all files under ``examples`` to metricsgraphicsjs.org
-
-_Note: The js file will be regenerated between releases any time we add a new chart type._
