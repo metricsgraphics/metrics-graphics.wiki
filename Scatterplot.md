@@ -40,7 +40,7 @@ Possible values: {**[1,5]**, _array_}
 
 <a name="lowess" href="Scatterplot#wiki-lowess">#</a> **lowess**
 
-Specifies whether to show a lowess line of best fit ([to be added in v1.1](https://github.com/mozilla/metrics-graphics/issues/160)).
+Specifies whether to show a lowess line of best fit ([to be added in v2.1](https://github.com/mozilla/metrics-graphics/issues/160)).
 
 Possible values: {**false**, true}
 
