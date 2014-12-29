@@ -4,7 +4,7 @@
 
 <a name="color_accessor" href="Scatterplot#wiki-color_accessor">#</a> **color_accessor**
 
-The data element to map points' colors to. See [main.js](https://github.com/mozilla/metrics-graphics/blob/master/js/main.js) for an example.
+The data element to map points' colors to. See [main.js](https://github.com/mozilla/metrics-graphics/blob/master/examples/js/main.js) for an example.
 
 Possible values: {**null**, _string_}
 
