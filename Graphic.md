@@ -126,7 +126,7 @@ MG.data_graphic({
     mouseover: function(d, i) {
         //custom format the rollover text, show days
         var prefix = d3.formatPrefix(d.value);
-        $('div#custom-rollover svg .active-datapoint')
+        $('div#custom-rollover svg .mg-active-datapoint')
             .html('Day ' + (i+1) + ' &nbsp; '
                 + prefix.scale(d.value).toFixed(2) + prefix.symbol);
     }
