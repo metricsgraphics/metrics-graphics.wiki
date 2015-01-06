@@ -1,4 +1,4 @@
-> [Home](https://github.com/mozilla/metrics-graphics#quick-start-guide) ▸ [Convenience Functions](Convenience-Functions)
+> [Home](https://github.com/mozilla/metrics-graphics#resources) ▸ [Convenience Functions](Convenience-Functions)
 
 <a name="mg-convert-date" href="Axes#wiki-mg-convert-date">#</a> MG.convert.**date**(_data_, _accessor_[, _format_])
 
