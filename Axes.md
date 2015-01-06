@@ -1,4 +1,4 @@
-> [Home](https://github.com/mozilla/metrics-graphics#quick-start-guide) ▸ [List of Options](List-of-Options#axes) ▸ **Axes**
+> [Home](https://github.com/mozilla/metrics-graphics#resources) ▸ [List of Options](List-of-Options#axes) ▸ **Axes**
 
 ## Axes Options
 
