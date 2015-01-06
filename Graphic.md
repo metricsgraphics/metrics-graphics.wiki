@@ -30,7 +30,7 @@ MG.data_graphic({
 
 <a name="chart_type" href="Graphic#wiki-chart_type">#</a> **chart_type**
 
-Specifies the graphic type. When a graphic of type _missing-data_ will display a message indicating that its data is currently unavailable. The [target](Graphic#wiki-target) element for such a graphic ought to have a class of _missing_ in order to display the background image.
+Specifies the graphic type. When a graphic is of type _missing-data_ it display a message indicating that its data is currently unavailable. If you would like the graphic to show a placeholder background image as well, you may wish to use [the one in the examples](https://github.com/mozilla/metrics-graphics/tree/master/examples/images).
 
 Possible values: {**line**, histogram, point, missing-data}
 
