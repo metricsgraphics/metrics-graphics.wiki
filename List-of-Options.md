@@ -1,4 +1,4 @@
-> [Home](https://github.com/mozilla/metrics-graphics#quick-start-guide) ▸ **List of Options**
+> [Home](https://github.com/mozilla/metrics-graphics#resources) ▸ **List of Options**
 
 ### [Axes](https://github.com/mozilla/metrics-graphics/wiki/Axes)
 * <a href="Axes#wiki-inflator">inflator</a> - a multiplier for inflating max_x and max_y
