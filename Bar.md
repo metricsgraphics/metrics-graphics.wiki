@@ -1,4 +1,4 @@
-> [Home](https://github.com/mozilla/metrics-graphics#quick-start-guide) ▸ [List of Options](List-of-Options#bar) ▸ **Bar Options**
+> [Home](https://github.com/mozilla/metrics-graphics#resources) ▸ [List of Options](List-of-Options#bar) ▸ **Bar Options**
 
 ## Bar Options
 
