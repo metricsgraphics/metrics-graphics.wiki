@@ -11,11 +11,13 @@
 * <a href="Axes#wiki-small_text">small_text</a> - coerces small text regardless of graphic size
 * <a href="Axes#wiki-xax_count">xax_count</a> - the number of x-axis ticks
 * <a href="Axes#wiki-xax_format">xax_format</a> - a function that formats the x-axis' labels
+* <a href="Axes#wiki-x_axis">x_axis</a> - determines whether to display the x-axis
 * <a href="Axes#wiki-x_label">x_label</a> - the label to show below the x-axis
 * <a href="Axes#wiki-xax_tick_length">xax_tick_length</a> - the x-axis' tick length in pixels
 * <a href="Axes#wiki-xax_units">xax_units</a> - a prefix symbol to be shown alongside the x-axis' labels
 * <a href="Axes#wiki-yax_count">yax_count</a> - the number of y-axis ticks
 * <a href="Axes#wiki-yax_tick_length">yax_tick_length</a> - the y-axis' tick length in pixels
+* <a href="Axes#wiki-y_axis">y_axis</a> - determines whether to display the y-axis
 * <a href="Axes#wiki-y_label">y_label</a> - the label to show beside the y-axis
 * <a href="Axes#wiki-y_scale_type">y_scale_type</a> - the y-axis scale type
 
