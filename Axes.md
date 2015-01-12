@@ -77,6 +77,12 @@ function(d) {
 
 For the full list of directives for formatting time, refer to [this list](https://github.com/mbostock/d3/wiki/Time-Formatting). A custom function may be passed in.
 
+<a name="x_axis" href="Axes#wiki-x_axis">#</a> **x_axis**
+
+Determines whether to display the x-axis.
+
+Possible values: {**true**, false}
+
 
 <a name="x_label" href="Axes#wiki-x_label">#</a> **x_label**
 
@@ -111,6 +117,13 @@ Possible values: {**5**, _number_}
 The y-axis' tick length in pixels.
 
 Possible values: {**5**, _number_}
+
+
+<a name="y_axis" href="Axes#wiki-y_axis">#</a> **y_axis**
+
+Determines whether to display the y-axis.
+
+Possible values: {**true**, false}
 
 
 <a name="y_label" href="Axes#wiki-y_label">#</a> **y_label**
