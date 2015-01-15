@@ -54,6 +54,13 @@ If set, the graphic will show an error icon and log the error to the console.
 Possible values: {_string_}
 
 
+<a name="fixed_width" href="Graphic#wiki-fixed_width">#</a> **fixed_width**
+
+Sets the graphic's width to that of the parent element's and then resizes it dynamically.
+
+Possible values: {**false**, true}
+
+
 <a name="full_width" href="Graphic#wiki-full_width">#</a> **full_width**
 
 Sets the graphic's width to that of the parent element's and then resizes it dynamically.
@@ -64,13 +71,6 @@ Possible values: {**false**, true}
 <a name="full_height" href="Graphic#wiki-full_height">#</a> **full_height**
 
 Sets the graphic's height to that of the parent element's and then resizes it dynamically.
-
-Possible values: {**false**, true}
-
-
-<a name="fixed_width" href="Graphic#wiki-fixed_width">#</a> **fixed_width**
-
-Sets the graphic's width to that of the parent element's and then resizes it dynamically.
 
 Possible values: {**false**, true}
 
