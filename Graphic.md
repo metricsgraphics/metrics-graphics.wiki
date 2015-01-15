@@ -54,9 +54,16 @@ If set, the graphic will show an error icon and log the error to the console.
 Possible values: {_string_}
 
 
-<a name="fixed_width" href="Graphic#wiki-fixed_width">#</a> **fixed_width**
+<a name="format" href="Graphic#wiki-format">#</a> **format**
 
-Sets the graphic's width to that of the parent element's and then resizes it dynamically.
+Sets the format of the data object, which is to say, counts or percentages.
+
+Possible values: {**count**, percentage}
+
+
+<a name="full_height" href="Graphic#wiki-full_height">#</a> **full_height**
+
+Sets the graphic's height to that of the parent element's and then resizes it dynamically.
 
 Possible values: {**false**, true}
 
@@ -66,14 +73,6 @@ Possible values: {**false**, true}
 Sets the graphic's width to that of the parent element's and then resizes it dynamically.
 
 Possible values: {**false**, true}
-
-
-<a name="full_height" href="Graphic#wiki-full_height">#</a> **full_height**
-
-Sets the graphic's height to that of the parent element's and then resizes it dynamically.
-
-Possible values: {**false**, true}
-
 
 
 <a name="interpolate" href="Graphic#wiki-interpolate">#</a> **interpolate**
