@@ -54,11 +54,26 @@ If set, the graphic will show an error icon and log the error to the console.
 Possible values: {_string_}
 
 
-<a name="format" href="Graphic#wiki-format">#</a> **format**
+<a name="fixed_width" href="Graphic#wiki-fixed_width">#</a> **fixed_width**
 
-Sets the format of the data object, which is to say, counts or percentages.
+Sets the graphic's width to that of the parent element's and then resizes it dynamically.
 
-Possible values: {**count**, percentage}
+Possible values: {**false**, true}
+
+
+<a name="fixed_width" href="Graphic#wiki-fixed_width">#</a> **fixed_width**
+
+Sets the graphic's width to that of the parent element's and then resizes it dynamically.
+
+Possible values: {**false**, true}
+
+
+<a name="fixed_height" href="Graphic#wiki-fixed_height">#</a> **fixed_height**
+
+Sets the graphic's height to that of the parent element's and then resizes it dynamically.
+
+Possible values: {**false**, true}
+
 
 <a name="interpolate" href="Graphic#wiki-interpolate">#</a> **interpolate**
 
