@@ -30,6 +30,8 @@
 * <a href="Graphic#wiki-decimals">decimals</a> - the number of decimals to show in a rollover
 * <a href="Graphic#wiki-error">error</a> - does the graphic have an error that we want to communicate to users
 * <a href="Graphic#wiki-format">format</a> - the format of the data object (count or percentage)
+* <a href="Graphic#wiki-fixed_width">fixed_width</a> - sets the width to that of the parent and resizes it  dynamically
+* <a href="Graphic#wiki-fixed_height">fixed_height</a> - sets the height to that of the parent and resizes it  dynamically
 * <a href="Graphic#wiki-interpolate">interpolate</a> - the interpolation function to use for rendering lines
 * <a href="Graphic#wiki-legend">legend</a> - an array of literals used to label lines
 * <a href="Graphic#wiki-legend_target">legend_target</a> - the DOM element to insert the legend in
