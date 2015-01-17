@@ -124,6 +124,14 @@ Determines whether to display the y-axis.
 Possible values: {**true**, false}
 
 
+<a name="yax_units" href="Axes#wiki-yax_units">#</a> **yax_units**
+
+A prefix symbol to be shown alongside the y axis' labels. Useful for currencies, for instance.
+
+Possible values: {**null**, _string_}
+
+
+
 <a name="y_label" href="Axes#wiki-y_label">#</a> **y_label**
 
 The label to show beside the y-axis.
