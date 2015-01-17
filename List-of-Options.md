@@ -18,6 +18,7 @@
 * <a href="Axes#wiki-yax_count">yax_count</a> - the number of y-axis ticks
 * <a href="Axes#wiki-yax_tick_length">yax_tick_length</a> - the y-axis' tick length in pixels
 * <a href="Axes#wiki-y_axis">y_axis</a> - determines whether to display the y-axis
+* <a href="Axes#wiki-yax_units">yax_units</a> - a prefix symbol to be shown alongside the y-axis' labels
 * <a href="Axes#wiki-y_label">y_label</a> - the label to show beside the y-axis
 * <a href="Axes#wiki-y_scale_type">y_scale_type</a> - the y-axis scale type
 
