@@ -69,10 +69,8 @@ Possible values: {**6**, _number_}
 A function that formats the x-axis' labels. By default, the x-axis is assumed to be a time-series and the labels are formatted by showing the full month name followed by the day.
 
 ```javascript
-function(d) {
-    var df = d3.time.format('%b %d');
-    return df(d);
-}
+// it returns function to format date objects
+d3.time.format('%b %d')
 ```
 
 For the full list of directives for formatting time, refer to [this list](https://github.com/mbostock/d3/wiki/Time-Formatting). A custom function may be passed in.
