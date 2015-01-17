@@ -16,11 +16,12 @@ We have a clean way of separating out code that is common to constructing all ch
 * **mainPlot**: Constructs the SVG container and plots the data, i.e. lines for line charts, bars for histograms and so on.
 * **markers**: Adds any annotations and baselines that may have been specified.
 * **rollover**: Specifies the rollover functionality for elements by in turn calling _rolloverOn_ and _rolloverOff_.
+* **windowListeners**: Runs window listeners that determine whether graphics need to be resized.
 
 Building a graphic is hence as easy as this:
 
 ````javascript
-charts.point(args).markers().mainPlot().rollover();
+charts.point(args).markers().mainPlot().rollover().windowListeners();
 ````
 
 Our code is well-documented, so take a look at [metricsgraphics.js](https://github.com/mozilla/metrics-graphics/blob/master/dist/metricsgraphics.js) for more. It is important to note that we don't maintain state, which means that in order to update data, one would simply call _MG.data_graphic_ with new data on an existing graphic's container.
