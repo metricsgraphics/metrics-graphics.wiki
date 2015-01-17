@@ -2,6 +2,13 @@
 
 ## Graphic Options
 
+<a name="aggregate_rollover" href="Graphic#wiki-aggregate_rollover">#</a> **aggregate_rollover**
+
+TBA
+
+Possible values: {**false**, true}
+
+
 <a name="animate_on_load" href="Graphic#wiki-animate_on_load">#</a> **animate_on_load**
 
 Determines whether or not the line chart, or set of line charts in a multi-line chart, are animated on first load. If set to true, each line is animated from a flat line that is drawn at a line's median value to the line's final shape.
