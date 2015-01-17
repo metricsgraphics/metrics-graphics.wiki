@@ -63,14 +63,14 @@ Possible values: {**count**, percentage}
 
 <a name="full_height" href="Graphic#wiki-full_height">#</a> **full_height**
 
-Sets the graphic's height to that of the parent element's and then resizes it dynamically.
+Sets the graphic's height to that of the parent element's and then resizes the graphic dynamically as the window size changes.
 
 Possible values: {**false**, true}
 
 
 <a name="full_width" href="Graphic#wiki-full_width">#</a> **full_width**
 
-Sets the graphic's width to that of the parent element's and then resizes it dynamically.
+Sets the graphic's width to that of the parent element's and then resizes the graphic dynamically as the window size changes.
 
 Possible values: {**false**, true}
 
