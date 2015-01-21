@@ -4,7 +4,7 @@
 
 <a name="aggregate_rollover" href="Graphic#wiki-aggregate_rollover">#</a> **aggregate_rollover**
 
-TBA
+Links the lines in a multi-line graphic, thereby triggering the points in all of the lines that share the same x-axis value.
 
 Possible values: {**false**, true}
 
