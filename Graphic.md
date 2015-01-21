@@ -110,6 +110,13 @@ Links together all other graphs whose _linked_ option is set to true. When one g
 
 Possible values: {**false**, true}
 
+
+<a name="linked_format" href="Graphic#wiki-linked_format">#</a> **linked_format**
+
+When the _linked_ option is set to true, the rollovers in a time-series graphics are set to ``roll_%Y-%m-%d`` by default. This option allows one to override the format so that graphics that have finer granularity, e.g. minutes, can also be linked.
+
+Possible values: {**%Y-%m-%d**, _string_}
+
 <a name="list" href="Graphic#wiki-list">#</a> **list**
 
 When set to true, the first element in each object in the data file is set as the x-accessor and the second one is set as the y-accessor.
