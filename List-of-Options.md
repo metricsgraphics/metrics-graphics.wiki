@@ -38,6 +38,7 @@
 * <a href="Graphic#wiki-legend">legend</a> - an array of literals used to label lines
 * <a href="Graphic#wiki-legend_target">legend_target</a> - the DOM element to insert the legend in
 * <a href="Graphic#wiki-linked">linked</a> - used to link multiple graphics together
+* <a href="Graphic#wiki-linked_format">linked_format</a> - specifies the format of linked rollovers
 * <a href="Graphic#wiki-list">list</a> - automatically maps the data to x and y accessors
 * <a href="Graphic#wiki-markers">markers</a> - vertical lines that indicate, say, milestones
 * <a href="Graphic#wiki-max_data_size">max_data_size</a> - for use with _custom_line_color_map_
