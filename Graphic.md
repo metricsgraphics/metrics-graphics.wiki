@@ -145,6 +145,19 @@ Explicitly specify the max number of line series in the graphic, for use with [c
 
 Possible values: {**null**, _number_}
 
+
+<a name="missing_text" href="Graphic#wiki-missing_text">#</a> **missing_text**
+
+The text to display for missing graphics. By default, the text reads: Data currently missing or unavailable.
+
+
+<a name="show_missing_background" href="Graphic#wiki-show_missing_background">#</a> **show_missing_background**
+
+If set to true, a mock line chart is generated and set as the background of missing graphics.
+
+Possible values: {**true**, false}
+
+
 <a name="mouseover" href="Graphic#wiki-mouseover">#</a> **mouseover**
 
 An optional function, called whenever a rollover is triggered. The function might perform custom formatting on the rollover text, for instance:
