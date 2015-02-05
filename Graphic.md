@@ -217,9 +217,7 @@ Possible values: {**true**, false}
 
 <a name="show_tooltips" href="Graphic#wiki-show_tooltips">#</a> **show_tooltips**
 
-Determines whether or not to show a chart's [description], as set in ``description``, in a tooltip.
-
-**Note (v2.3+): If you do not wish to use jQuery, set this to false. Only tooltips and the button layout depend on jQuery.**
+Determines whether or not to show a chart's [description], as set in ``description``, in a tooltip. Note (v2.3+): If you do not wish to use jQuery, set this to false. Only tooltips and the button layout depend on jQuery.
 
 Possible values: {**true**, false}
 
