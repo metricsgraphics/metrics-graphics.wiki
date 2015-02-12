@@ -18,6 +18,13 @@ If true and if the data object is a time series, missing data points will be tre
 Possible values: {**false**, true}
 
 
+<a name="missing_is_hidden" href="Data#wiki-missing_is_hidden">#</a> **missing_is_hidden**
+
+If true and if the data object is a time series, missing data points will shown as broken line segments.
+
+Possible values: {**false**, true}
+
+
 <a name="x_accessor" href="Data#wiki-x_accessor">#</a> **x_accessor**
 
 The name of the element in the data that should be considered the x-accessor.
