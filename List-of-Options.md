@@ -59,7 +59,8 @@
 
 ### [Data](https://github.com/mozilla/metrics-graphics/wiki/Data)
 * <a href="Data#wiki-data">data</a> - the data object
-* <a href="Data#wiki-missing_is_zero">missing_is_zero</a> - should missing observations be set to zeros
+* <a href="Data#wiki-missing_is_zero">missing_is_zero</a> - assume missing observations are zero
+* <a href="Data#wiki-missing_is_hidden">missing_is_hidden</a> - show missing observations as missing line segments
 * <a href="Data#wiki-x_accessor">x_accessor</a> - the data element that's the x-accessor
 * <a href="Data#wiki-y_accessor">y_accessor</a> - the data element that's the y-accessor
 
