@@ -1,4 +1,4 @@
-We currently support or have plans to support five chart types.
+We support five chart types.
 
 **1. Line charts**
 
