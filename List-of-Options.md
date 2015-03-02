@@ -18,6 +18,7 @@
 * <a href="Axes#wiki-xax_tick_length">xax_tick_length</a> - the x-axis' tick length in pixels
 * <a href="Axes#wiki-xax_units">xax_units</a> - a prefix symbol to be shown alongside the x-axis' labels
 * <a href="Axes#wiki-yax_count">yax_count</a> - the number of y-axis ticks
+* <a href="Axes#wiki-yax_format">yax_format</a> - a function that formats the y-axis' labels
 * <a href="Axes#wiki-yax_tick_length">yax_tick_length</a> - the y-axis' tick length in pixels
 * <a href="Axes#wiki-y_axis">y_axis</a> - determines whether to display the y-axis
 * <a href="Axes#wiki-yax_units">yax_units</a> - a prefix symbol to be shown alongside the y-axis' labels
