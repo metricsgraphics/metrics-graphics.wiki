@@ -50,6 +50,13 @@ Determines whether to show the year on the x-axis below the first month of the y
 Possible values: {**true**, false}
 
 
+<a name="show_secondary_x_label" href="Axes#show_secondary_x_label">#</a> **show_secondary_x_label**
+
+Determines whether to show the year, or another unit of time in the case of smaller series, on the x-axis below the x-axis labels.
+
+Possible values: {**true**, false}
+
+
 <a name="small_text" href="Axes#wiki-small_text">#</a> **small_text**
 
 Coerces small text regardless of graphic size.
