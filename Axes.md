@@ -45,6 +45,8 @@ Possible values: {**false**, true}
 
 <a name="show_years" href="Axes#wiki-show_years">#</a> **show_years**
 
+Deprecatad as of v2.1. Please refer to <a href="Graphic#wiki-show_secondary_x_label">show_secondary_x_label</a>.
+
 Determines whether to show the year on the x-axis below the first month of the year's label.
 
 Possible values: {**true**, false}
