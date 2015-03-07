@@ -9,7 +9,8 @@
 * <a href="Axes#wiki-min_y_from_data">min_y_from_data</a> - starts y-axis at data's minimum value
 * <a href="Axes#wiki-missing_text">missing_text</a> - The text to display for missing graphics
 * <a href="Axes#wiki-show_missing_background">show_missing_background</a> - Displays a background for missing graphics
-* <a href="Axes#wiki-show_years">show_years</a> - determines whether to show years along the x-axis
+* <a href="Axes#wiki-show_years">show_years (deprecated)</a> - determines whether to show years along the x-axis
+* <a href="Axes#wiki-show_secondary_x_label">show_secondary_x_label</a> - determines whether to show years along the x-axis
 * <a href="Axes#wiki-small_text">small_text</a> - coerces small text regardless of graphic size
 * <a href="Axes#wiki-xax_count">xax_count</a> - the number of x-axis ticks
 * <a href="Axes#wiki-xax_format">xax_format</a> - a function that formats the x-axis' labels
