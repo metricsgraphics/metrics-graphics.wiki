@@ -39,6 +39,7 @@
 * <a href="Graphic#wiki-full_height">full_height</a> - sets height to that of the parent, adjusts dimensions on window resize
 * <a href="Graphic#wiki-full_width">full_width</a> - sets width to that of the parent, adjusts dimensions on window resize
 * <a href="Graphic#wiki-interpolate">interpolate</a> - the interpolation function to use for rendering lines
+* <a href="Graphic#wiki-interpolate_tension">interpolate_tension</a> - increase the tension to fix artifacts when your data is irregular
 * <a href="Graphic#wiki-legend">legend</a> - an array of literals used to label lines
 * <a href="Graphic#wiki-legend_target">legend_target</a> - the DOM element to insert the legend in
 * <a href="Graphic#wiki-linked">linked</a> - used to link multiple graphics together
