@@ -91,7 +91,7 @@ Possible values: {**cardinal**, linear, linear-closed, step, step-before, step-a
 
 <a name="interpolate_tension" href="Graphic#wiki-interpolate_tension">#</a> **interpolate_tension**
 
-Modifying the interpolator's tension allows you to fix lines that exhibit artifacts due to your data being irregular. See <a href="https://github.com/mbostock/d3/wiki/SVG-Shapes#line_tension">the D3 documentation</a> for more. The default tension is 0.7. This option is in v2.3+.
+Modifying the interpolator's tension allows you to fix lines that exhibit artifacts due to your data being irregular. See <a href="https://github.com/mbostock/d3/wiki/SVG-Shapes#line_tension">the D3 documentation</a> for more. The default tension is 0.7. This option is available in v2.3+.
 
 Possible values: {**0.7**, [0, 1]}
 
