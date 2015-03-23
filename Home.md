@@ -39,6 +39,17 @@ To run tests, type:
 
     gulp test
 
+## Resources
+* [Examples](http://metricsgraphicsjs.org/examples.htm)
+* [Interactive demo](http://metricsgraphicsjs.org/interactive-demo.htm)
+* [List of options](https://github.com/mozilla/metrics-graphics/wiki/List-of-Options)
+* [Convenience functions](https://github.com/mozilla/metrics-graphics/wiki/Convenience-Functions)
+* [Chart types](https://github.com/mozilla/metrics-graphics/wiki/Chart-Types)
+* [Building a button layout](https://github.com/mozilla/metrics-graphics/wiki/Button-Layout)
+
+## Download package
+The download package includes everything that you see on [metricsgraphicsjs.org](http://metricsgraphicsjs.org). In order to use the library in your own project, the only files that you'll need are the ones under ``dist``. Remember to load ``D3`` and ``jQuery``. If you don't care about tooltips or the button layout, you won't need the latter. If your project uses Bootstrap, make sure you load MetricsGraphics.js after it.
+
 ## Frequently asked questions
 __What does MetricsGraphics.js do that library x doesn't do?__
 
@@ -67,11 +78,3 @@ The colors for the first five lines, areas and legends are defined in the styles
 ```
 
 If you're plotting more than five lines in the same chart and using _color_ to encode some dimension of the data, then you probably need to rethink the chart.
-
-## Resources
-* [Examples](http://metricsgraphicsjs.org/examples.htm)
-* [Interactive demo](http://metricsgraphicsjs.org/interactive-demo.htm)
-* [List of options](https://github.com/mozilla/metrics-graphics/wiki/List-of-Options)
-* [Convenience functions](https://github.com/mozilla/metrics-graphics/wiki/Convenience-Functions)
-* [Chart types](https://github.com/mozilla/metrics-graphics/wiki/Chart-Types)
-* [Building a button layout](https://github.com/mozilla/metrics-graphics/wiki/Button-Layout)
