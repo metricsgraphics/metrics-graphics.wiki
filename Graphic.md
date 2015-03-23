@@ -89,6 +89,14 @@ The interpolation function to use when rendering lines. See <a href="https://git
 Possible values: {**cardinal**, linear, linear-closed, step, step-before, step-after, basis, basis-open, basis-closed, bundle, cardinal-open, cardinal-closed, monotone}
 
 
+<a name="interpolate_tension" href="Graphic#wiki-interpolate_tension">#</a> **interpolate_tension**
+
+Modifying the interpolator's tension allows you to fix lines that exhibit artifacts due to your data being irregular. See <a href="https://github.com/mbostock/d3/wiki/SVG-Shapes#line_tension">the D3 documentation</a> for more. The default tension is 0.7.
+
+Possible values: {**0.7**, [0, 1]}
+
+
+
 <a name="legend" href="Graphic#wiki-legend">#</a> **legend**
 
 An array of labels representing the legend to use for the passed-in data. The data is rendered from last to first, as will the legend.
