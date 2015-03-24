@@ -47,7 +47,7 @@ Possible values: {**false**, true}
 
 <a name="show_year_markers" href="Axes#wiki-show_year_markers">#</a> **show_year_markers**
 
-Determines whether to show the year markers along the x-axis. Year markers are vertical lines that allow you to visually segment a time-series by year.
+Determines whether to show the year markers along the x-axis. Year markers are vertical lines that allow you to visually segment a time-series by year. Available as of v2.3.
 
 Possible values: {**false**, true}
 
