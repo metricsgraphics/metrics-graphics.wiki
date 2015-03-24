@@ -43,6 +43,15 @@ If set, y-axis will start at the data's minimum value rather than at 0.
 Possible values: {**false**, true}
 
 
+
+
+<a name="show_year_markers" href="Axes#wiki-show_year_markers">#</a> **show_year_markers**
+
+Determines whether to show the year markers along the x-axis. Year markers are vertical lines that allow you to visually segment a time-series by year.
+
+Possible values: {**false**, true}
+
+
 <a name="show_years" href="Axes#wiki-show_years">#</a> **show_years**
 
 Deprecatad as of v2.1. Please refer to <a href="Graphic#wiki-show_secondary_x_label">show_secondary_x_label</a>.
