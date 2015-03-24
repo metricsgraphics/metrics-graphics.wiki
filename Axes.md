@@ -108,6 +108,15 @@ The label to show below the x-axis.
 Possible values: {**null**, _string_}
 
 
+
+<a name="xax_start_at_min" href="Axes#wiki-xax_start_at_min">#</a> **xax_start_at_min**
+
+Determines whether to start the x-axis from the left-most edge rather than using the auto-generated set of ticks, which evenly cover the data's domain. Available as of v2.3.
+
+Possible values: {**false**, true}
+
+
+
 <a name="xax_tick_length" href="Axes#wiki-xax_tick_length">#</a> **xax_tick_length**
 
 The x-axis' tick length in pixels.
