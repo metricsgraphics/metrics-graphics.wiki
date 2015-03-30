@@ -75,6 +75,13 @@ Coerces small text regardless of graphic size.
 Possible values: {**false**, true}
 
 
+<a name="x_extended_ticks" href="Axes#wiki-x_extended_ticks">#</a> **x_extended_ticks**
+
+Determines whether to extend the x-axis ticks across the chart.
+
+Possible values: {**false**, true}
+
+
 <a name="xax_count" href="Axes#wiki-xax_count">#</a> **xax_count**
 
 The number of x-axis ticks. The actual number of ticks will be as close to the specified number as possible. 
@@ -150,6 +157,13 @@ Possible values: {**5**, _number_}
 Determines whether to display the y-axis.
 
 Possible values: {**true**, false}
+
+
+<a name="y_extended_ticks" href="Axes#wiki-y_extended_ticks">#</a> **y_extended_ticks**
+
+Determines whether to extend the y-axis ticks across the chart.
+
+Possible values: {**false**, true}
 
 
 <a name="yax_format" href="Axes#wiki-yax_format">#</a> **yax_format**
