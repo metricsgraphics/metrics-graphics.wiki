@@ -82,6 +82,21 @@ Determines whether to extend the x-axis ticks across the chart.
 Possible values: {**false**, true}
 
 
+<a name="x_axis" href="Axes#wiki-x_axis">#</a> **x_axis**
+
+Determines whether to display the x-axis.
+
+Possible values: {**true**, false}
+
+
+<a name="x_label" href="Axes#wiki-x_label">#</a> **x_label**
+
+The label to show below the x-axis.
+
+Possible values: {**null**, _string_}
+
+
+
 <a name="xax_count" href="Axes#wiki-xax_count">#</a> **xax_count**
 
 The number of x-axis ticks. The actual number of ticks will be as close to the specified number as possible. 
@@ -100,19 +115,6 @@ d3.time.format('%b %d')
 
 
 For the full list of directives for formatting time, refer to [this list](https://github.com/mbostock/d3/wiki/Time-Formatting). A custom function may be passed in.
-
-<a name="x_axis" href="Axes#wiki-x_axis">#</a> **x_axis**
-
-Determines whether to display the x-axis.
-
-Possible values: {**true**, false}
-
-
-<a name="x_label" href="Axes#wiki-x_label">#</a> **x_label**
-
-The label to show below the x-axis.
-
-Possible values: {**null**, _string_}
 
 
 
@@ -138,19 +140,6 @@ A prefix symbol to be shown alongside the x axis' labels. Useful for currencies,
 Possible values: {**null**, _string_}
 
 
-<a name="yax_count" href="Axes#wiki-yax_count">#</a> **yax_count**
-
-The number of y-axis ticks. The actual number of ticks will be as close to the specified number as possible. 
-
-Possible values: {**5**, _number_}
-
-
-<a name="yax_tick_length" href="Axes#wiki-yax_tick_length">#</a> **yax_tick_length**
-
-The y-axis' tick length in pixels.
-
-Possible values: {**5**, _number_}
-
 
 <a name="y_axis" href="Axes#wiki-y_axis">#</a> **y_axis**
 
@@ -166,21 +155,6 @@ Determines whether to extend the y-axis ticks across the chart.
 Possible values: {**false**, true}
 
 
-<a name="yax_format" href="Axes#wiki-yax_format">#</a> **yax_format**
-
-A function that formats the y-axis' labels. For example, to format percentages so that they have two digits of significance:
-
-```javascript
-yax_format: d3.format('2p')
-```
-
-<a name="yax_units" href="Axes#wiki-yax_units">#</a> **yax_units**
-
-A prefix symbol to be shown alongside the y axis' labels. Useful for currencies, for instance.
-
-Possible values: {**null**, _string_}
-
-
 
 <a name="y_label" href="Axes#wiki-y_label">#</a> **y_label**
 
@@ -189,8 +163,40 @@ The label to show beside the y-axis.
 Possible values: {**null**, _string_}
 
 
+
 <a name="y_scale_type" href="Axes#wiki-y_scale_type">#</a> **y_scale_type**
 
 The y-axis scale type.
 
 Possible values: {**linear**, log}
+
+
+
+<a name="yax_count" href="Axes#wiki-yax_count">#</a> **yax_count**
+
+The number of y-axis ticks. The actual number of ticks will be as close to the specified number as possible. 
+
+Possible values: {**5**, _number_}
+
+
+<a name="yax_format" href="Axes#wiki-yax_format">#</a> **yax_format**
+
+A function that formats the y-axis' labels. For example, to format percentages so that they have two digits of significance:
+
+```javascript
+yax_format: d3.format('2p')
+```
+
+
+<a name="yax_tick_length" href="Axes#wiki-yax_tick_length">#</a> **yax_tick_length**
+
+The y-axis' tick length in pixels.
+
+Possible values: {**5**, _number_}
+
+
+<a name="yax_units" href="Axes#wiki-yax_units">#</a> **yax_units**
+
+A prefix symbol to be shown alongside the y axis' labels. Useful for currencies, for instance.
+
+Possible values: {**null**, _string_}
