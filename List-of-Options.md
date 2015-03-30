@@ -21,14 +21,14 @@
 * <a href="Axes#wiki-xax_start_at_min">xax_start_at_min</a> - determines whether to start the x-axis from the left-most edge
 * <a href="Axes#wiki-xax_tick_length">xax_tick_length</a> - the x-axis' tick length in pixels
 * <a href="Axes#wiki-xax_units">xax_units</a> - a prefix symbol to be shown alongside the x-axis' labels
-* <a href="Axes#wiki-yax_count">yax_count</a> - the number of y-axis ticks
-* <a href="Axes#wiki-yax_format">yax_format</a> - a function that formats the y-axis' labels
-* <a href="Axes#wiki-yax_tick_length">yax_tick_length</a> - the y-axis' tick length in pixels
 * <a href="Axes#wiki-y_axis">y_axis</a> - determines whether to display the y-axis
-* <a href="Axes#wiki-yax_units">yax_units</a> - a prefix symbol to be shown alongside the y-axis' labels
 * <a href="Axes#wiki-y_extended_ticks">y_extended_ticks</a> - determines whether to extend the y-axis ticks across the chart
 * <a href="Axes#wiki-y_label">y_label</a> - the label to show beside the y-axis
 * <a href="Axes#wiki-y_scale_type">y_scale_type</a> - the y-axis scale type
+* <a href="Axes#wiki-yax_count">yax_count</a> - the number of y-axis ticks
+* <a href="Axes#wiki-yax_format">yax_format</a> - a function that formats the y-axis' labels
+* <a href="Axes#wiki-yax_tick_length">yax_tick_length</a> - the y-axis' tick length in pixels
+* <a href="Axes#wiki-yax_units">yax_units</a> - a prefix symbol to be shown alongside the y-axis' labels
 
 ### [Graphic](https://github.com/mozilla/metrics-graphics/wiki/Graphic)
 * <a href="Graphic#wiki-aggregate_rollover">aggregate_rollover</a> - links the lines in a multi-line graphic
