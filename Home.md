@@ -78,3 +78,7 @@ The colors for the first five lines, areas and legends are defined in the styles
 ```
 
 If you're plotting more than five lines in the same chart and using _color_ to encode some dimension of the data, then you probably need to rethink the chart.
+
+__I get an error when I load MG alongside library x__
+
+If your project uses Bootstrap, make sure you load MetricsGraphics.js after it. If your project uses jQuery UI, load it after MetricsGraphics.js.
