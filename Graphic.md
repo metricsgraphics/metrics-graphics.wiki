@@ -99,7 +99,10 @@ Possible values: {**0.7**, [0, 1]}
 
 <a name="legend" href="Graphic#wiki-legend">#</a> **legend**
 
-An array of labels representing the legend to use for the passed-in data. The data is rendered from last to first, as will the legend.
+An array of labels to associate with the passed-in data. If ``legend_target`` is set, the specified element is populated with the legend. Otherwise, each line will show the label beside it. The latter feature is available from v2.4 onwards.
+
+![](http://metricsgraphicsjs.org/images/legend.png)
+
 
 <a name="legend_target" href="Graphic#wiki-legend_target">#</a> **legend_target**
 
