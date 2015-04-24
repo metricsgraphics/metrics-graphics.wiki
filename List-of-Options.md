@@ -82,7 +82,7 @@
 * <a href="Layout#wiki-top">top</a> - the size of the top margin
 * <a href="Layout#wiki-width">width</a> - the graphic's width
 
-### [Scatterplot](https://github.com/mozilla/metrics-graphics/wiki/Scatterplot)
+### [Scatterplot (experimental)](https://github.com/mozilla/metrics-graphics/wiki/Scatterplot)
 * <a href="Scatterplot#wiki-color_accessor">color_accessor</a> - the data element to use to map points to colors
 * <a href="Scatterplot#wiki-color_range">color_range</a> - the range used to color different groups of points
 * <a href="Scatterplot#wiki-color_type">color_type</a> - specifies whether the color scale is quantitative or qualitative
@@ -93,12 +93,12 @@
 * <a href="Scatterplot#wiki-ls">ls</a> - specifies whether to show a least-squares line of best-fit
 
 
-### [Histogram](https://github.com/mozilla/metrics-graphics/wiki/Histogram)
+### [Histogram (experimental)](https://github.com/mozilla/metrics-graphics/wiki/Histogram)
 * <a href="Histogram#wiki-bar_margin">bar_margin</a> - the margin between bars
 * <a href="Histogram#wiki-binned">binned</a> - specifies whether the histogram data is already binned
 * <a href="Histogram#wiki-bins">bins</a> - the number of bins to use
 
-### [Barplot (work-in-progress)](https://github.com/mozilla/metrics-graphics/wiki/Bar)
+### [Barplot (experimental)](https://github.com/mozilla/metrics-graphics/wiki/Bar)
 * <a href="Bar#wiki-bar_height">bar_height</a> - bar height in pixels
 * <a href="Bar#wiki-baseline_accessor">baseline_accessor</a> - the data element to map the baseline component to
 * <a href="Bar#wiki-binned">binned</a> - determines whether the data is already binned
@@ -108,4 +108,4 @@
 * <a href="Bar#wiki-predictor_accessor">predictor_accessor</a> - the data element to map the predictor component to
 * <a href="Bar#wiki-predictor_proportion">predictor_proportion</a>
 
-### [Data table (work-in-progress)](https://github.com/mozilla/metrics-graphics/wiki/Data-table)
+### [Data table (experimental)](https://github.com/mozilla/metrics-graphics/wiki/Data-table)
