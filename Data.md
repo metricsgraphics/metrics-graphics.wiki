@@ -40,14 +40,14 @@ The name of the element in the data object that is to be considered the y-access
 ```javascript
 [
     {
-        "date": new Date('2014-11-01'),
-        "downloads_windows": 12552216,
-        "downloads_mac": 2271801
+        "date":new Date('2014-11-01'),
+        "downloads_windows":12552216,
+        "downloads_mac":2271801
     },
     {
-        "date": new Date('2014-11-02'),
-        "downloads_windows": 13451892,
-        "downloads_mac": 2325732
+        "date":new Date('2014-11-02'),
+        "downloads_windows":13451892,
+        "downloads_mac":2325732
     }
 ]
 ```
@@ -68,21 +68,21 @@ Note that the other way to build a multi-line chart is to have a data object tha
 [
     [
         {
-            "date": "2014-01-01",
-            "value": 150000000
+            "date":new Date('2014-11-01'),
+            "value":150000000
         },
         {
-            "date": "2014-01-02",
-            "value": 168799730
+            "date":new Date('2014-11-02'),
+            "value":168799730
         }
     ],
     [
         {
-            "date": "2014-01-01",
+            "date":new Date('2014-11-01'),
             "value": 10000000
         },
         {
-            "date": "2014-01-02",
+            "date":new Date('2014-11-02'),
             "value": 18799730
         }
     ]
