@@ -33,7 +33,7 @@ There are additional examples of how to use MG.add_hook and MG.call_hook [here](
 
 
 Here are two addons that demonstrate how to use hooks to seamlessly incorporate new features into the library:
- * [mg-color-scale](https://github.com/dandehavilland/mg-color-scale) – “extrapolates a scale of line colors based on some predefined CSS rules”
+ * [mg-color-scale](https://github.com/dandehavilland/mg-color-scale) – “extrapolates a scale of line colors based on predefined CSS rules”
  * [mg-line-brushing](https://github.com/dandehavilland/mg-line-brushing) – “adds simple drag-to-zoom functionality to the line chart”
 
 You can see a demo of them [here](http://dandehavilland.github.io/mg-with-extensions) and the code behind the demo [here](https://github.com/dandehavilland/mg-with-extensions/blob/master/index.html).
