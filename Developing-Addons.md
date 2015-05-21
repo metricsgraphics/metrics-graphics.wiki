@@ -36,7 +36,7 @@ Here are two addons that demonstrate how to use hooks to seamlessly incorporate 
  * [mg-color-scale](https://github.com/dandehavilland/mg-color-scale) – “extrapolates a scale of line colors based on predefined CSS rules”
  * [mg-line-brushing](https://github.com/dandehavilland/mg-line-brushing) – “adds simple drag-to-zoom functionality to the line chart”
 
-You can see a demo of them [here](http://dandehavilland.github.io/mg-with-extensions) and the code behind the demo [here](https://github.com/dandehavilland/mg-with-extensions/blob/master/index.html).
+You can see a demo of them [here](http://dandehavilland.github.io/mg-with-extensions) and [here](http://metricsgraphicsjs.org/examples.htm#addons).
 
 
 
