@@ -106,6 +106,9 @@
 * <a href="Bar#wiki-outer_padding_percentage">outer_padding_percentage</a>
 * <a href="Bar#wiki-padding_percentage">padding_percentage</a>
 * <a href="Bar#wiki-predictor_accessor">predictor_accessor</a> - the data element to map the predictor component to
-* <a href="Bar#wiki-predictor_proportion">predictor_proportion</a>
+* <a href="Bar#wiki-truncate_x_labels">truncate_x_labels</a>
+* <a href="Bar#wiki-truncate_y_labels">truncate_y_labels</a>
+* <a href="Bar#wiki-x_label_rotation">x_label_rotation</a>
+* <a href="Bar#wiki-y_label_rotation">y_label_rotation</a>
 
 ### [Data table (experimental)](https://github.com/mozilla/metrics-graphics/wiki/Data-table)
