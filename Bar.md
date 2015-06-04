@@ -49,3 +49,34 @@ Possible values: {**null**, _string_}
 TBA
 
 Possible values: {**5**, _number_}
+
+
+
+
+<a name="truncate_x_labels" href="Bar#wiki-truncate_x_labels">#</a> **truncate_x_labels**
+
+TBA
+
+Possible values: {**true**, false}
+
+
+
+<a name="truncate_y_labels" href="Bar#wiki-truncate_y_labels">#</a> **truncate_y_labels**
+
+TBA
+
+Possible values: {**true**, false}
+
+
+<a name="x_label_rotation" href="Bar#wiki-x_label_rotation">#</a> **x_label_rotation**
+
+The number of degrees to rotate the x-axis' labels.
+
+Possible values: {**0**, _number_}
+
+
+<a name="y_label_rotation" href="Bar#wiki-y_label_rotation">#</a> **y_label_rotation**
+
+The number of degrees to rotate the y-axis' labels.
+
+Possible values: {**0**, _number_}
