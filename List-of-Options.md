@@ -100,6 +100,7 @@
 
 ### [Barplot (experimental)](https://github.com/mozilla/metrics-graphics/wiki/Bar)
 * <a href="Bar#wiki-bar_height">bar_height</a> - bar height in pixels
+* <a href="Bar#wiki-bar_orientation">bar_orientation</a> - determine whether to show a vertical or horizontal barplot
 * <a href="Bar#wiki-baseline_accessor">baseline_accessor</a> - the data element to map the baseline component to
 * <a href="Bar#wiki-binned">binned</a> - determines whether the data is already binned
 * <a href="Bar#wiki-dodge_accessor">dodge_accessor</a> - the data element to map the dodge component to
