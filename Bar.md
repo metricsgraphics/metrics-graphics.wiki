@@ -8,6 +8,13 @@ The height of the bar in pixels.
 
 Possible values: {**20**, _number_}
 
+
+<a name="bar_orientation" href="Bar#wiki-bar_orientation">#</a> **bar_orientation**
+
+Determines whether to show a horizontal or vertical barplot.
+
+Possible values: {**horizontal**, vertical}
+
 <a name="baseline_accessor" href="Bar#wiki-baseline_accessor">#</a> **baseline_accessor**
 
 The data element to map the baseline component to.
