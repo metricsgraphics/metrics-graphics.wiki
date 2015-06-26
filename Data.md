@@ -13,14 +13,14 @@ The data as an array of objects, for instance
 
 <a name="missing_is_zero" href="Data#wiki-missing_is_zero">#</a> **missing_is_zero**
 
-If true and if the data object is a time series where the unit is no smaller than _days_, missing data points will be treated as zeros.
+If true and if the data object is a time series where the unit is no smaller than _days_, missing data points will be treated as zeros.  If any of the data sets in a multi line graph have length of 0, an uncaught type error will be thrown.
 
 Possible values: {**false**, true}
 
 
 <a name="missing_is_hidden" href="Data#wiki-missing_is_hidden">#</a> **missing_is_hidden**
 
-If true and if the data object is a time series where the unit is no smaller than _days_, missing data points will shown as broken line segments.
+If true and if the data object is a time series where the unit is no smaller than _days_, missing data points will shown as broken line segments.  If any of the data sets in a multi line graph have length of 0, an uncaught type error will be thrown.
 
 Possible values: {**false**, true}
 
