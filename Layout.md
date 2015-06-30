@@ -41,7 +41,7 @@ Possible values: {**10**, _number_}
 
 The height threshold in pixels for when the axis labels for a chart ought to be reduced in size.
 
-Possible values: {**120**, number}
+Possible values: {**120**, _number_}
 
 
 <a name="small_width_threshold" href="Layout#wiki-small_width_threshold">#</a> **small_width_threshold**
