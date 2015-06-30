@@ -106,4 +106,4 @@ MG.data_graphic({
 });
 ```
 
-Possible values: {**value**, _string_, [_string_]}
+Possible values: {**'value'**, _string_, [_string_]}
