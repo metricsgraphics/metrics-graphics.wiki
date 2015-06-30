@@ -25,6 +25,13 @@ If true and if the data object is a time series where the unit is no smaller tha
 Possible values: {**false**, true}
 
 
+<a name="missing_is_hidden"_accessor href="Data#wiki-missing_is_hidden_accessor">#</a> **missing_is_hidden_accessor**
+
+The name of the element in the data object that determines whether **missing_is_hidden** triggers. Requires **missing_is_hidden=true** to function.
+
+
+Possible values: {**missing**, _string_}
+
 <a name="x_accessor" href="Data#wiki-x_accessor">#</a> **x_accessor**
 
 The name of the element in the data object that is to be considered the x-accessor.
