@@ -39,7 +39,7 @@ MG.data_graphic({
 
 Specifies the graphic type. When a graphic is of type _missing-data_ it display a message indicating that its data is currently unavailable. If you would like the graphic to show a placeholder background image as well, you may wish to use [the one in the examples](https://github.com/mozilla/metrics-graphics/tree/master/examples/images). We will be replacing the image with a SVG placeholder soon that will be part of the library (see [issue #284](https://github.com/mozilla/metrics-graphics/issues/284)).
 
-Possible values: {**line**, histogram, point, missing-data}
+Possible values: {**'line'**, 'histogram', 'point', 'missing-data'}
 
 
 <a name="custom_line_color_map" href="Graphic#wiki-custom_line_color_map">#</a> **custom_line_color_map**
@@ -65,7 +65,7 @@ Possible values: {_string_}
 
 Sets the format of the data object, which is to say, counts or percentages.
 
-Possible values: {**count**, percentage}
+Possible values: {**'count'**, 'percentage'}
 
 
 <a name="full_height" href="Graphic#wiki-full_height">#</a> **full_height**
@@ -86,7 +86,7 @@ Possible values: {**false**, true}
 
 The interpolation function to use when rendering lines. See <a href="https://github.com/mbostock/d3/wiki/SVG-Shapes#line_interpolate">here</a>.
 
-Possible values: {**cardinal**, linear, linear-closed, step, step-before, step-after, basis, basis-open, basis-closed, bundle, cardinal-open, cardinal-closed, monotone}
+Possible values: {**'cardinal'**, 'linear', 'linear-closed', 'step', 'step-before', 'step-after', 'basis', 'basis-open', 'basis-closed', 'bundle', 'cardinal-open', 'cardinal-closed', 'monotone'}
 
 
 <a name="interpolate_tension" href="Graphic#wiki-interpolate_tension">#</a> **interpolate_tension**
@@ -126,7 +126,7 @@ Possible values: {**false**, true}
 
 When the _linked_ option is set to true, the rollovers in a time-series graphics are set to ``roll_%Y-%m-%d`` by default. This option allows one to override the format so that graphics that have finer granularity, e.g. minutes, can also be linked.
 
-Possible values: {**%Y-%m-%d**, _string_}
+Possible values: {**'%Y-%m-%d'**, _string_}
 
 <a name="list" href="Graphic#wiki-list">#</a> **list**
 
@@ -237,7 +237,7 @@ Possible values: {**true**, false}
 
 The ID or class name of the DOM element in which the graphic will be added, for instance _#the-chart_.
 
-Possible values: {**#viz**, _string_}
+Possible values: {**'#viz'**, _string_}
 
 
 <a name="transition_on_update" href="Graphic#wiki-transition_on_update">#</a> **transition_on_update**
