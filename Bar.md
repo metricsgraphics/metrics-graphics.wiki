@@ -13,7 +13,7 @@ Possible values: {**20**, _number_}
 
 Determines whether to show a horizontal or vertical barplot.
 
-Possible values: {**horizontal**, vertical}
+Possible values: {**'horizontal'**, 'vertical'}
 
 <a name="baseline_accessor" href="Bar#wiki-baseline_accessor">#</a> **baseline_accessor**
 
