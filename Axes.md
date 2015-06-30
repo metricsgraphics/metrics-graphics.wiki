@@ -168,7 +168,7 @@ Possible values: {**null**, _string_}
 
 The y-axis scale type.
 
-Possible values: {**linear**, log}
+Possible values: {**'linear'**, 'log'}
 
 
 
