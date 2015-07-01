@@ -27,10 +27,12 @@ Possible values: {**false**, true}
 
 <a name="missing_is_hidden_accessor" href="Data#wiki-missing_is_hidden_accessor">#</a> **missing_is_hidden_accessor**
 
-The name of the element in the data object that determines whether [missing_is_hidden](Data#wiki-missing_is_hidden) triggers. Requires [missing_is_hidden](Data#wiki-missing_is_hidden) to be set to true.
+When [missing_is_hidden](https://github.com/mozilla/metrics-graphics/wiki/Data#missing_is_hidden) is enabled and [missing_is_hidden_accessor](https://github.com/mozilla/metrics-graphics/wiki/Data#missing_is_hidden_accessor) is set, not only will ranges for which there is no data be hidden, but also data points that have been identified in the data source as missing, which is to say those that have a _missing_is_hidden_accessor_ attribute that's set to true.
+
+If [missing_is_hidden_accessor](https://github.com/mozilla/metrics-graphics/wiki/Data#missing_is_hidden_accessor) is not set, then [missing_is_hidden](https://github.com/mozilla/metrics-graphics/wiki/Data#missing_is_hidden) works as before.
 
 
-Possible values: {**'missing'**, _string_}
+Possible values: {**null**, _string_}
 
 <a name="x_accessor" href="Data#wiki-x_accessor">#</a> **x_accessor**
 
