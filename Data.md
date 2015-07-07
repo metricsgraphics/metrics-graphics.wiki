@@ -20,7 +20,7 @@ Possible values: {**false**, true}
 
 <a name="missing_is_hidden" href="Data#wiki-missing_is_hidden">#</a> **missing_is_hidden**
 
-If true and if the data object is a time series where the unit is no smaller than _days_, missing data points will shown as broken line segments.  If any of the data sets in a multi line graph have length of 0, an uncaught type error will be thrown.
+If true and if the data object is a time series where the unit is no smaller than _days_, missing data points will shown as broken line segments.  If any of the data sets in a multi-line graph have length of 0, an uncaught type error will be thrown. Furthermore, data points whose y-accessor values are null will also be considered missing.
 
 Possible values: {**false**, true}
 
