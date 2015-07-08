@@ -75,14 +75,14 @@ TBA
 Possible values: {**true**, false}
 
 
-<a name="x_label_rotation" href="Bar#wiki-x_label_rotation">#</a> **x_label_rotation**
+<a name="rotate_x_labels" href="Bar#wiki-rotate_x_labels">#</a> **rotate_x_labels**
 
 The number of degrees to rotate the x-axis' labels.
 
 Possible values: {**0**, _number_}
 
 
-<a name="y_label_rotation" href="Bar#wiki-y_label_rotation">#</a> **y_label_rotation**
+<a name="rotate_y_labels" href="Bar#wiki-rotate_y_labels">#</a> **rotate_y_labels**
 
 The number of degrees to rotate the y-axis' labels.
 
