@@ -39,6 +39,13 @@ The name of the element in the data object that is to be considered the x-access
 Possible values: {**'date'**, _string_}
 
 
+<a name="x_sort" href="Data#wiki-x_sort">#</a> **x_sort**
+
+Determines whether to sort the x-axis' values.
+
+Possible values: {**true**, false}
+
+
 
 <a name="y_accessor" href="Data#wiki-y_accessor">#</a> **y_accessor**
 
