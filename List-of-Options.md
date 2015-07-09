@@ -69,6 +69,7 @@
 * <a href="Data#wiki-missing_is_zero">missing_is_zero</a> - assume missing observations are zero
 * <a href="Data#wiki-missing_is_hidden">missing_is_hidden</a> - show missing observations as missing line segments
 * <a href="Data#wiki-missing_is_hidden_accessor">missing_is_hidden_accessor</a> - the accessor for identifying observations as missing
+* <a href="Data#wiki-x_sort">x_sort</a> - determines whether to sort the x-axis' values
 * <a href="Data#wiki-x_accessor">x_accessor</a> - the data element that's the x-accessor
 * <a href="Data#wiki-y_accessor">y_accessor</a> - the data element that's the y-accessor
 
@@ -101,7 +102,7 @@
 
 ### [Barplot (experimental)](https://github.com/mozilla/metrics-graphics/wiki/Bar)
 * <a href="Bar#wiki-bar_height">bar_height</a> - bar height in pixels
-* <a href="Bar#wiki-bar_orientation">bar_orientation</a> - determine whether to show a vertical or horizontal barplot
+* <a href="Bar#wiki-bar_orientation">bar_orientation</a> - determines whether to show a vertical or horizontal barplot
 * <a href="Bar#wiki-baseline_accessor">baseline_accessor</a> - the data element to map the baseline component to
 * <a href="Bar#wiki-binned">binned</a> - determines whether the data is already binned
 * <a href="Bar#wiki-dodge_accessor">dodge_accessor</a> - the data element to map the dodge component to
