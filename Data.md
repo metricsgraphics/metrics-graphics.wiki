@@ -32,6 +32,15 @@ When [missing_is_hidden](https://github.com/mozilla/metrics-graphics/wiki/Data#m
 
 Possible values: {**null**, _string_}
 
+
+
+<a name="utc_time" href="Data#wiki-utc_time">#</a> **utc_time**
+
+Determines whether to use a local time formatter ([d3.time.format](https://github.com/mbostock/d3/wiki/Time-Formatting#format)) or a UTC time formatter ([d3.time.format.utc](https://github.com/mbostock/d3/wiki/Time-Formatting#format_utc)) when the data is a time-series.
+
+Possible values: {**false**, true}
+
+
 <a name="x_accessor" href="Data#wiki-x_accessor">#</a> **x_accessor**
 
 The name of the element in the data object that is to be considered the x-accessor.
