@@ -69,6 +69,7 @@
 * <a href="Data#wiki-missing_is_zero">missing_is_zero</a> - assume missing observations are zero
 * <a href="Data#wiki-missing_is_hidden">missing_is_hidden</a> - show missing observations as missing line segments
 * <a href="Data#wiki-missing_is_hidden_accessor">missing_is_hidden_accessor</a> - the accessor for identifying observations as missing
+* <a href="Data#wiki-utc_time">utc_time</a> - determines whether to use a UTC or local time scale
 * <a href="Data#wiki-x_accessor">x_accessor</a> - the data element that's the x-accessor
 * <a href="Data#wiki-x_sort">x_sort</a> - determines whether to sort the x-axis' values
 * <a href="Data#wiki-y_accessor">y_accessor</a> - the data element that's the y-accessor
