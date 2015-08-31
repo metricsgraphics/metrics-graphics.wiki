@@ -112,7 +112,7 @@
 * <a href="Bar#wiki-predictor_accessor">predictor_accessor</a> - the data element to map the predictor component to
 * <a href="Bar#wiki-truncate_x_labels">truncate_x_labels</a>
 * <a href="Bar#wiki-truncate_y_labels">truncate_y_labels</a>
-* <a href="Bar#wiki-rotate_x_labels">x_label_rotation</a> - The number of degrees to rotate the x-axis' labels.
-* <a href="Bar#wiki-rotate_y_labels">y_label_rotation</a> - The number of degrees to rotate the y-axis' labels.
+* <a href="Bar#wiki-rotate_x_labels">rotate_x_labels</a> - The number of degrees to rotate the x-axis' labels.
+* <a href="Bar#wiki-rotate_y_labels">rotate_y_labels</a> - The number of degrees to rotate the y-axis' labels.
 
 ### [Data table (experimental)](https://github.com/mozilla/metrics-graphics/wiki/Data-table)
