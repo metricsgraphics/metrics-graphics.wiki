@@ -18,6 +18,6 @@ Possible values: {**false**, true}
 
 <a name="bins" href="Histogram#wiki-bins">#</a> **bins**
 
-The number of bins to use.
+The number of bins to use. This is passed through to the underlying graph's [histogram.bins](https://github.com/mbostock/d3/wiki/Histogram-Layout#bins) property.
 
-Possible values: {**null**, _number_}
+Possible values: {**null**, _number_ | _thresholds_ | _threshold_function_}
