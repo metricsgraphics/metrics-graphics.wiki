@@ -2,6 +2,15 @@
 
 ## Axes Options
 
+<a name="axes_not_compact" href="Axes#wiki-axes_not_compact">#</a> **axes_not_compact**
+
+Determines whether to show compact or non-compact axes. Non-compact axes cover the length of the plot area (left) whereas compact axes cover the length of the auto-generated ticks (right). The option is available as of v2.7.
+
+![axes_not_compact](http://metricsgraphicsjs.org/images/axes_not_compact.jpg)
+
+Possible values: {**true**, false}
+
+
 <a name="inflator" href="Axes#wiki-inflator">#</a> **inflator**
 
 A multiplier for inflating max_x and max_y.
@@ -54,7 +63,7 @@ Possible values: {**false**, true}
 
 <a name="show_years" href="Axes#wiki-show_years">#</a> **show_years**
 
-Deprecatad as of v2.1. Please refer to <a href="Graphic#wiki-show_secondary_x_label">show_secondary_x_label</a>.
+Deprecatad as of v2.1. Please refer to <a href="Axes#wiki-show_secondary_x_label">show_secondary_x_label</a>.
 
 Determines whether to show the year on the x-axis below the first month of the year's label.
 
@@ -119,6 +128,8 @@ For the full list of directives for formatting time, refer to [this list](https:
 
 
 <a name="xax_start_at_min" href="Axes#wiki-xax_start_at_min">#</a> **xax_start_at_min**
+
+Deprecatad as of v2.7. Please refer to <a href="Axes#wiki-axes_not_compact">axes_not_compact</a>.
 
 Determines whether to start the x-axis from the left-most edge rather than using the auto-generated set of ticks, which evenly cover the data's domain. Available as of v2.3.
 
