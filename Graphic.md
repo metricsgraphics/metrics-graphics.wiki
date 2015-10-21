@@ -154,7 +154,7 @@ MG.data_graphic({
 
 <a name="max_data_size" href="Graphic#wiki-max_data_size">#</a> **max_data_size**
 
-Explicitly specify the maximum number of possible line series in the graphic, for use with [custom_line_color_map](Graphic#wiki-custom_line_color_map). Say you're plotting two lines, and you set your custom color map to [1,4]. Make sure you then as follows:
+Explicitly specify the maximum number of possible line series in the graphic, for use with [custom_line_color_map](Graphic#wiki-custom_line_color_map). Say you're plotting two lines, and you set your custom color map to [1,4]. Make sure you specify that as follows:
 
 ```javascript
 MG.data_graphic({
