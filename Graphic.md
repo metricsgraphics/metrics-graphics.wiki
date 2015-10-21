@@ -46,6 +46,8 @@ Possible values: {**'line'**, 'histogram', 'point', 'missing-data'}
 
 Allows an arbitrary mapping of lines to colors, which can be useful when updating a particular graphic's container with new data, where the new data removes one or more line series and you need to maintain the existing mapping of lines to colors. For instance, setting this option to [2,3] will map line 1 to color 2 and line 2 to color 3, rather than applying the default behavior, which is to map line 1 to color 1 and line 2 to color 2.
 
+To avoid zombie lines, make sure you also set [max_data_size](Graphic#wiki-max_data_size) to the number of possible lines.
+
 
 <a name="decimals" href="Graphic#wiki-decimals">#</a> **decimals**
 
@@ -152,7 +154,9 @@ MG.data_graphic({
 
 <a name="max_data_size" href="Graphic#wiki-max_data_size">#</a> **max_data_size**
 
-Explicitly specify the max number of line series in the graphic, for use with [custom_line_color_map](Graphic#wiki-custom_line_color_map).
+Explicitly specify the maximum number of possible line series in the graphic, for use with [custom_line_color_map](Graphic#wiki-custom_line_color_map). Say you're plotting two lines, and you set custom_line_color_map as follows: ``custom_line_color_map: [1,4]``
+
+Set max_data_size to 4: ``max_data_size: 4``
 
 Possible values: {**null**, _number_}
 
