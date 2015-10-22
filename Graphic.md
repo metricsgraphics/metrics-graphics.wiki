@@ -146,10 +146,24 @@ var release_markers = [
     {'date': new Date('2014-02-01'), 'label': '1st Milestone'},
     {'date': new Date('2014-03-15'), 'label': '2nd Milestone'}
 ];
+
 MG.data_graphic({
     ...
     markers: release_markers
 })
+```
+
+As of v2.7, markers take an optional click property, for instance:
+
+```javascript
+var clickity = function() {
+    window.open('https://www.youtube.com/watch?v=dQw4w9WgXcQ', '_blank');
+};
+
+var markers = [
+    {'date': new Date('2014-02-01'), 'label': 'Expedition begins'},
+    {'date': new Date('2014-03-15'), 'label': 'Loch Ness Monster spotted!', 'click': clickity}
+];
 ```
 
 <a name="max_data_size" href="Graphic#wiki-max_data_size">#</a> **max_data_size**
