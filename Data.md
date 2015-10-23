@@ -36,7 +36,7 @@ Possible values: {**null**, _string_}
 
 <a name="utc_time" href="Data#wiki-utc_time">#</a> **utc_time**
 
-Determines whether to use a local time formatter ([d3.time.format](https://github.com/mbostock/d3/wiki/Time-Formatting#format)) or a UTC time formatter ([d3.time.format.utc](https://github.com/mbostock/d3/wiki/Time-Formatting#format_utc)) when the data is a time-series.
+Determines whether to use a local time formatter ([d3.time.format](https://github.com/mbostock/d3/wiki/Time-Formatting#format)) or a UTC time formatter ([d3.time.format.utc](https://github.com/mbostock/d3/wiki/Time-Formatting#format_utc)) when the data is a time-series. The option is available as of v2.7.
 
 Possible values: {**false**, true}
 
