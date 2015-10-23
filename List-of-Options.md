@@ -2,6 +2,7 @@
 
 ### [Axes](https://github.com/mozilla/metrics-graphics/wiki/Axes)
 * <a href="Axes#wiki-axes_not_compact">axes_not_compact</a> - determines whether to draw compact or non-compact axes
+* <a href="Axes#wiki-european_clock">european_clock</a> - determines whether to show labels using a 24-hour clock
 * <a href="Axes#wiki-inflator">inflator</a> - a multiplier for inflating max_x and max_y
 * <a href="Axes#wiki-max_x">max_x</a> - the maximum x-value
 * <a href="Axes#wiki-max_y">max_y</a> - the maximum y-value
