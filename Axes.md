@@ -11,6 +11,14 @@ Determines whether to show compact or non-compact axes. Non-compact axes cover t
 Possible values: {**true**, false}
 
 
+<a name="european_clock" href="Axes#wiki-european_clock">#</a> **european_clock**
+
+Determines whether to show labels using a 24-hour clock, rather than AM/PM.
+
+
+Possible values: {**false**, true}
+
+
 <a name="inflator" href="Axes#wiki-inflator">#</a> **inflator**
 
 A multiplier for inflating max_x and max_y.
