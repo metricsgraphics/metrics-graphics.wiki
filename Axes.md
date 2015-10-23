@@ -4,7 +4,7 @@
 
 <a name="axes_not_compact" href="Axes#wiki-axes_not_compact">#</a> **axes_not_compact**
 
-Determines whether to show compact or non-compact axes. Non-compact axes cover the length of the plot area (left) whereas compact axes cover the length of the auto-generated ticks (right). The option is available as of v2.7.
+Determines whether to show compact or non-compact axes. Non-compact axes cover the length of the plot area (left) whereas compact axes cover the length of the auto-generated ticks (right). This option is available as of v2.7.
 
 ![axes_not_compact](http://metricsgraphicsjs.org/images/axes_not_compact.jpg)
 
@@ -13,7 +13,7 @@ Possible values: {**true**, false}
 
 <a name="european_clock" href="Axes#wiki-european_clock">#</a> **european_clock**
 
-Determines whether to show labels using a 24-hour clock, rather than AM/PM.
+Determines whether to show labels using a 24-hour clock, rather than AM/PM. This option is available as of v2.7.
 
 
 Possible values: {**false**, true}
