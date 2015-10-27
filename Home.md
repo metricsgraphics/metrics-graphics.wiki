@@ -95,5 +95,6 @@ Feel free to add your addons and websites to this list.
 * [Rails wrapper gem](https://github.com/dgilperez/metrics-graphics-rails)
 * [R package (htmlwidget)](https://github.com/hrbrmstr/metricsgraphics)
 * [Python library - using Pyxley](http://multithreaded.stitchfix.com/blog/2015/07/16/pyxley)
+* [Angular directive](https://github.com/elmarquez/angular-metrics-graphics)
 * [Firefox Code Quality](https://metrics.mozilla.com/code-quality)
 * [Firefox Quality Indices](https://metrics.mozilla.com/quality-indices)
