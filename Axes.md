@@ -13,7 +13,7 @@ Possible values: {**true**, false}
 
 <a name="european_clock" href="Axes#wiki-european_clock">#</a> **european_clock**
 
-Determines whether to show labels using a 24-hour clock, rather than AM/PM. This option is available as of v2.7.
+Determines whether to show axis labels using a 24-hour clock, rather than AM/PM. This option is available as of v2.7.
 
 
 Possible values: {**false**, true}
