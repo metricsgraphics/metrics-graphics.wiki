@@ -86,7 +86,7 @@ Possible values: {**false**, true}
 
 <a name="interpolate" href="Graphic#wiki-interpolate">#</a> **interpolate**
 
-The interpolation function to use when rendering lines. See <a href="https://github.com/mbostock/d3/wiki/SVG-Shapes#line_interpolate">here</a>.
+The interpolation function to use when rendering lines. See <a href="https://github.com/mbostock/d3/wiki/SVG-Shapes#line_interpolate">here</a>. When `missing_is_hidden` is set to `true`, the `interpolate` value is ignored.
 
 Possible values: {**'cardinal'**, 'linear', 'linear-closed', 'step', 'step-before', 'step-after', 'basis', 'basis-open', 'basis-closed', 'bundle', 'cardinal-open', 'cardinal-closed', 'monotone'}
 
