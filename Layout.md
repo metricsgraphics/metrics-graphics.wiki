@@ -55,7 +55,7 @@ Possible values: {**160**, _number_}
 
 The size of the top margin in pixels.
 
-Possible values: {**40**, _number_}
+Possible values: {**65**, _number_}
 
 
 <a name="width" href="Layout#wiki-width">#</a> **width**
