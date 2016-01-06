@@ -18,7 +18,7 @@ Possible values: {**false**, true}
 
 <a name="area" href="Graphic#wiki-top">#</a> **area**
 
-Determines whether to fill the area below the line.
+Determines whether to fill the area below the line. _Note: does not work on multi-line charts._
 
 Possible values: {**true**, false}
 
