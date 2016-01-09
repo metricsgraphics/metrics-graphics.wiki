@@ -63,7 +63,9 @@
 * <a href="Graphic#wiki-show_tooltips">show_tooltips</a> - determines whether to display descriptions in tooltips
 * <a href="Graphic#wiki-target">target</a> - the DOM element to insert the graphic in
 * <a href="Graphic#wiki-transition_on_update">transition_on_update</a> - gracefully transitions the lines on data change
+* <a href="Graphic#wiki-x_rollover_format">x_rollover_format</a> - a function or string that formats the y accessor's rollover text
 * <a href="Graphic#wiki-x_rug">x_rug</a> - show a rug plot along the x-axis
+* <a href="Graphic#wiki-y_rollover_format">y_rollover_format</a> - a function or string that formats the y accessor's rollover text
 * <a href="Graphic#wiki-y_rug">y_rug</a> - show a rug plot along the y-axis
 
 ### [Data](https://github.com/mozilla/metrics-graphics/wiki/Data)
