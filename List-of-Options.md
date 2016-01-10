@@ -14,7 +14,7 @@
 * <a href="Axes#wiki-show_year_markers">show_year_markers</a> - determines whether to show year markers along the x-axis
 * <a href="Axes#wiki-show_years">show_years (deprecated)</a> - determines whether to show years along the x-axis
 * <a href="Axes#wiki-show_secondary_x_label">show_secondary_x_label</a> - determines whether to show years along the x-axis
-* <a href="Axes#wiki-small_text">small_text</a> - coerces small text regardless of graphic size
+* <a href="Axes#wiki-small_text">small_text (deprecated)</a> - coerces small text regardless of graphic size
 * <a href="Axes#wiki-xax_count">xax_count</a> - the number of x-axis ticks
 * <a href="Axes#wiki-xax_format">xax_format</a> - a function that formats the x-axis' labels
 * <a href="Axes#wiki-x_axis">x_axis</a> - determines whether to display the x-axis
