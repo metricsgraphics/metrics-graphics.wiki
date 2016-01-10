@@ -87,7 +87,7 @@ Possible values: {**true**, false}
 
 <a name="small_text" href="Axes#wiki-small_text">#</a> **small_text**
 
-Coerces small text regardless of graphic size.
+Deprecatad as of v2.8. Coerces small text regardless of graphic size.
 
 Possible values: {**false**, true}
 
