@@ -285,7 +285,7 @@ Possible values: {**false**, true}
 
 <a name="y_rollover_format" href="Graphic#wiki-y_rollover_format">#</a> **y_rollover_format**
 
-A string or function that formats the x accessor's rollover text. Strings are formatted according to D3's number or time format, depending on the object's type. See [these examples](http://metricsgraphicsjs.org/examples.htm#rollovers).
+A string or function that formats the y accessor's rollover text. Strings are formatted according to D3's number or time format, depending on the object's type. See [these examples](http://metricsgraphicsjs.org/examples.htm#rollovers).
 
 
 
