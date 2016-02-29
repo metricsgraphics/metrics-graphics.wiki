@@ -162,7 +162,7 @@ Possible values: {**null**, _string_}
 
 <a name="x_scale_type" href="Axes#wiki-x_scale_type">#</a> **x_scale_type**
 
-The x-axis scale type.
+The x-axis scale type. This option is available as of v2.9.
 
 Possible values: {**'linear'**, 'log'}
 
