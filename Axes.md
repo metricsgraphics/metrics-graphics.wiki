@@ -160,6 +160,14 @@ Possible values: {**null**, _string_}
 
 
 
+<a name="x_scale_type" href="Axes#wiki-x_scale_type">#</a> **x_scale_type**
+
+The x-axis scale type.
+
+Possible values: {**'linear'**, 'log'}
+
+
+
 <a name="y_axis" href="Axes#wiki-y_axis">#</a> **y_axis**
 
 Determines whether to display the y-axis.
