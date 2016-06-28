@@ -16,6 +16,13 @@ The size of the bottom margin in pixels.
 Possible values: {**30**, _number_}
 
 
+<a name="center_title_full_width" href="Layout#wiki-center_title_full_width">#</a> **center_title_full_width**
+
+Determines whether to include the margins when centering the chart title.
+
+Possible values: {**false**, true}
+
+
 <a name="height" href="Layout#wiki-height">#</a> **height**
 
 The height of the entire graphic in pixels.
