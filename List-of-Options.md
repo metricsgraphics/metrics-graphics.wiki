@@ -82,6 +82,7 @@
 ### [Layout](https://github.com/mozilla/metrics-graphics/wiki/Layout)
 * <a href="Layout#wiki-buffer">buffer</a> - the padding around the graphic
 * <a href="Layout#wiki-bottom">bottom</a> - the size of the bottom margin
+* <a href="Layout#wiki-center_title_full_width">center_title_full_width</a> - center title over entire graph
 * <a href="Layout#wiki-height">height</a> - the graphic's height
 * <a href="Layout#wiki-left">left</a> - the size of the left margin
 * <a href="Layout#wiki-right">right</a> - the size of the right margin
