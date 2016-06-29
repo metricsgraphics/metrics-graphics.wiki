@@ -18,7 +18,7 @@ Possible values: {**30**, _number_}
 
 <a name="center_title_full_width" href="Layout#wiki-center_title_full_width">#</a> **center_title_full_width**
 
-Determines whether to include the margins when centering the chart title.
+Determines whether to include the margins when centering the chart title. This option is available as of v2.10 (forthcoming).
 
 Possible values: {**false**, true}
 
