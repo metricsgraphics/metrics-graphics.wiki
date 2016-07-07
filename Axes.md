@@ -230,7 +230,7 @@ Possible values: {**null**, _string_}
 
 
 
-<a name="yax_units_append" href="Axes#wiki-yax_unitsappend">#</a> **yax_unitsappend**
+<a name="yax_units_append" href="Axes#wiki-yax_units_append">#</a> **yax_units_append**
 
 Determines whether to append rather than prepend units. This option is available as of v2.10.
 
