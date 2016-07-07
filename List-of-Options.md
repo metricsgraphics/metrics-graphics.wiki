@@ -32,6 +32,7 @@
 * <a href="Axes#wiki-yax_format">yax_format</a> - a function that formats the y-axis' labels
 * <a href="Axes#wiki-yax_tick_length">yax_tick_length</a> - the y-axis' tick length in pixels
 * <a href="Axes#wiki-yax_units">yax_units</a> - a prefix symbol to be shown alongside the y-axis' labels
+* <a href="Axes#wiki-yax_units_append">yax_units_append</a> - determines whether to append rather than prepend units
 
 ### [Graphic](https://github.com/mozilla/metrics-graphics/wiki/Graphic)
 * <a href="Graphic#wiki-aggregate_rollover">aggregate_rollover</a> - links the lines in a multi-line graphic
