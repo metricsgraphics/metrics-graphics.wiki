@@ -227,3 +227,11 @@ Possible values: {**5**, _number_}
 A prefix symbol to be shown alongside the y axis' labels. Useful for currencies, for instance.
 
 Possible values: {**null**, _string_}
+
+
+
+<a name="yax_units_append" href="Axes#wiki-yax_unitsappend">#</a> **yax_unitsappend**
+
+Determines whether to append rather than prepend units. This option is available as of v2.10.
+
+Possible values: {**false**, true}
