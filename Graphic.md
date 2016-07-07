@@ -88,12 +88,20 @@ Possible values: {**false**, true}
 
 The interpolation function to use when rendering lines. See <a href="https://github.com/mbostock/d3/wiki/SVG-Shapes#line_interpolate">here</a>. When `missing_is_hidden` is set to `true`, the `interpolate` value is ignored.
 
-Possible values: {**'cardinal'**, 'linear', 'linear-closed', 'step', 'step-before', 'step-after', 'basis', 'basis-open', 'basis-closed', 'bundle', 'cardinal-open', 'cardinal-closed', 'monotone'}
+Possible values (v2.9 and earlier): {**'cardinal'**, 'linear', 'linear-closed', 'step', 'step-before', 'step-after', 'basis', 'basis-open', 'basis-closed', 'bundle', 'cardinal-open', 'cardinal-closed', 'monotone'}
+
+Possible values (v2.10 and later): {**d3.curveCatmullRom.alpha(0)**, d3.curveLinearClosed, d3.curveStep, d3.curveStepBefore, d3.curveStepAfter, d3.curveBasis, d3.curveBasisOpen, d3.curveBasisClosed, d3.curveBundle, d3.curveCardinal, d3.curveCardinalOpen, d3.curveCardinalClosed, d3.curveMonotoneX, d3.curveCatmullRomClosed, d3.curveCatmullRomOpen}
+
+As of v2.10, which depends on D3 v4, this option takes a function rather than a string. [See this](https://github.com/d3/d3/blob/master/CHANGES.md#shapes-d3-shape).
 
 
 <a name="interpolate_tension" href="Graphic#wiki-interpolate_tension">#</a> **interpolate_tension**
 
-Modifying the interpolator's tension allows you to fix lines that exhibit artifacts due to your data being irregular. See <a href="https://github.com/mbostock/d3/wiki/SVG-Shapes#line_tension">the D3 documentation</a> for more. The default tension is 0.7. This option is available in v2.3+.
+Modifying the interpolator's tension allows you to fix lines that exhibit artifacts due to your data being irregular. See <a href="https://github.com/mbostock/d3/wiki/SVG-Shapes#line_tension">the D3 documentation</a> for more. The default tension is 0.7.
+
+This option is available in v2.3+.
+
+This option has been deprecated as of v2.10. You should now pass this value as an argument to <a href="Graphic#wiki-interpolate">interpolate</a> as [described here](https://github.com/d3/d3/blob/master/CHANGES.md#shapes-d3-shape).
 
 Possible values: {**0.7**, [0, 1]}
 
