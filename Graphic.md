@@ -39,7 +39,7 @@ MG.data_graphic({
 
 Specifies the graphic type. When a graphic is of type _missing-data_ it display a message indicating that its data is currently unavailable. If you would like the graphic to show a placeholder background image as well, you may wish to use [the one in the examples](https://github.com/mozilla/metrics-graphics/tree/master/examples/images). We will be replacing the image with a SVG placeholder soon that will be part of the library (see [issue #284](https://github.com/mozilla/metrics-graphics/issues/284)).
 
-Possible values: {**'line'**, 'histogram', 'point', 'missing-data'}
+Possible values: {**'line'**, 'histogram', 'point', 'bar', 'missing-data'}
 
 
 <a name="custom_line_color_map" href="Graphic#wiki-custom_line_color_map">#</a> **custom_line_color_map**
