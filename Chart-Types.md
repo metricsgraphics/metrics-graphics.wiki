@@ -2,11 +2,19 @@ We support five chart types.
 
 **1. Line charts**
 
+``chart_type: 'line'``
+
 **2. Histograms**
+
+``chart_type: 'histogram'``
 
 **3. Scatter plots**
 
+``chart_type: 'point'``
+
 **4. Bar charts**
+
+``chart_type: 'bar'``
 
 **5. Data tables**
 
