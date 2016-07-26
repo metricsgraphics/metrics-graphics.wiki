@@ -92,7 +92,7 @@ Possible values (v2.9 and earlier): {**'cardinal'**, 'linear', 'linear-closed', 
 
 Possible values (v2.10 and later): {**d3.curveCatmullRom.alpha(0)**, d3.curveLinearClosed, d3.curveStep, d3.curveStepBefore, d3.curveStepAfter, d3.curveBasis, d3.curveBasisOpen, d3.curveBasisClosed, d3.curveBundle, d3.curveCardinal, d3.curveCardinalOpen, d3.curveCardinalClosed, d3.curveMonotoneX, d3.curveCatmullRomClosed, d3.curveCatmullRomOpen}
 
-As of v2.10, which depends on D3 v4, this option takes a function rather than a string. [See this](https://github.com/d3/d3/blob/master/CHANGES.md#shapes-d3-shape).
+As of v2.10, which depends on D3 4.x, this option takes a function rather than a string. [See this](https://github.com/d3/d3/blob/master/CHANGES.md#shapes-d3-shape).
 
 
 <a name="interpolate_tension" href="Graphic#wiki-interpolate_tension">#</a> **interpolate_tension**
