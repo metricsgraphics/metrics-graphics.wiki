@@ -47,13 +47,13 @@ Possible values: {**0.1**, _number_}
 
 <a name="predictor_accessor" href="Bar#wiki-predictor_accessor">#</a> **predictor_accessor**
 
-The data element to map the predictor component to. Not available in 2.10.
+The data element to map the predictor component to. Not available in v2.10.
 
 Possible values: {**null**, _string_}
 
 <a name="predictor_proportion" href="Bar#wiki-predictor_proportion">#</a> **predictor_proportion**
 
-Not available in 2.10.
+Not available in v2.10.
 
 Possible values: {**5**, _number_}
 
