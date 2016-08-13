@@ -236,7 +236,7 @@ Possible values: {**2.5**, _number_}
 
 <a name="rollover_callback" href="Graphic#wiki-rollover_callback">#</a> **rollover_callback**
 
-Deprecatad as of v2.0. Please refer to <a href="Graphic#wiki-mouseover">mouseover</a>, <a href="Graphic#wiki-mousemove">mousemove</a> and <a href="Graphic#wiki-mouseout">mouseout</a>.
+Deprecated as of v2.0. Please refer to <a href="Graphic#wiki-mouseover">mouseover</a>, <a href="Graphic#wiki-mousemove">mousemove</a> and <a href="Graphic#wiki-mouseout">mouseout</a>.
 
 
 <a name="show_confidence_band" href="Graphic#wiki-show_confidence_band">#</a> **show_confidence_band**
