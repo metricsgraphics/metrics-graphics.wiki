@@ -42,6 +42,8 @@ To run tests, type:
 
     gulp test
 
+In order to request or faciliate deployments to metricsgraphicsjs.org, please contact Natalie Haywood (nhaywood@mozilla.com).
+
 You might also be interested in writing addons for the library, in which case, [have a read through this page](https://github.com/mozilla/metrics-graphics/wiki/Developing-Addons).
 
 ## Resources
