@@ -100,7 +100,7 @@
 * <a href="Scatterplot#wiki-size_accessor">size_accessor</a> - should point sizes be mapped to data
 * <a href="Scatterplot#wiki-size_range">size_range</a> - the range of point sizes
 * <a href="Scatterplot#wiki-lowess">lowess</a> - specifies whether to show a lowess line of best-fit
-* <a href="Scatterplot#wiki-ls">ls</a> - specifies whether to show a least-squares line of best-fit
+* <a href="Scatterplot#wiki-ls">least_squares</a> - specifies whether to show a least-squares line of best-fit
 
 
 ### [Histogram (experimental)](https://github.com/mozilla/metrics-graphics/wiki/Histogram)
