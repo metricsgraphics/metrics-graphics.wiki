@@ -44,7 +44,7 @@ Specifies whether to show a lowess line of best fit ([to be added in v2.1](https
 
 Possible values: {**false**, true}
 
-<a name="least-squares" href="Scatterplot#wiki-ls">#</a> **least-squares**
+<a name="least-squares" href="Scatterplot#wiki-ls">#</a> **least_squares**
 
 Specifies whether to show a least-squares line of best fit.
 
