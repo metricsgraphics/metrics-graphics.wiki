@@ -40,6 +40,7 @@
 * <a href="Graphic#wiki-area">area</a> - determines whether to fill the area below the line
 * <a href="Graphic#wiki-baselines">baselines</a> - horizontal lines that indicate, say, goals.
 * <a href="Graphic#wiki-chart_type">chart_type</a> - {line, histogram, point, missing-data}
+* <a href="Graphic#wiki-color">color (or colors)</a> - maps the lines to explicit color (string) or colors (array of strings)
 * <a href="Graphic#wiki-custom_line_color_map">custom_line_color_map</a> - maps an arbitrary set of lines to colors
 * <a href="Graphic#wiki-decimals">decimals</a> - the number of decimals to show in a rollover
 * <a href="Graphic#wiki-error">error</a> - does the graphic have an error that we want to communicate to users
