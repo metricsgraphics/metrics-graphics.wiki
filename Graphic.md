@@ -41,7 +41,7 @@ Specifies the graphic type. When a graphic is of type _missing-data_ it display 
 
 Possible values: {**'line'**, 'histogram', 'point', 'bar', 'missing-data'}
 
-<a name="chart_type" href="Graphic#wiki-color">#</a> **color** / **colors**
+<a name="color" href="Graphic#wiki-color">#</a> **color** / **colors**
 
 Specifies a color corresponding to the data array. You can use `color` or `colors` interchangeably. Takes in the usual color strings used in browsers - hex, rgba, etc. If you provide an array of strings, the position of the string corresponds to the position of the data array.
 
