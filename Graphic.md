@@ -43,7 +43,15 @@ Possible values: {**'line'**, 'histogram', 'point', 'bar', 'missing-data'}
 
 <a name="chart_type" href="Graphic#wiki-chart_type">#</a> **color** / **colors**
 
-Specifies a color corresponding to the data array. Takes in the usual color strings used in browsers - hex, rgba, etc. If you provide an array of strings, the position of the string corresponds to the position of the data array.
+Specifies a color corresponding to the data array. You can use `color` or `colors` interchangeably. Takes in the usual color strings used in browsers - hex, rgba, etc. If you provide an array of strings, the position of the string corresponds to the position of the data array.
+
+```javascript
+MG.data_graphic({
+  data: [[{y:...}...],[{y:...}]],
+  color: ['tomato', '#CCFFFF']
+})
+
+```
 
 Possible values: {_string_, _array of strings_}
 
