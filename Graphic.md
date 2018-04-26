@@ -41,6 +41,12 @@ Specifies the graphic type. When a graphic is of type _missing-data_ it display 
 
 Possible values: {**'line'**, 'histogram', 'point', 'bar', 'missing-data'}
 
+<a name="chart_type" href="Graphic#wiki-chart_type">#</a> **color** / **colors**
+
+Specifies a color corresponding to the data array. Takes in the usual color strings used in browsers - hex, rgba, etc. If you provide an array of strings, the position of the string corresponds to the position of the data array.
+
+Possible values: {_string_, _array of strings_}
+
 
 <a name="custom_line_color_map" href="Graphic#wiki-custom_line_color_map">#</a> **custom_line_color_map**
 
