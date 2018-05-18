@@ -316,3 +316,17 @@ A string or function that formats the y-accessor's rollover text. Strings are fo
 When enabled, a rug plot will be displayed along the y axis.
 
 Possible values: {**false**, true}
+
+
+<a name="brush" href="Graphic#wiki-brush">#</a> **brush**
+
+Add brushing function for this chart. Could be set as 'xy', 'x', 'y' to restrict axis.
+
+Possible values: {**null**, 'xy', 'x', 'y'}
+
+
+<a name="zoom_target" href="Graphic#wiki-zoom_target">#</a> **zoom_target**
+
+Zooming target of brushing function. If not set the default is to zoom the current chart.
+
+Possible values: {**null**, _object_}
