@@ -70,6 +70,8 @@
 * <a href="Graphic#wiki-x_rug">x_rug</a> - show a rug plot along the x-axis
 * <a href="Graphic#wiki-y_rollover_format">y_rollover_format</a> - a function or string that formats the y accessor's rollover text
 * <a href="Graphic#wiki-y_rug">y_rug</a> - show a rug plot along the y-axis
+* <a href="Graphic#brush">brush</a> - add brush function
+* <a href="Graphic#zoom_target">zoom_target</a> - the zooming target of brushing function
 
 ### [Data](https://github.com/mozilla/metrics-graphics/wiki/Data)
 * <a href="Data#wiki-data">data</a> - the data object
