@@ -61,6 +61,7 @@
 * <a href="Graphic#wiki-mouseout">mouseout</a> - custom rollover function
 * <a href="Graphic#wiki-point_size">point_size</a> - the radius of the dot that appears over an active data point
 * <a href="Graphic#wiki-rollover_callback">rollover_callback (deprecated)</a> - custom rollover function
+* <a href="Graphic#wiki-rollover_time_format">rollover_time_format</a> - custom time format for rollovers
 * <a href="Graphic#wiki-show_confidence_band">show_confidence_band</a> - determines whether to show a confidence band
 * <a href="Graphic#wiki-show_rollover_text">show_rollover_text</a> - determines whether to show text for a data point on rollover
 * <a href="Graphic#wiki-show_tooltips">show_tooltips</a> - determines whether to display descriptions in tooltips
