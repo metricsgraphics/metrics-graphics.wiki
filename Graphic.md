@@ -252,6 +252,16 @@ Possible values: {**2.5**, _number_}
 
 Deprecated as of v2.0. Please refer to <a href="Graphic#wiki-mouseover">mouseover</a>, <a href="Graphic#wiki-mousemove">mousemove</a> and <a href="Graphic#wiki-mouseout">mouseout</a>.
 
+<a name="rollover_time_format" href="Graphic#wiki-rollover_time_format">#</a> **rollover_time_format**
+
+Custom time format to use in rollovers (using the same format as <a href="http://pubs.opengroup.org/onlinepubs/007908799/xsh/strftime.html">strftime</a>), overriding the auto-detected interval. For instance:
+
+```javascript
+MG.data_graphic({
+    ...
+    rollover_time_format: "%b %e, %Y  %H:%M:%S" // e.g. May 21, 2018 12:43:00
+})
+```
 
 <a name="show_confidence_band" href="Graphic#wiki-show_confidence_band">#</a> **show_confidence_band**
 
