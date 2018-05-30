@@ -70,3 +70,9 @@ Possible values: {**65**, _number_}
 The width of the entire graphic in pixels.
 
 Possible values: {**350**, _number_}
+
+<a name="title_y_position" href="Layout#wiki-title_y_position">#</a> **title_y_position**
+
+How many pixels from the top edge (0) should we show the title at.
+
+Possible values: {**10**, _number_}
