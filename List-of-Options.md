@@ -95,6 +95,7 @@
 * <a href="Layout#wiki-small_width_threshold">small_width_threshold</a> - maximum width for a _small_ graphic
 * <a href="Layout#wiki-top">top</a> - the size of the top margin
 * <a href="Layout#wiki-width">width</a> - the graphic's width
+* <a href="Layout#wiki-title_y_position">title_y_position</a> - how many pixels from the top edge (0) should we show the title at
 
 ### [Scatterplot (experimental)](https://github.com/mozilla/metrics-graphics/wiki/Scatterplot)
 * <a href="Scatterplot#wiki-color_accessor">color_accessor</a> - the data element to use to map points to colors
